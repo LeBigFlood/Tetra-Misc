@@ -1,3 +1,6 @@
 # Project exclude paths
+/.gradle/
+/.idea/
 /build/
-/.gradle/buildOutputCleanup/buildOutputCleanup.lock
+/run/
+/run-data/
