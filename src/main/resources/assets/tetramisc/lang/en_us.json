@@ -1,6 +1,11 @@
 {
   "tetra.material.dragonskin": "Dragonskin",
   "tetra.material.dragonskin.prefix": "Dragonskin",
+  "tetra.material.seal_leather_brown": "Seal Leather",
+  "tetra.material.seal_leather_brown.prefix": "Seal Leather",
+  "tetra.material.seal_leather_gray": "Seal Leather",
+  "tetra.material.seal_leather_gray.prefix": "Seal Leather",
+
   "tetra.material.socket_mana_lapis": "Mana Lapis socket",
   "tetra.material.socket_mana_lapis.prefix": "§bMana Lapis§r",
   "tetra.material.socket_elven_lapis": "Elven Lapis socket",
