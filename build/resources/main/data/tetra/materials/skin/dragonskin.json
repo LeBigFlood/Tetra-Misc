@@ -1,0 +1,35 @@
+{
+  "key": "dragonskin",
+  "category": "skin",
+  "primary": 10,
+  "secondary": 8,
+  "tertiary": 0.5,
+  "durability": 1000,
+  "integrityCost": 3,
+  "integrityGain": 10,
+  "magicCapacity": 135,
+  "toolLevel": 0,
+  "toolEfficiency": 0,
+  "tints": {
+    "glyph": "333333",
+    "texture": "333333"
+  },
+  "textures": [
+    "crude",
+    "default"
+  ],
+  "material": {
+    "items": [
+      "irons_spellbooks:dragonskin"
+    ]
+  },
+  "requiredTools": {
+    "cut": "minecraft:iron"
+  },
+  "conditions":[
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ]
+}

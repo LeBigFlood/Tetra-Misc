@@ -1,0 +1,42 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+issueTrackerURL="https://github.com/lebigflood/TetraMisc/issues"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "tetramisc"
+version = "0.0.1"
+displayName = "Tetra Miscellany"
+displayURL = "https://github.com/lebigflood/TetraMisc"
+logoFile = "logo.png"
+logoBlur = false
+authors = "LeBigFlood"
+description = '''Support for Tetra materials not provided by other mods. Or provided by mods now outdated.'''
+
+[[dependencies."tetramisc"]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies."tetramisc"]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies."tetramisc"]]
+modId="tetra"
+mandatory=true
+versionRange="[6.13.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies."tetramisc"]]
+modId="tetracelium"
+mandatory=false
+versionRange="[1.3.2,)"
+ordering="AFTER"
+side="BOTH"
