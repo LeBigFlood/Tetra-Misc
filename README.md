@@ -1,5 +1,5 @@
 # Tetra Miscellany
-Tetra addon providing support for modded materials not featured in other Tetra addons.  
+Tetra addon providing support for modded materials not featured in other Tetra addons/materials from Tetra addons now, sadly, outdated and incompatible with recent Tetra versions.  
   
 ### Currently features support for:
 - Alex's Mobs Delight | [Curseforge](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-delight)
