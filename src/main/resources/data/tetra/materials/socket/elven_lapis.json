@@ -8,11 +8,12 @@
     "durability": 80,
     "integrityCost": 1,
     "integrityGain": 0,
-    "magicCapacity": 60,
+    "magicCapacity": 0,
     "toolLevel": 0,
     "toolEfficiency": 0,
     "effects": {
-        "intuit": 2
+        "intuit": 2,
+        "stabilizing": 15
     },
     "tints": {
         "glyph": "DA1DDA",
