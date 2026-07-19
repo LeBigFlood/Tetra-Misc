@@ -1,0 +1,35 @@
+{
+  "key": "thrasher_tooth",
+  "category": "bone",
+  "primary": 5.5,
+  "secondary": 4,
+  "tertiary": 1,
+  "durability": 650,
+  "integrityCost": 2,
+  "integrityGain": 4,
+  "magicCapacity": 92,
+  "toolLevel": "minecraft:iron",
+  "toolEfficiency": 7,
+  "tints": {
+    "glyph": "fcfcfc",
+    "texture": "fcfcfc"
+  },
+  "textures": [
+    "bone",
+    "crude"
+  ],
+  "material": {
+    "items": [
+      "upgrade_aquatic:thrasher_tooth"
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "upgrade_aquatic"
+    }
+  ]
+}

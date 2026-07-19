@@ -1,13 +1,44 @@
 {
+  "tetra.material.nightmare_claw": "Nightmare Claw",
+  "tetra.material.nightmare_claw.prefix": "Nightmare Claw",
+  "tetra.material.thrasher_tooth": "Thrasher Tooth",
+  "tetra.material.thrasher_tooth.prefix": "Thrasher Tooth",
+
+
   "tetra.material.manaweave_cloth": "Manaweave Cloth",
   "tetra.material.manaweave_cloth.prefix": "Manaweave",
 
+
+  "tetra.material.animal_fur": "Animal Fur",
+  "tetra.material.animal_fur.prefix": "Animal Fur",
+
+
+  "tetra.material.spinel": "Spinel",
+  "tetra.material.spinel.prefix": "Spinel",
+
+
+  "tetra.material.dark_metal": "Dark Metal",
+  "tetra.material.dark_metal.prefix": "Dark Metal",
   "tetra.material.gaiasteel": "Gaiasteel",
   "tetra.material.gaiasteel.prefix": "Gaiasteel",
+  "tetra.material.necromium": "Necromium",
+  "tetra.material.necromium.prefix": "Necromium",
+
+
+  "tetra.material.bone_handle": "Bone Handle",
+  "tetra.material.bone_handle.prefix": "Bone Handle",
+  "tetra.material.prismarine_rod": "Prismarine Rod",
+  "tetra.material.prismarine_rod.prefix": "Prismarine Rod",
+
+
+  "tetra.material.snail_shell": "Snail Shell",
+  "tetra.material.snail_shell.prefix": "Snail Shell",
 
 
   "tetra.material.dragonskin": "Dragonskin",
   "tetra.material.dragonskin.prefix": "Dragonskin",
+  "tetra.material.monster_skin": "Monster Skin",
+  "tetra.material.monster_skin.prefix": "Monster Skin",
   "tetra.material.seal_leather_brown": "Seal Leather",
   "tetra.material.seal_leather_brown.prefix": "Seal Leather",
   "tetra.material.seal_leather_gray": "Seal Leather",
@@ -17,5 +48,14 @@
   "tetra.material.socket_mana_lapis": "Mana Lapis socket",
   "tetra.material.socket_mana_lapis.prefix": "§bMana Lapis§r",
   "tetra.material.socket_elven_lapis": "Elven Lapis socket",
-  "tetra.material.socket_elven_lapis.prefix": "§dElven Lapis§r"
+  "tetra.material.socket_elven_lapis.prefix": "§dElven Lapis§r",
+
+
+
+
+
+  "tetra.improvement.necromium_slowness.name": "Slow",
+  "tetra.improvement.necromium_slowness.description": "Slows attacked entities.",
+  "tetra.material.feature.necromium_slowness": "Slow",
+  "tetra.material.feature.necromium_slowness.tooltip": "Tool heads and blades crafted from necromium will apply slowness to enemies when attacking.\n"
 }

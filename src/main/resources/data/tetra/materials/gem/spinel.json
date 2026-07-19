@@ -1,0 +1,35 @@
+{
+  "key": "spinel",
+  "category": "gem",
+  "primary": 5.5,
+  "secondary": 2.5,
+  "tertiary": 0,
+  "durability": 1000,
+  "integrityCost": 2,
+  "integrityGain": 2,
+  "magicCapacity": 102,
+  "toolLevel": "minecraft:iron",
+  "toolEfficiency": 7,
+  "tints": {
+    "glyph": "ba5084",
+    "texture": "ba5084"
+  },
+  "textures": [
+    "crude",
+    "default"
+  ],
+  "material": {
+    "items":[
+      "caverns_and_chasms:spinel"
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "caverns_and_chasms"
+    }
+  ]
+}

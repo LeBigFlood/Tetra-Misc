@@ -1,7 +1,7 @@
 {
   "key": "gaiasteel",
   "category": "metal",
-  "primary": 10,
+  "primary": 9,
   "secondary": 2.5,
   "tertiary": 5,
   "durability": 2500,
@@ -26,7 +26,7 @@
     "mana_repair": 2
   },
   "requiredTools": {
-    "hammer_dig": "minecraft:diamond"
+    "hammer_dig": "minecraft:netherite"
   },
   "conditions": [
     {

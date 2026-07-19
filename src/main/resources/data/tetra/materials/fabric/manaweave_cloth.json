@@ -10,9 +10,6 @@
   "magicCapacity": 135,
   "toolLevel": 0,
   "toolEfficiency": 0,
-  "effects": {
-    "mana_repair": 1
-  },
   "tints": {
     "glyph": "66FFFF",
     "texture": "66FFFF"
@@ -23,6 +20,10 @@
   ],
   "material": {
     "items": ["botania:manaweave_cloth"]
+  },
+  "improvements":
+  {
+    "mana_repair": 2
   },
   "requiredTools": {
     "cut": "minecraft:wood"
