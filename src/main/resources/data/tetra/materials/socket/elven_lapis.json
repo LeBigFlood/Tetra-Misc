@@ -19,7 +19,9 @@
         "glyph": "DA1DDA",
         "texture": "DA1DDA"
     },
-    "textures": ["default"],
+    "textures": [
+      "default"
+    ],
     "experienceCost": 4,
     "material": {
         "items": ["botanicadds:elven_lapis"]

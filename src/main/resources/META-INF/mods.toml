@@ -1,13 +1,13 @@
 modLoader = "javafml"
 loaderVersion = "${loader_version_range}"
-issueTrackerURL="https://github.com/lebigflood/TetraMisc/issues"
+issueTrackerURL="https://github.com/lebigflood/Tetra-Misc/issues"
 license = "${mod_license}"
 
 [[mods]]
 modId = "${mod_id}"
 version = "${mod_version}"
 displayName = "${mod_name}"
-displayURL = "https://github.com/lebigflood/TetraMisc"
+displayURL = "https://github.com/lebigflood/Tetra-Misc"
 logoFile = "logo.png"
 logoBlur = false
 authors = "${mod_authors}"
@@ -36,7 +36,7 @@ side="BOTH"
 
 [[dependencies."${mod_id}"]]
 modId="tetracelium"
-mandatory=false
+mandatory=true
 versionRange="[1.3.2,)"
 ordering="AFTER"
 side="BOTH"

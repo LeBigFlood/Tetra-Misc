@@ -19,7 +19,9 @@
         "glyph": "00FFFF",
         "texture": "00FFFF"
     },
-    "textures": ["default"],
+    "textures": [
+      "default"
+    ],
     "experienceCost": 2,
     "material": {
         "items": ["botanicadds:mana_lapis"]
