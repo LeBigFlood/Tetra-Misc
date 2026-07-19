@@ -7,7 +7,7 @@ Tetra addon providing support for modded materials not featured in other Tetra a
 - Born in Chaos | [Curseforge](https://www.curseforge.com/minecraft/mc-mods/born-in-chaos)
 - Botania | [Curseforge](https://www.curseforge.com/minecraft/mc-mods/botania)
 - Botanic Additions | [Curseforge](https://www.curseforge.com/minecraft/mc-mods/botanic-additions)
-- Caverns & Chasms [Curseforge](https://www.curseforge.com/minecraft/mc-mods/caverns-and-chasms)
-- Upgrade Aquatic [Curseforge](https://www.curseforge.com/minecraft/mc-mods/upgrade-aquatic)
+- Caverns & Chasms | [Curseforge](https://www.curseforge.com/minecraft/mc-mods/caverns-and-chasms)
+- Upgrade Aquatic | [Curseforge](https://www.curseforge.com/minecraft/mc-mods/upgrade-aquatic)
 
 
