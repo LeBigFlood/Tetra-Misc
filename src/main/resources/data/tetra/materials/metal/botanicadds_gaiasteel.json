@@ -28,6 +28,7 @@
   "requiredTools": {
     "hammer_dig": "minecraft:netherite"
   },
+  "experienceCost": 5,
   "conditions": [
     {
       "type": "forge:mod_loaded",

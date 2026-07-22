@@ -22,7 +22,8 @@
     "items": [
       "alexsmobs:bison_fur",
       "alexsmobs:bear_fur",
-      "alexsmobs:raccoon_tail"
+      "alexsmobs:raccoon_tail",
+      "environmental:yak_hair"
     ]
   },
   "requiredTools": {
