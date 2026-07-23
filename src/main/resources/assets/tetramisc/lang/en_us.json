@@ -25,6 +25,16 @@
   "tetra.material.necromium.prefix": "Necromium",
 
 
+  "tetra.material.polymer_plate": "Polymer Plate",
+  "tetra.material.polymer_plate.prefix": "Polymer plated",
+  "tetra.material.dark_metal_plate": "Dark Metal Plate",
+  "tetra.material.dark_metal_plate.prefix": "Dark metal-plated",
+  "tetra.material.blast_proof_plate": "Blast Proof Plating",
+  "tetra.material.blast_proof_plate.prefix": "Griefer",
+  "tetra.material.vent_plate": "Repurposed plate",
+  "tetra.material.vent_plate.prefix": "Repurposed plate",
+
+
   "tetra.material.bone_handle": "Bone Handle",
   "tetra.material.bone_handle.prefix": "Bone Handle",
   "tetra.material.prismarine_rod": "Prismarine Rod",
@@ -49,6 +59,13 @@
   "tetra.material.socket_mana_lapis.prefix": "§bMana Lapis§r",
   "tetra.material.socket_elven_lapis": "Elven Lapis socket",
   "tetra.material.socket_elven_lapis.prefix": "§dElven Lapis§r",
+
+
+
+
+
+  "tetra.variant_category.plating.label": "Plating",
+  "tetra_sight.category.plating": "plating",
 
 
 

@@ -1,0 +1,32 @@
+{
+  "key": "polymer_plate",
+  "category": "plating",
+  "primary": 3.5,
+  "secondary": 1.4,
+  "tertiary": 6.2,
+  "durability": 500,
+  "integrityCost": 1,
+  "integrityGain": 5,
+  "magicCapacity": 70,
+  "toolLevel": 0,
+  "toolEfficiency": 0,
+  "tints": {
+    "glyph": "DCEEEE",
+    "texture": "DCEEEE"
+  },
+  "textures": [
+    "metal"
+  ],
+  "material": {
+    "items": [ "alexscaves:polymer_plate" ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:stone"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ]
+}

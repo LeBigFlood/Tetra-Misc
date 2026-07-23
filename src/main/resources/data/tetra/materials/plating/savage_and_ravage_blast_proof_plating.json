@@ -1,0 +1,32 @@
+{
+  "key": "blast_proof_plate",
+  "category": "plating",
+  "primary": 3.6,
+  "secondary": 5.5,
+  "tertiary": 2,
+  "durability": 600,
+  "integrityCost": 2,
+  "integrityGain": 5,
+  "magicCapacity": 128,
+  "toolLevel": 0,
+  "toolEfficiency": 0,
+  "tints": {
+    "glyph": "B4D02A",
+    "texture": "B4D02A"
+  },
+  "textures": [
+    "metal"
+  ],
+  "material": {
+    "items": [ "savage_and_ravage:blast_proof_plating" ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "savage_and_ravage"
+    }
+  ]
+}
