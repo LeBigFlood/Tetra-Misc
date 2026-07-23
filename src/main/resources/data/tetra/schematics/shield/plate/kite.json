@@ -30,5 +30,11 @@
             "moduleKey": "shield/kite",
             "moduleVariant": "kite/"
         }
+    ],
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "art_of_forging"
+      }
     ]
 }
