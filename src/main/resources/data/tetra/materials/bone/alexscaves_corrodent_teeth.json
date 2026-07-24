@@ -1,0 +1,35 @@
+{
+  "key": "hound_leader_fang",
+  "category": "bone",
+  "primary": 5.5,
+  "secondary": 2.2,
+  "tertiary": 1.2,
+  "durability": 212,
+  "integrityCost": 2,
+  "integrityGain": 5,
+  "magicCapacity": 108,
+  "toolLevel": "minecraft:iron",
+  "toolEfficiency": 8,
+  "tints": {
+    "glyph": "FFB25B",
+    "texture": "FFB25B"
+  },
+  "textures": [
+    "bone",
+    "crude"
+  ],
+  "material": {
+    "items": [
+      "alexscaves:corrodent_teeth"
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:stone"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ]
+}

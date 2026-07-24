@@ -1,0 +1,38 @@
+{
+  "key": "living_flesh",
+  "category": "plating",
+  "primary": 5,
+  "secondary": 3,
+  "tertiary": 5.5,
+  "durability": 435,
+  "integrityCost": 1,
+  "integrityGain": 6,
+  "magicCapacity": 102,
+  "toolLevel": 0,
+  "toolEfficiency": 0,
+  "tints": {
+    "glyph": "812F2F",
+    "texture": "812F2F"
+  },
+  "textures": [
+    "metal",
+    "bone"
+  ],
+  "material": {
+    "items": [
+      "caverns_and_chasms:living_flesh"
+    ]
+  },
+  "improvements": {
+    "settled": 1
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "caverns_and_chasms"
+    }
+  ]
+}
