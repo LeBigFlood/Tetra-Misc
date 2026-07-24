@@ -2,14 +2,14 @@
   "key": "thrasher_tooth",
   "category": "bone",
   "primary": 5.5,
-  "secondary": 4,
+  "secondary": 2.1,
   "tertiary": 1,
-  "durability": 650,
+  "durability": 375,
   "integrityCost": 2,
   "integrityGain": 4,
   "magicCapacity": 92,
   "toolLevel": "minecraft:iron",
-  "toolEfficiency": 7,
+  "toolEfficiency": 6.5,
   "tints": {
     "glyph": "fcfcfc",
     "texture": "fcfcfc"

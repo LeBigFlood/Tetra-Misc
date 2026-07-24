@@ -4,7 +4,7 @@
   "primary": 3.5,
   "secondary": 1.4,
   "tertiary": 6.2,
-  "durability": 500,
+  "durability": 414,
   "integrityCost": 1,
   "integrityGain": 5,
   "magicCapacity": 70,
@@ -19,6 +19,9 @@
   ],
   "material": {
     "items": [ "alexscaves:polymer_plate" ]
+  },
+  "improvements": {
+    "workable": 1
   },
   "requiredTools": {
     "hammer_dig": "minecraft:stone"

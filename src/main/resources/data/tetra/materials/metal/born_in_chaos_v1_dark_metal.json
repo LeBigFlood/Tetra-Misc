@@ -1,9 +1,9 @@
 {
   "key": "dark_metal",
   "category": "metal",
-  "primary": 7,
-  "secondary": 5,
-  "tertiary": 2,
+  "primary": 6.4,
+  "secondary": 4.8,
+  "tertiary": 2.2,
   "durability": 900,
   "integrityCost": 2,
   "integrityGain": 8,
