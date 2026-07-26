@@ -1,0 +1,27 @@
+[
+  {
+    "key": "single/warforged",
+    "integrity": -1,
+    "attributes": {
+      "generic.attack_damage": 2,
+      "generic.attack_speed": 0.4
+    },
+    "effects": {
+      "sweeping": 1,
+      "backstab": 1
+    },
+    "aspects": {
+      "edged_weapon": 1,
+      "blunt_weapon": 1
+    },
+    "tools": {
+      "shovel_dig": [ -1, -2]
+    },
+    "models": [
+      {
+        "location": "tetra:item/module/single/head/basic_shovel/warforged",
+        "tint": "inherit"
+      }
+    ]
+  }
+]

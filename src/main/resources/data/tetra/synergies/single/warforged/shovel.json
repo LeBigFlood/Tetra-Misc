@@ -1,0 +1,31 @@
+[
+  {
+    "modules": ["single/basic_shovel", "single/basic_handle"],
+    "name": "single/battlespade",
+    "improvements": ["single/warforged"],
+    "effects": {
+      "backstab": 1
+    }
+  },
+  {
+    "modules": ["single/basic_shovel", "single/long_handle"],
+    "name": "single/warspade",
+    "improvements": ["single/warforged"],
+    "effects": {
+      "slam": [ 35, 1.2 ]
+    },
+    "attributes": {
+      "generic.attack_damage": 1,
+      "generic.attack_speed": -0.15
+    }
+  },
+  {
+    "modules": ["single/basic_shovel", "single/light_handle"],
+    "name": "single/shavelin",
+    "improvements": ["single/warforged"],
+    "attributes": {
+      "generic.attack_damage": -1,
+      "generic.attack_speed": 0.10
+    }
+  }
+]

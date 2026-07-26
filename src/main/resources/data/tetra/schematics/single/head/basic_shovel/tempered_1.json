@@ -1,0 +1,43 @@
+{
+  "replace": true,
+  "slots": [
+    "single/head"
+  ],
+  "materialSlotCount": 0,
+  "displayType": "improvement",
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:and",
+        "requirements": [
+          {
+            "type": "tetra:aspect",
+            "aspect": "edged_weapon"
+          },
+          {
+            "type": "tetra:aspect",
+            "aspect": "blunt_weapon"
+          }
+       ]
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:improvement",
+          "improvement": "shovel/tempered"
+        }
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "requiredTools": {
+        "hammer_dig": "minecraft:stone"
+      },
+      "improvements": {
+        "shovel/tempered": 1
+      }
+    }
+  ]
+}

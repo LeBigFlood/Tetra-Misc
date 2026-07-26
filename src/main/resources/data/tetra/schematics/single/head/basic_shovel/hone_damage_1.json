@@ -1,0 +1,50 @@
+{
+  "replace": true,
+  "localizationKey": "sword/shared_blade/hone_damage_1",
+  "slots": [
+    "single/head"
+  ],
+  "materialSlotCount": 0,
+  "hone": true,
+  "rarity": "hone",
+  "displayType": "major",
+  "glyph": {
+    "textureX": 32,
+    "textureY": 240
+  },
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:and",
+        "requirements": [
+          {
+            "type": "tetra:aspect",
+            "aspect": "edged_weapon"
+          },
+          {
+            "type": "tetra:aspect",
+            "aspect": "blunt_weapon"
+          }
+        ]
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:improvement",
+          "improvement": "shovel_hone/damage"
+        }
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "requiredTools": {
+        "hammer_dig": "minecraft:gold"
+      },
+      "improvements": {
+        "shovel_hone/damage": 1
+      }
+    }
+  ]
+}
