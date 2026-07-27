@@ -82,9 +82,15 @@
   "item.tetra.scroll.single/battlespade.description": "Contains various plans on how to make combat-oriented shovels, allows construction of battlespades in a workbench",
 
 
+  "tetra.module.single/battlespade.item_name": "Battlespade",
+  "tetra.module.single/battlespade.name": "Battlespade",
+  "tetra.module.single/battlespade.description": "A battlespade, sharp and weighty - able to both hack and bludgeon.",
+  "tetra.module.single/battlespade.material_name": "%s battlespade",
+  "tetra.module.single/battlespade.prefix": "%s",
+
 
   "tetra/schematic/single/head/battlespade/battlespade.name": "Battlespade",
-  "tetra/schematic/single/head/battlespade/battlespade.description": "Forge a combat-oriented shovel from the given material. Battlespades' blows both cut and bludgeon - they are able to stun enemies. \nProvides passive effects based on the tool's modules.\n \nMaterial §fhardness§r increases §fdamage§r.\nMaterial §fdensity§r slightly increases §fdamage§r and slightly decreases §fattack speed§r.",
+  "tetra/schematic/single/head/battlespade/battlespade.description": "Forge a combat-oriented shovel from the given material. Battlespades are able to stun enemies. \nProvides passive effects based on the tool's modules.\n \nMaterial §fhardness§r increases §fdamage§r.\nMaterial §fdensity§r slightly increases §fdamage§r.",
   "tetra/schematic/single/head/battlespade/battlespade.slot1": "Head material",
   "tetra/schematic/single/head/battlespade/tempered_1.name": "Temper",
   "tetra/schematic/single/head/battlespade/tempered_1.description": "Temper the head, greatly increasing its hardness. Causes some of the damage dealt to ignore armor.",
@@ -100,13 +106,16 @@
   "tetra/schematic/single/head/battlespade/serrated_3.description": "Further hone the serrated improvement, increases the damage dealt to 16.",
 
 
-
   "tetra.improvement.battlespade/serrated.name": "Serrated",
   "tetra.improvement.battlespade/serrated.prefix": "Serrated",
   "tetra.improvement.battlespade/serrated.description": "Attacks may inflict bleed",
   "tetra.improvement.battlespade/tempered.name": "Tempered",
   "tetra.improvement.battlespade/tempered.prefix": "Tempered",
   "tetra.improvement.battlespade/tempered.description": "Attacks partially ignore armor",
+
+
+
+
 
   "tetra.improvement.necromium_slowness.name": "Slowing",
   "tetra.improvement.necromium_slowness.description": "Slows attacked entities",

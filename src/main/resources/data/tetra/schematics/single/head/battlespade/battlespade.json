@@ -4,10 +4,11 @@
       "single/head"
     ],
     "materialSlotCount": 1,
+    "rarity": "temporary",
     "displayType": "major",
     "glyph": {
-      "textureX": 176,
-      "textureY": 32
+      "textureLocation": "tetra:textures/gui/misc_glyph.png",
+      "textureX": 0
     },
   "requirement": {
     "type": "tetra:and",
@@ -22,15 +23,14 @@
       "primaryAttributes": {
         "generic.attack_damage": 3
       },
-      "secondaryAttribute": {
-        "generic.attack_damage": 2,
-        "generic.attack_speed": -1
+      "secondaryAttributes": {
+        "generic.attack_damage": 1
       },
       "secondaryEffects": {
         "stun": 1
       },
       "tools": {
-        "shovel_dig": [2, 1]
+        "shovel_dig": [2, 2]
       },
       "durability": 3,
       "integrity": -3,
@@ -39,6 +39,7 @@
     "outcomes": [
       {
         "materials": ["tetra:wood/", "tetra:stone/", "tetra:metal/", "tetra:gem/"],
+        "countFactor": 2,
         "moduleKey": "single/battlespade",
         "moduleVariant": "battlespade/"
       }

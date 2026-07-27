@@ -9,17 +9,8 @@
     "type": "tetra:and",
     "requirements": [
       {
-        "type": "tetra:and",
-        "requirements": [
-          {
-            "type": "tetra:aspect",
-            "aspect": "edged_weapon"
-          },
-          {
-            "type": "tetra:aspect",
-            "aspect": "blunt_weapon"
-          }
-        ]
+        "type": "tetra:module",
+        "module": "single/battlespade"
       },
       {
         "type": "tetra:not",

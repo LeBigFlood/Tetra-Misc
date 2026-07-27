@@ -1,13 +1,13 @@
 [
     {
-        "key": "shovel/serrated",
+        "key": "battlespade/serrated",
         "level": 1,
         "effects": {
             "bleeding": 1
         }
     },
     {
-        "key": "shovel/serrated",
+        "key": "battlespade/serrated",
         "level": 2,
         "integrity": -1,
         "aspects": {
@@ -18,7 +18,7 @@
         }
     },
     {
-        "key": "shovel/serrated",
+        "key": "battlespade/serrated",
         "level": 3,
         "integrity": -2,
         "aspects": {

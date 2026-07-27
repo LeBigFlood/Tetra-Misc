@@ -5,7 +5,8 @@
     "single/head"
   ],
   "improvements": [
-    "tetra:single/shovel/",
+    "tetra:single/battlespade/",
+    "tetra:single/shovel",
     "tetra:single/shared_head/",
     "tetra:single/shared/",
     "tetra:shared/"
@@ -15,8 +16,10 @@
       "materials": [ "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:gem/" ],
       "key": "battlespade/",
       "attributes": {
-        "generic.attack_damage": -0.5,
-        "generic.attack_speed": -0.9
+        "generic.attack_speed": -1.4
+      },
+      "effects": {
+        "stun": [ 7.5, 1 ]
       },
       "tools": {
         "shovel_flatten": 1,
@@ -31,24 +34,23 @@
       "durability": -20,
       "extract": {
         "primaryAttributes": {
-          "generic.attack_damage": 1
+          "generic.attack_damage": 1.2
         },
         "secondaryAttribute": {
-          "generic.attack_damage": 0.5,
-          "generic.attack_speed": -0.08
+          "generic.attack_damage": 0.15
         },
         "secondaryEffects": {
-          "stun": [ 3, 0.5 ]
+          "stun": [ 3, 0.75 ]
         },
         "tools": {
-          "shovel_dig": [ 0.75, 0.5 ]
+          "shovel_dig": [ 0.75, 0.75 ]
         },
-        "durability": 0.9,
+        "durability": 1,
         "integrity": -1,
         "magicCapacity": 1,
         "glyph": {
-          "textureX": 176,
-          "textureY": 32
+          "textureLocation": "tetra:textures/gui/misc_glyph.png",
+          "textureX": 0
         },
         "availableTextures": [ "crude", "metal", "shiny" ],
         "models": [

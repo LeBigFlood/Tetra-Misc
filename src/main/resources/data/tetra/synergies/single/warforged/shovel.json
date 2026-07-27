@@ -10,10 +10,11 @@
     "modules": ["single/battlespade", "single/long_handle"],
     "name": "single/warspade",
     "effects": {
-      "slam": [ 40, 1.2 ]
+      "slam": [ 40, 1.2 ],
+      "stun": [ 5, 0.3 ]
     },
     "attributes": {
-      "generic.attack_damage": 0.75,
+      "generic.attack_damage": 0.5,
       "generic.attack_speed": -0.10
     }
   },
@@ -21,10 +22,11 @@
     "modules": ["single/battlespade", "single/light_handle"],
     "name": "single/shavelin",
     "effects": {
-      "backstab": 1
+      "backstab": 2,
+      "stun": [ -5, 0 ]
     },
     "attributes": {
-      "generic.attack_damage": -0.5,
+      "generic.attack_damage": -0.75,
       "generic.attack_speed": 0.10
     }
   }

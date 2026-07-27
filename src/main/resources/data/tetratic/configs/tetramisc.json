@@ -2,12 +2,9 @@
   "verison": 1.0,
   "attributemap": {
     "single/head": {
-        "single/basic_shovel": {
+        "single/battlespade": {
           "conditions": [
             {
-              "type": "improvement",
-              "key": "single/head",
-              "improvement": "single/warforged",
               "type": "module",
               "key": "single/handle",
               "value": "single/long_handle",
@@ -18,34 +15,13 @@
                   "parent": "bettercombat:warspade"
                 }
               }
-            },
-            {
-              "type": "improvement",
-              "key": "single/head",
-              "improvement": "single/warforged",
-              "type": "module",
-              "key": "single/handle",
-              "value": "single/basic_handle",
-              "config": {
-                "attributes": {
-                  "parent": "bettercombat:battlespade"
-                }
-              }
-            },
-            {
-              "type": "improvement",
-              "key": "single/head",
-              "improvement": "single/warforged",
-              "type": "module",
-              "key": "single/handle",
-              "value": "single/light_handle",
-              "config": {
-                "attributes": {
-                  "parent": "bettercombat:battlespade"
-                }
-              }
             }
-          ]
+          ],
+          "config": {
+            "attributes": {
+              "parent": "bettercombat:battlespade"
+            }
+          }
         }
       }
    }
