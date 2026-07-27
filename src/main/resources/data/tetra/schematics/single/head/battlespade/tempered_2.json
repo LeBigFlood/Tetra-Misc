@@ -9,7 +9,7 @@
   "displayType": "improvement",
   "requirement": {
     "type": "tetra:improvement",
-    "improvement": "shovel/tempered",
+    "improvement": "battlespade/tempered",
     "level": 1
   },
   "outcomes": [
@@ -18,7 +18,7 @@
         "hammer_dig": "minecraft:iron"
       },
       "improvements": {
-        "shovel/tempered": 2
+        "battlespade/tempered": 2
       }
     }
   ]

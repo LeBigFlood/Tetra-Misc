@@ -1,6 +1,6 @@
 [
     {
-        "key": "shovel_hone/damage",
+        "key": "battlespade_hone/damage",
         "level": 1,
         "aspects": {
             "honed": 1
@@ -10,7 +10,7 @@
         }
     },
     {
-        "key": "shovel_hone/damage",
+        "key": "battlespade_hone/damage",
         "level": 2,
         "aspects": {
             "honed": 2
@@ -20,7 +20,7 @@
         }
     },
     {
-        "key": "shovel_hone/damage",
+        "key": "battlespade_hone/damage",
         "level": 3,
         "integrity": -1,
         "aspects": {
@@ -31,7 +31,7 @@
         }
     },
     {
-        "key": "shovel_hone/damage",
+        "key": "battlespade_hone/damage",
         "level": 4,
         "integrity": -1,
         "aspects": {
@@ -42,7 +42,7 @@
         }
     },
     {
-        "key": "shovel_hone/damage",
+        "key": "battlespade_hone/damage",
         "level": 5,
         "integrity": -2,
         "aspects": {

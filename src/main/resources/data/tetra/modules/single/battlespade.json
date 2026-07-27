@@ -1,0 +1,62 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "single/head"
+  ],
+  "improvements": [
+    "tetra:single/shovel/",
+    "tetra:single/shared_head/",
+    "tetra:single/shared/",
+    "tetra:shared/"
+  ],
+  "variants": [
+    {
+      "materials": [ "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:gem/" ],
+      "key": "battlespade/",
+      "attributes": {
+        "generic.attack_damage": -0.5,
+        "generic.attack_speed": -0.9
+      },
+      "tools": {
+        "shovel_flatten": 1,
+        "dowse": 1
+      },
+      "aspects": {
+        "edged_weapon": 1,
+        "blunt_weapon": 1,
+        "block_breaker": 2,
+        "breakable": 2
+      },
+      "durability": -20,
+      "extract": {
+        "primaryAttributes": {
+          "generic.attack_damage": 1
+        },
+        "secondaryAttribute": {
+          "generic.attack_damage": 0.5,
+          "generic.attack_speed": -0.08
+        },
+        "secondaryEffects": {
+          "stun": [ 3, 0.5 ]
+        },
+        "tools": {
+          "shovel_dig": [ 0.75, 0.5 ]
+        },
+        "durability": 0.9,
+        "integrity": -1,
+        "magicCapacity": 1,
+        "glyph": {
+          "textureX": 176,
+          "textureY": 32
+        },
+        "availableTextures": [ "crude", "metal", "shiny" ],
+        "models": [
+          {
+            "location": "tetra:item/module/single/head/battlespade/"
+          }
+        ]
+      }
+    }
+  ]
+}

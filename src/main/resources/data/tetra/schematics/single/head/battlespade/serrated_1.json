@@ -19,13 +19,13 @@
             "type": "tetra:aspect",
             "aspect": "blunt_weapon"
           }
-       ]
+        ]
       },
       {
         "type": "tetra:not",
         "requirement": {
           "type": "tetra:improvement",
-          "improvement": "shovel/tempered"
+          "improvement": "battlespade/serrated"
         }
       }
     ]
@@ -36,7 +36,7 @@
         "hammer_dig": "minecraft:stone"
       },
       "improvements": {
-        "shovel/tempered": 1
+        "battlespade/serrated": 1
       }
     }
   ]

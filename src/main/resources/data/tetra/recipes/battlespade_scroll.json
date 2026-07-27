@@ -28,8 +28,8 @@
       "BlockEntityTag": {
         "data": [
           {
-            "key": "warforge/shovel",
-            "schematics": [ "tetra:warforge/shovel" ],
+            "key": "single/battlespade",
+            "schematics": [ "tetra:single/battlespade" ],
             "intricate": false,
             "material": 2,
             "ribbon": "FFF92B",

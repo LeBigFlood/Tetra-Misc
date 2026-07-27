@@ -1,0 +1,66 @@
+{
+    "replace": true,
+    "slots": [
+      "single/head"
+    ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+      "textureX": 176,
+      "textureY": 32
+    },
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:locked",
+        "key": "tetra:warforge/adze"
+      },
+      {
+        "type": "tetra:or",
+        "requirements": [
+          {
+            "type": "tetra:module",
+            "module": "double/adze_right"
+          },
+          {
+            "type": "tetra:module",
+            "module": "double/adze_left"
+          }
+        ]
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:improvement",
+          "improvement": "double/warforged"
+        }
+      }
+    ]
+  },
+    "translation": {
+      "primaryAttributes": {
+        "generic.attack_damage": 3
+      },
+      "secondaryAttribute": {
+        "generic.attack_damage": 2,
+        "generic.attack_speed": -1
+      },
+      "secondaryEffects": {
+        "stun": 1
+      },
+      "tools": {
+        "shovel_dig": [2, 1]
+      },
+      "durability": 3,
+      "integrity": -3,
+      "magicCapacity": 3
+    },
+    "outcomes": [
+      {
+        "materials": ["tetra:wood/", "tetra:stone/", "tetra:metal/", "tetra:gem/"],
+        "moduleKey": "single/battlespade",
+        "moduleVariant": "battlespade/"
+      }
+   ]
+}

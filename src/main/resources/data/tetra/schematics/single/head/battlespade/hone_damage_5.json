@@ -14,7 +14,7 @@
     },
     "requirement": {
         "type": "tetra:improvement",
-        "improvement": "shovel_hone/damage",
+        "improvement": "battlespade_hone/damage",
         "level": 4
     },
     "outcomes": [
@@ -23,7 +23,7 @@
                 "hammer_dig": "minecraft:stone"
             },
             "improvements": {
-                "shovel_hone/damage": 5
+                "battlespade_hone/damage": 5
             }
         }
     ]
