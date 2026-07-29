@@ -1,0 +1,57 @@
+{
+  "replace": true,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ],
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:material",
+        "material": {
+          "items": [
+            "alexscaves:fissile_core"
+          ]
+        }
+      },
+      {
+        "type": "tetra:slot",
+        "slot": "double/head_left"
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "type": "tetra:apply_list",
+      "effects": [
+        {
+          "outcome": {
+            "type": "tetra:spawn_effect_cloud",
+            "effect": "alexscaves:irradiated",
+            "amplifier": 2,
+            "duration": 6000,
+            "cloudDuration": 1200,
+            "radius": 5
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:per_slot",
+            "outcome": {
+              "type": "tetra:apply_improvements",
+              "improvements": {
+                "irradiation": 0
+              }
+            },
+            "slots": [
+              "double/head_left"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

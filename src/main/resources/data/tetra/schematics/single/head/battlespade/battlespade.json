@@ -11,13 +11,8 @@
       "textureX": 0
     },
   "requirement": {
-    "type": "tetra:and",
-    "requirements": [
-      {
         "type": "tetra:locked",
         "key": "tetra:single/battlespade"
-      }
-    ]
   },
     "translation": {
       "primaryAttributes": {

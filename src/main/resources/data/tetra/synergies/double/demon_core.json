@@ -1,0 +1,14 @@
+[
+  {
+    "modules": [ "double/fissile_core_housing", "double/fissile_core_cover" ],
+    "name": "double/demon_core",
+    "attributes": {
+      "generic.attack_damage": 2,
+      "generic.max_health": -2
+    },
+    "effects": {
+      "unstable": 25,
+      "crushing": 2
+    }
+  }
+]

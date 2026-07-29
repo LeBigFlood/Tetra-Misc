@@ -80,14 +80,11 @@
   "item.tetra.scroll.single/battlespade.prefix": "Tools of War, Chapter 9",
   "item.tetra.scroll.single/battlespade.name": "Battlespades",
   "item.tetra.scroll.single/battlespade.description": "Contains various plans on how to make combat-oriented shovels, allows construction of battlespades in a workbench",
-
-
   "tetra.module.single/battlespade.item_name": "Battlespade",
   "tetra.module.single/battlespade.name": "Battlespade",
   "tetra.module.single/battlespade.description": "A battlespade, sharp and weighty - able to both hack and bludgeon.",
   "tetra.module.single/battlespade.material_name": "%s battlespade",
   "tetra.module.single/battlespade.prefix": "%s",
-
 
   "tetra/schematic/single/head/battlespade/battlespade.name": "Battlespade",
   "tetra/schematic/single/head/battlespade/battlespade.description": "Forge a combat-oriented shovel from the given material. Battlespades are able to stun enemies. \nProvides passive effects based on the tool's modules.\n \nMaterial §fhardness§r increases §fdamage§r.\nMaterial §fdensity§r slightly increases §fdamage§r.",
@@ -105,7 +102,6 @@
   "tetra/schematic/single/head/battlespade/serrated_3.name": "Hone: Serrated III",
   "tetra/schematic/single/head/battlespade/serrated_3.description": "Further hone the serrated improvement, increases the damage dealt to 16.",
 
-
   "tetra.improvement.battlespade/serrated.name": "Serrated",
   "tetra.improvement.battlespade/serrated.prefix": "Serrated",
   "tetra.improvement.battlespade/serrated.description": "Attacks may inflict bleed",
@@ -115,12 +111,37 @@
 
 
 
+  "item.tetra.scroll.demon_core.prefix": "Scheme",
+  "item.tetra.scroll.demon_core.name": "Criticality Calibration",
+  "item.tetra.scroll.demon_core.description": "Contains various plans and instructions on experimentation with Fissile Cores",
+
+  "tetra.module.double/fissile_core_housing.item_name": "Fissile Core Club",
+  "tetra.variant.fissile_core_housing": "Fissile Core Housing",
+  "tetra.variant.fissile_core_cover": "Fissile Core Cover",
+  "tetra.module.double/fissile_core_housing.name": "Fissile Core Housing",
+  "tetra.module.double/fissile_core_housing.description": "A Fissile Core in it's housing, highly unstable and radioactive, used as a hammer head.\n  \nFurther covering the core is a bad idea.",
+  "tetra.module.double/fissile_core_cover.name": "Fissile Core Cover",
+  "tetra.module.double/fissile_core_cover.description": "A dense, thick cover put over the Fissile Core. The Core is now in a *very* delicate state between stable fission and criticality.",
+  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.name": "Fissile Core",
+  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.description": "Attach a Fissile Core to the left side of the handle, to be used as a hammer head.",
+  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.name": "Fissile Core Cover",
+  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.description": "Cover the previously attached Fissile Core with a particle-reflecting shell.\n  \n§fDoing this will have consequences.§r You have been warned.",
+  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.slot1": "Fissile Core",
+  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.slot1": "Fissile Core",
+  "tetra.synergy.double/demon_core": "Gamma Hammer",
+
+
+
 
 
   "tetra.improvement.necromium_slowness.name": "Slowing",
   "tetra.improvement.necromium_slowness.description": "Slows attacked entities",
   "tetra.improvement.blastproof.name": "Blast-proof",
   "tetra.improvement.blastproof.description": "Increased resistance to kinetic impacts",
+  "tetra.improvement.irradiation.name": "Irradiating",
+  "tetra.improvement.irradiation.description": "Inflicts debuffs unto attacked entities after a delay",
+  "tetra.improvement.heavy_irradiation.name": "Heavily Irradiating",
+  "tetra.improvement.heavy_irradiation.description": "Inflicts grievous debuffs unto attacked entities a delay",
   "tetra.material.feature.necromium_slowness": "Slowing",
   "tetra.material.feature.necromium_slowness.tooltip": "Tool modules crafted from necromium will apply slowness onto enemies when attacking",
   "tetra.material.feature.blastproof": "Blast-proof",

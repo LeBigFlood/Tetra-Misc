@@ -1,0 +1,117 @@
+{
+  "replace": true,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ],
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "module": "double/fissile_core_housing_left",
+        "variant": "fissile_core_housing",
+        "anySlot": true
+      },
+      {
+        "type": "tetra:material",
+        "material": {
+          "items": [
+            "alexscaves:fissile_core"
+          ]
+        }
+      },
+      {
+        "type": "tetra:slot",
+        "slot": "double/head_right"
+        }
+    ]
+  },
+  "outcomes": [
+    {
+      "type": "tetra:apply_list",
+      "effects": [
+        {
+          "outcome": {
+            "type": "tetra:spawn_effect_cloud",
+            "effect": "alexscaves:irradiated",
+            "amplifier": 9,
+            "duration": 12000,
+            "cloudDuration": 1200,
+            "radius": 10
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:spawn_effect_cloud",
+            "effect": "minecraft:instant_damage",
+            "amplifier": 2,
+            "duration": 20,
+            "cloudDuration": 40,
+            "radius": 6
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:spawn_effect_cloud",
+            "effect": "minecraft:poison",
+            "amplifier": 2,
+            "duration": 400,
+            "cloudDuration": 40,
+            "radius": 8
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:spawn_effect_cloud",
+            "effect": "minecraft:weakness",
+            "amplifier": 2,
+            "duration": 6000,
+            "cloudDuration": 40,
+            "radius": 8
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:spawn_effect_cloud",
+            "effect": "minecraft:mining_fatigue",
+            "amplifier": 3,
+            "duration": 6000,
+            "cloudDuration": 40,
+            "radius": 8
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:per_slot",
+            "outcome": {
+              "type": "tetra:remove_improvements",
+              "improvements": [
+                "irradiation"
+              ]
+            },
+            "slots": [
+              "double/head_left"
+            ]
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:per_slot",
+            "outcome": {
+              "type": "tetra:apply_improvements",
+              "improvements": {
+                "heavy_irradiation": 0
+              }
+            },
+            "slots": [
+              "double/head_left"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

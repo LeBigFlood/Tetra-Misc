@@ -1,0 +1,36 @@
+{
+  "replace": true,
+  "slots": [
+    "double/head_left"
+  ],
+  "keySuffixes": [
+    "_left"
+  ],
+  "materialSlotCount": 1,
+  "materialRevealSlot": 0,
+  "rarity": "temporary",
+  "displayType": "major",
+  "requirement": {
+    "type": "tetra:not",
+    "requirement": {
+      "type": "tetra:module",
+      "module": "double/fissile_core_housing_left",
+      "variant": "fissile_core_housing"
+    }
+  },
+  "glyph": {
+    "tint": "3AFF41",
+    "textureLocation": "tetra:textures/gui/misc_glyph.png",
+    "textureX": 0,
+    "textureY": 16
+  },
+  "outcomes": [
+    {
+      "material": {
+        "items": [ "alexscaves:fissile_core" ]
+      },
+      "moduleKey": "double/fissile_core_housing",
+      "moduleVariant": "fissile_core_housing"
+    }
+  ]
+}

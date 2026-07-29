@@ -23,6 +23,15 @@
             }
           }
         }
+      },
+    "double/head_left": {
+      "double/fissile_core_housing_left": {
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:mace"
+          }
+        }
       }
-   }
+    }
+  }
 }

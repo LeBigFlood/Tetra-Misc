@@ -1,0 +1,60 @@
+{
+  "trigger": "tetra:apply_hit_effects",
+  "effect": "heavy_irradiation",
+  "outcome": {
+    "type": "tetra:multiple",
+    "outcomes": [
+      {
+        "type": "tetra:apply_effect",
+        "effect": "alexscaves:irradiated",
+        "entity": "target",
+        "source": "attacker",
+        "duration": 200,
+        "amplifier": 1,
+        "visible": false,
+        "stackDurationCap": 200,
+        "stackAmplifierCap": 3
+      },
+      {
+        "type": "tetra:delay",
+        "delay": 20,
+        "outcome": {
+          "type": "tetra:apply_effect",
+          "effect": "minecraft:weakness",
+          "entity": "target",
+          "source": "attacker",
+          "duration": 200,
+          "amplifier": 2,
+          "visible": true,
+          "stackDurationCap": 400,
+          "stackAmplifierCap": 2
+        }
+      },
+      {
+        "type": "tetra:delay",
+        "delay": 60,
+        "outcome": {
+          "type": "tetra:apply_effect",
+          "entity": "target",
+          "source": "attacker",
+          "effect": "minecraft:poison",
+          "duration": 100,
+          "amplifier": 1,
+          "visible": true,
+          "stackDurationCap": 200,
+          "stackAmplifierCap": 3
+        }
+      },
+      {
+        "type": "tetra:delay",
+        "delay": 100,
+        "outcome": {
+          "type": "tetra:damage_entity",
+          "entity": "target",
+          "amount": 10,
+          "damageType": "tetra:bleeding"
+        }
+      }
+    ]
+  }
+}

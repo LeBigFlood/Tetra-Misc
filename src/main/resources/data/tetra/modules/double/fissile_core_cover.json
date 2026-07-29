@@ -1,0 +1,50 @@
+{
+  "replace": true,
+  "type": "tetra:multi_major_module",
+  "slots": [
+    "double/head_right"
+  ],
+  "slotSuffixes": [
+    "_right"
+  ],
+  "improvements": [
+    "tetra:double/hammer/",
+    "tetra:double/shared_head/",
+    "tetra:double/shared/",
+    "tetra:shared/"
+  ],
+  "variants": [
+    {
+      "key": "fissile_core_cover",
+      "integrity": -2,
+      "attributes": {
+        "generic.attack_speed": -1,
+        "generic.max_health": -3
+      },
+      "aspects": {
+        "breakable": 2,
+        "bluntWeapon": 2
+      },
+      "effects": {
+        "fierySelf": [ 1, 0.2 ]
+      },
+      "tools": {
+        "hammer_dig": [ 1, 1 ]
+      },
+      "durability": 973,
+      "magicCapacity": 0,
+      "rarity": "EPIC",
+      "glyph": {
+        "tint": "3AFF41",
+        "textureLocation": "tetra:textures/gui/misc_glyph.png",
+        "textureY": 16,
+        "textureX": 16
+      },
+      "models": [
+        {
+          "location": "tetra:item/module/double/head/fissile_core_hammer/demon_core"
+        }
+      ]
+    }
+  ]
+}

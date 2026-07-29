@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "rcr",
+    "pbp",
+    "iii"
+  ],
+  "key": {
+    "c": {
+      "item": "alexscaves:fissile_core"
+    },
+    "r": {
+      "item": "alexscaves:radrock"
+    },
+    "p": {
+      "item": "alexscaves:polymer_plate"
+    },
+    "i": {
+      "item": "minecraft:iron_ingot"
+    },
+    "b": {
+      "item": "minecraft:book"
+    }
+  },
+  "result": {
+    "item": "tetra:scroll_rolled",
+    "count": 1,
+    "nbt": {
+      "BlockEntityTag": {
+        "data": [
+          {
+            "key": "demon_core",
+            "schematics": [ "tetra:demon_core" ],
+            "intricate": false,
+            "material": 1,
+            "ribbon": "27F027",
+            "glyphs": [ 6, 3, 10, 2 ]
+          }
+        ]
+      }
+    }
+  }
+}
