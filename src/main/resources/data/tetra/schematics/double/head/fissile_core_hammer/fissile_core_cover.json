@@ -38,6 +38,9 @@
       "material": {
         "items": [ "alexscaves:fissile_core" ]
       },
+      "requiredTools": {
+        "cut": "minecraft:wood"
+      },
       "moduleKey": "double/fissile_core_cover",
       "moduleVariant": "fissile_core_cover"
     }

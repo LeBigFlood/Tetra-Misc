@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "item": "alexscaves:nuclear_bomb"
+    },
+    "title": {
+      "translate": "tetra.advancements.upgrades.demon_core_hammer.title"
+    },
+    "description": {
+      "translate": "tetra.advancements.upgrades.demon_core_hammer.description"
+    },
+    "frame": "challenge",
+    "hidden": true
+  },
+  "parent": "tetra:upgrades/fissile_core_hammer",
+  "criteria": {
+    "head_left": {
+      "trigger": "tetra:craft_module",
+      "conditions": {
+        "slot": "double/head_left",
+        "variant": "fissile_core_housing"
+      },
+      "head_left": {
+        "trigger": "tetra:craft_module",
+        "conditions": {
+          "slot": "double/head_right",
+          "variant": "fissile_core_cover"
+        }
+      }
+    },
+    "effects": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "minecraft:weakness": {
+            "amplifier": 2,
+            "duration": {
+              "min": 5980,
+              "max": 6000
+             }
+          },
+          "minecraft:mining_fatigue": {
+           "amplifier": 3,
+           "duration": {
+             "min": 5980,
+             "max": 6000
+            }
+         },
+          "minecraft:poison": {
+           "amplifier": 2,
+           "duration": {
+             "min": 380,
+             "max": 400
+            }
+         },
+          "alexscaves:irradiated": {
+           "amplifier": 9,
+           "duration": {
+             "min": 11980,
+             "max": 12000
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 100
+  }
+}

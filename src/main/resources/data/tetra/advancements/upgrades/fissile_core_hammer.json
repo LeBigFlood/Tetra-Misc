@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "alexscaves:fissile_core"
+    },
+    "title": {
+      "translate": "tetra.advancements.upgrades.fissile_core_hammer.title"
+    },
+    "description": {
+      "translate": "tetra.advancements.upgrades.fissile_core_hammer.description"
+    },
+    "frame": "task",
+    "hidden": true
+  },
+  "parent": "tetra:upgrades/workbench",
+  "criteria": {
+    "head_left": {
+      "trigger": "tetra:craft_module",
+      "conditions": {
+        "slot": "double/head_left",
+        "variant": "fissile_core_housing"
+      }
+    }
+  }
+}

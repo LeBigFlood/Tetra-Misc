@@ -113,7 +113,7 @@
 
   "item.tetra.scroll.demon_core.prefix": "Scheme",
   "item.tetra.scroll.demon_core.name": "Criticality Calibration",
-  "item.tetra.scroll.demon_core.description": "Contains various plans and instructions on experimentation with Fissile Cores",
+  "item.tetra.scroll.demon_core.description": "Contains instructions detailing Fissile Core calibration\nA section appears to be scratched out - a tool with a thin, flat head is depicted near it",
 
   "tetra.module.double/fissile_core_housing.item_name": "Fissile Core Club",
   "tetra.variant.fissile_core_housing": "Fissile Core Housing",
@@ -125,7 +125,7 @@
   "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.name": "Fissile Core",
   "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.description": "Attach a Fissile Core to the left side of the handle, to be used as a hammer head.",
   "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.name": "Fissile Core Cover",
-  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.description": "Cover the previously attached Fissile Core with a particle-reflecting shell.\n  \n§fDoing this will have consequences.§r You have been warned.",
+  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.description": "Cover the previously attached Fissile Core with a particle-reflecting shell.\nAs the tool depicted in the scroll appears to be of times long gone, a §fknife§r will be used in it's place.\n  \nThis seems like a bad idea.",
   "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.slot1": "Fissile Core",
   "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.slot1": "Fissile Core",
   "tetra.synergy.double/demon_core": "Gamma Hammer",
@@ -145,6 +145,14 @@
   "tetra.material.feature.necromium_slowness": "Slowing",
   "tetra.material.feature.necromium_slowness.tooltip": "Tool modules crafted from necromium will apply slowness onto enemies when attacking",
   "tetra.material.feature.blastproof": "Blast-proof",
-  "tetra.material.feature.blastproof.tooltip": "Modules crafted are resistant to kinetic impacts"
+  "tetra.material.feature.blastproof.tooltip": "Modules crafted are resistant to kinetic impacts",
 
+
+
+
+
+  "tetra.advancements.upgrades.fissile_core_hammer.title": "Tickling the Dragon's Tail",
+  "tetra.advancements.upgrades.fissile_core_hammer.description": "Contruct a hammer from incredibly questionable materials\n\n§7Perhaps there is something more to this?",
+  "tetra.advancements.upgrades.demon_core_hammer.title": "Well, That Does it",
+  "tetra.advancements.upgrades.demon_core_hammer.description": "Replicate a nuclear incident and experience the consequences"
 }
