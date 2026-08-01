@@ -6,6 +6,9 @@
       "generic.attack_damage": 2,
       "generic.max_health": -2
     },
+    "tools": {
+      "hammer_dig": 1
+    },
     "effects": {
       "unstable": 25,
       "crushing": 2

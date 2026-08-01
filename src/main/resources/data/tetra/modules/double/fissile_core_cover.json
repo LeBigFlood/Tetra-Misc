@@ -29,7 +29,7 @@
         "fierySelf": [ 1, 0.2 ]
       },
       "tools": {
-        "hammer_dig": [ 1, 1 ]
+        "hammer_dig": [ 0, 4 ]
       },
       "durability": 973,
       "magicCapacity": 0,

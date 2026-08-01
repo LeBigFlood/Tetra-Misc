@@ -33,7 +33,7 @@
         "crushing": 6
       },
       "tools": {
-        "hammer_dig": [ 5, 2 ]
+        "hammer_dig": [ 5, 4 ]
       },
       "durability": 973,
       "magicCapacity": 0,
