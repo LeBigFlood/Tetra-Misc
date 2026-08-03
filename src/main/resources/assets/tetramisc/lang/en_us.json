@@ -3,19 +3,19 @@
   "tetra.material.nightmare_claw.prefix": "Nightmare Claw",
   "tetra.material.thrasher_tooth": "Thrasher Tooth",
   "tetra.material.thrasher_tooth.prefix": "Thrasher Tooth",
-
+  "tetra.material.hound_leader_fang": "Hound Leader Fang",
+  "tetra.material.hound_leader_fang.prefix": "Hound Fang",
+  "tetra.material.corrodent_teeth": "Corrodent Teeth",
+  "tetra.material.corrodent_teeth.prefix": "Corrodent Tooth",
 
   "tetra.material.manaweave_cloth": "Manaweave Cloth",
   "tetra.material.manaweave_cloth.prefix": "Manaweave",
 
-
   "tetra.material.animal_fur": "Animal Fur",
   "tetra.material.animal_fur.prefix": "Animal Fur",
 
-
   "tetra.material.spinel": "Spinel",
   "tetra.material.spinel.prefix": "Spinel",
-
 
   "tetra.material.dark_metal": "Dark Metal",
   "tetra.material.dark_metal.prefix": "Dark Metal",
@@ -23,7 +23,6 @@
   "tetra.material.gaiasteel.prefix": "Gaiasteel",
   "tetra.material.necromium": "Necromium",
   "tetra.material.necromium.prefix": "Necromium",
-
 
   "tetra.material.polymer_plate": "Polymer Plate",
   "tetra.material.polymer_plate.prefix": "Polymer plated",
@@ -36,16 +35,13 @@
   "tetra.material.living_flesh": "Living Flesh",
   "tetra.material.living_flesh.prefix": "Sanguine",
 
-
   "tetra.material.bone_handle": "Bone Handle",
   "tetra.material.bone_handle.prefix": "Bone Handle",
   "tetra.material.prismarine_rod": "Prismarine Rod",
   "tetra.material.prismarine_rod.prefix": "Prismarine Rod",
 
-
   "tetra.material.snail_shell": "Snail Shell",
   "tetra.material.snail_shell.prefix": "Snail Shell",
-
 
   "tetra.material.dragonskin": "Dragonskin",
   "tetra.material.dragonskin.prefix": "Dragonskin",
@@ -56,35 +52,57 @@
   "tetra.material.seal_leather_gray": "Seal Leather",
   "tetra.material.seal_leather_gray.prefix": "Seal Leather",
 
-
   "tetra.material.socket_mana_lapis": "Mana Lapis socket",
   "tetra.material.socket_mana_lapis.prefix": "§bMana Lapis§r",
   "tetra.material.socket_elven_lapis": "Elven Lapis socket",
   "tetra.material.socket_elven_lapis.prefix": "§dElven Lapis§r",
 
+  "tetra.material.cinderblock": "Cinder Brick",
+  "tetra.material.cinderblock.prefix": "Cinderblock",
 
 
 
 
-  "tetra.variant_category.plating.label": "Plating",
+
   "tetra_sight.category.plating": "plating",
   "tetra.sight.category.reagent": "reagent",
-
-
 
 
 
   "tetra.synergy.single/battlespade": "Battlespade",
   "tetra.synergy.single/warspade": "Warspade",
   "tetra.synergy.single/shavelin": "Shavelin",
+  "tetra.synergy.double/demon_core": "Gamma Hammer",
+
+
+
   "item.tetra.scroll.single/battlespade.prefix": "Tools of War, Chapter 9",
   "item.tetra.scroll.single/battlespade.name": "Battlespades",
   "item.tetra.scroll.single/battlespade.description": "Contains various plans on how to make combat-oriented shovels, allows construction of battlespades in a workbench",
+  "item.tetra.scroll.demon_core.prefix": "Scheme",
+  "item.tetra.scroll.demon_core.name": "Criticality Calibration",
+  "item.tetra.scroll.demon_core.description": "Contains instructions detailing Fissile Core calibration\nA section appears to be scratched out - a tool with a thin, flat head is depicted near it",
+
+
+
   "tetra.module.single/battlespade.item_name": "Battlespade",
   "tetra.module.single/battlespade.name": "Battlespade",
   "tetra.module.single/battlespade.description": "A battlespade, sharp and weighty - able to both hack and bludgeon.",
   "tetra.module.single/battlespade.material_name": "%s battlespade",
   "tetra.module.single/battlespade.prefix": "%s",
+  "tetra.module.double/fissile_core_housing.name": "Fissile Core Housing",
+  "tetra.module.double/fissile_core_housing.item_name": "Fissile Core Club",
+  "tetra.module.double/fissile_core_housing.description": "A Fissile Core in it's housing, highly unstable and radioactive, used as a hammer head.\n  \nFurther covering the core is a bad idea.",
+  "tetra.module.double/fissile_core_cover.name": "Fissile Core Cover",
+  "tetra.module.double/fissile_core_cover.description": "A dense, thick cover put over the Fissile Core. The Core is now in a *very* delicate state between stable fission and criticality.",
+
+
+
+  "tetra.variant_category.plating.label": "Plating",
+  "tetra.variant.basic_hammer/cinderblock": "Cinderblock hammer",
+  "tetra.variant.basic_hammer/cinderblock.": "",
+
+
 
   "tetra/schematic/single/head/battlespade/battlespade.name": "Battlespade",
   "tetra/schematic/single/head/battlespade/battlespade.description": "Forge a combat-oriented shovel from the given material. Battlespades are able to stun enemies. \nProvides passive effects based on the tool's modules.\n \nMaterial §fhardness§r increases §fdamage§r.\nMaterial §fdensity§r slightly increases §fdamage§r.",
@@ -101,6 +119,26 @@
   "tetra/schematic/single/head/battlespade/serrated_2.description": "Hone the serrated improvement, increases the damage dealt to 8.",
   "tetra/schematic/single/head/battlespade/serrated_3.name": "Hone: Serrated III",
   "tetra/schematic/single/head/battlespade/serrated_3.description": "Further hone the serrated improvement, increases the damage dealt to 16.",
+  "tetra/schematic/double/basic_handle/hone_damage_1.name": "Hone: Damage I",
+  "tetra/schematic/double/basic_handle/hone_damage_1.description": "Hone the module to increase the overall damage.",
+  "tetra/schematic/double/basic_handle/hone_damage_2.name": "Hone: Damage II",
+  "tetra/schematic/double/basic_handle/hone_damage_2.description": "Further hone the damage improvement for this module, increasing the damage bonus.",
+  "tetra/schematic/double/basic_handle/hone_damage_3.name": "Hone: Damage III",
+  "tetra/schematic/double/basic_handle/hone_damage_3.description": "Further hone the damage improvement for this module, increasing the damage bonus.",
+  "tetra/schematic/double/basic_handle/hone_damage_4.name": "Hone: Damage IV",
+  "tetra/schematic/double/basic_handle/hone_damage_4.description": "Further hone the damage improvement for this module, increasing the damage bonus.",
+  "tetra/schematic/double/basic_handle/hone_damage_5.name": "Hone: Damage V",
+  "tetra/schematic/double/basic_handle/hone_damage_5.description": "Further hone the damage improvement for this module, increasing the damage bonus.",
+
+
+  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.name": "Fissile Core",
+  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.description": "Attach a Fissile Core to the left side of the handle, to be used as a hammer head.",
+  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.name": "Fissile Core Cover",
+  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.description": "Cover the previously attached Fissile Core with a particle-reflecting shell.\nAs the tool depicted in the scroll appears to be of times long gone, a §fknife§r will be used in it's place.\n  \nThis seems like a bad idea.",
+  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.slot1": "Fissile Core",
+  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.slot1": "Fissile Core",
+
+
 
   "tetra.improvement.battlespade/serrated.name": "Serrated",
   "tetra.improvement.battlespade/serrated.prefix": "Serrated",
@@ -111,26 +149,8 @@
 
 
 
-  "item.tetra.scroll.demon_core.prefix": "Scheme",
-  "item.tetra.scroll.demon_core.name": "Criticality Calibration",
-  "item.tetra.scroll.demon_core.description": "Contains instructions detailing Fissile Core calibration\nA section appears to be scratched out - a tool with a thin, flat head is depicted near it",
-
-  "tetra.module.double/fissile_core_housing.item_name": "Fissile Core Club",
   "tetra.variant.fissile_core_housing": "Fissile Core Housing",
   "tetra.variant.fissile_core_cover": "Fissile Core Cover",
-  "tetra.module.double/fissile_core_housing.name": "Fissile Core Housing",
-  "tetra.module.double/fissile_core_housing.description": "A Fissile Core in it's housing, highly unstable and radioactive, used as a hammer head.\n  \nFurther covering the core is a bad idea.",
-  "tetra.module.double/fissile_core_cover.name": "Fissile Core Cover",
-  "tetra.module.double/fissile_core_cover.description": "A dense, thick cover put over the Fissile Core. The Core is now in a *very* delicate state between stable fission and criticality.",
-  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.name": "Fissile Core",
-  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.description": "Attach a Fissile Core to the left side of the handle, to be used as a hammer head.",
-  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.name": "Fissile Core Cover",
-  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.description": "Cover the previously attached Fissile Core with a particle-reflecting shell.\nAs the tool depicted in the scroll appears to be of times long gone, a §fknife§r will be used in it's place.\n  \nThis seems like a bad idea.",
-  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.slot1": "Fissile Core",
-  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.slot1": "Fissile Core",
-  "tetra.synergy.double/demon_core": "Gamma Hammer",
-
-
 
 
 
@@ -142,12 +162,15 @@
   "tetra.improvement.irradiation.description": "Inflicts debuffs unto attacked entities after a delay",
   "tetra.improvement.heavy_irradiation.name": "Heavily Irradiating",
   "tetra.improvement.heavy_irradiation.description": "Inflicts grievous debuffs unto attacked entities a delay",
+
+
+
   "tetra.material.feature.necromium_slowness": "Slowing",
   "tetra.material.feature.necromium_slowness.tooltip": "Tool modules crafted from necromium will apply slowness onto enemies when attacking",
   "tetra.material.feature.blastproof": "Blast-proof",
-  "tetra.material.feature.blastproof.tooltip": "Modules crafted are resistant to kinetic impacts",
-
-
+  "tetra.material.feature.blastproof.tooltip": "Modules crafted from this material are resistant to kinetic impacts",
+  "tetra.material.feature.ballistic": "Ballistic",
+  "tetra.material.feature.ballistic.tooltip": "Hammer heads crafted from this material make the tool throwable",
 
 
 
