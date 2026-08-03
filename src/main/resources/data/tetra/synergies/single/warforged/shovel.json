@@ -23,7 +23,7 @@
     "name": "single/shavelin",
     "effects": {
       "backstab": 2,
-      "stun": [ -5, 0 ]
+      "stun": [ -5 ]
     },
     "attributes": {
       "generic.attack_damage": -0.75,

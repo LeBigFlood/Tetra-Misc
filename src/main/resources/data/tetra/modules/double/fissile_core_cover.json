@@ -4,6 +4,7 @@
   "slots": [
     "double/head_right"
   ],
+  "renderLayer": "higher",
   "slotSuffixes": [
     "_right"
   ],
