@@ -1,0 +1,15 @@
+{
+  "applicableMaterials": [
+    "!cinderblock"
+  ],
+  "outcomes": [
+    {
+      "materials": [
+        "tetra:stone/alexscaves_cinder_brick"
+      ],
+      "countFactor": 2,
+      "moduleKey": "double/basic_hammer",
+      "moduleVariant": "basic_hammer/"
+    }
+  ]
+}

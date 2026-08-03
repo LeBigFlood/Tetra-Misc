@@ -1,0 +1,21 @@
+[
+  {
+    "moduleVariants": [ "basic_hammer/cinderblock", "basic_hammer/cinderblock" ],
+    "attributes": {
+      "generic.attack_damage": 0.5
+    },
+    "effects": {
+      "throwable": [ 0.1, 0.25 ]
+    }
+  },
+  {
+    "moduleVariants": [ "basic_hammer/cinderblock", "basic_hammer/cinderblock" ],
+    "improvements": ["double/warforged"],
+    "effects": {
+      "crushing": -8,
+      "slam": [ -50, -1.4 ],
+      "armorPenetration": 33,
+      "throwable": 0.25
+    }
+  }
+]
