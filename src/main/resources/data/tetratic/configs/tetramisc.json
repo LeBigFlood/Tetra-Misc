@@ -33,9 +33,59 @@
         }
       },
       "double/basic_hammer_left": {
+        "conditions": [
+          {
+            "type": "improvement",
+            "key": "double/head_left",
+            "improvement": "double/warforged",
+            "config": {
+              "attributes": {
+                "parent": "bettercombat:warhammer"
+              }
+            }
+          }
+        ],
         "config": {
           "attributes": {
             "parent": "bettercombat:cudgel"
+          }
+        }
+      },
+      "double/basic_axe_left": {
+        "conditions": [
+          {
+            "type": "improvement",
+            "key": "double/head_left",
+            "improvement": "double/warforged",
+            "config": {
+              "attributes": {
+                "parent": "bettercombat:waraxe"
+              }
+            }
+          }
+        ],
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:axe"
+          }
+        }
+      },
+      "double/basic_pickaxe_left": {
+        "conditions": [
+          {
+            "type": "improvement",
+            "key": "double/head_left",
+            "improvement": "double/warforged",
+            "config": {
+              "attributes": {
+                "parent": "bettercombat:warpick"
+              }
+            }
+          }
+        ],
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:pickaxe"
           }
         }
       }
