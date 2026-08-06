@@ -165,18 +165,18 @@
   "tetra.improvement.irradiation.name": "Irradiating",
   "tetra.improvement.irradiation.description": "Inflicts debuffs unto attacked entities after a delay",
   "tetra.improvement.heavy_irradiation.name": "Heavily Irradiating",
-  "tetra.improvement.heavy_irradiation.description": "Inflicts grievous debuffs unto attacked entities a delay",
+  "tetra.improvement.heavy_irradiation.description": "Inflicts grievous debuffs unto attacked entities after a delay",
 
 
 
-  "tetra.material.feature.necromium_slowness": "Slowing",
-  "tetra.material.feature.necromium_slowness.tooltip": "Tool modules crafted from this material afflict targets with §fSlowness§r\nArmor modules crafted from this material afflict attackers with §fSlowness§r",
+  "tetra.material.feature.slowness_affliction": "Slowing",
+  "tetra.material.feature.slowness_affliction.tooltip": "Tool modules crafted from this material afflict targets with §fSlowness§r\nArmor modules crafted from this material afflict attackers with §fSlowness§r",
   "tetra.material.feature.blastproof": "Blast-proof",
   "tetra.material.feature.blastproof.tooltip": "Modules crafted from this material provide explosive damage reduction",
   "tetra.material.feature.lifesteal": "Lifesteal",
   "tetra.material.feature.lifesteal.tooltip": "Modules crafted from this material allow recovering health by dealing damage",
   "tetra.material.feature.illager_resistance": "Illager Resist",
-  "tetra.material.feature.illager_resistance": "Modules crafted from this material provide additional resistance against Illagers-inflicted damage",
+  "tetra.material.feature.illager_resistance.tooltip": "Modules crafted from this material provide additional resistance against Illagers-inflicted damage",
   "tetra.material.feature.ballistic": "Ballistic",
   "tetra.material.feature.ballistic.tooltip": "Hammer heads crafted from this material make the tool throwable",
 
