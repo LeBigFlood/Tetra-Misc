@@ -1,0 +1,36 @@
+{
+  "key": "serrated_shark_tooth",
+  "category": "tooth",
+  "primary": 5.6,
+  "secondary": 2.1,
+  "tertiary": 1.2,
+  "durability": 451,
+  "integrityCost": 2,
+  "integrityGain": 5,
+  "magicCapacity": 90,
+  "toolLevel": "minecraft:iron",
+  "toolEfficiency": 6.5,
+  "tints": {
+    "glyph": "F6ECCA",
+    "texture": "F6ECCA"
+  },
+  "effects": {
+    "bleeding": 2
+  },
+  "textures": [
+    "bone",
+    "crude"
+  ],
+  "material": {
+    "items": [ "alexsmobs:serrated_shark_tooth" ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "alexsmobs"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "key": "whale_tooth",
+  "category": "tooth",
+  "primary": 5.5,
+  "secondary": 3,
+  "tertiary": 2,
+  "durability": 750,
+  "integrityCost": 2,
+  "integrityGain": 6,
+  "magicCapacity": 150,
+  "toolLevel": "minecraft:iron",
+  "toolEfficiency": 7,
+  "tints": {
+    "glyph": "EFDFAB",
+    "texture": "EFDFAB"
+  },
+  "textures": [
+    "bone",
+    "crude"
+  ],
+  "material": {
+    "items": [
+      "alexsmobs:cachalot_whale_tooth"
+    ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "alexsmobs"
+    }
+  ]
+}

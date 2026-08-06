@@ -1,0 +1,27 @@
+{
+  "key": "shark_tooth",
+  "category": "tooth",
+  "primary": 5.4,
+  "secondary": 2,
+  "tertiary": 1.2,
+  "durability": 300,
+  "integrityCost": 2,
+  "integrityGain": 5,
+  "magicCapacity": 92,
+  "toolLevel": "minecraft:iron",
+  "toolEfficiency": 6,
+  "tints": {
+    "glyph": "FFFEF3",
+    "texture": "FFFEF3"
+  },
+  "textures": [
+    "bone",
+    "crude"
+  ],
+  "material": {
+    "tag": "forge:shark_tooth"
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  }
+}
