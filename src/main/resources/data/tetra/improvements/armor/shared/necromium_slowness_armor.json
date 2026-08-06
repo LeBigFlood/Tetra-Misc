@@ -1,0 +1,8 @@
+[
+  {
+    "key": "necromium_slowness_armor",
+    "attributes": {
+      "caverns_and_chasms:slowness_infliction": 1
+    }
+  }
+]

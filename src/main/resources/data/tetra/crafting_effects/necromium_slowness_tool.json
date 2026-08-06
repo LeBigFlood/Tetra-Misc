@@ -1,0 +1,51 @@
+{
+  "replace": true,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "caverns_and_chasms"
+    }
+  ],
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:or",
+        "requirements": [
+          {
+            "type": "tetra:aspect",
+            "aspect": "blunt_weapon"
+          },
+          {
+            "type": "tetra:aspect",
+            "aspect": "edged_weapon"
+          },
+          {
+            "type": "tetra:aspect",
+            "aspect": "pointy_weapon"
+          }
+        ]
+      },
+      {
+        "type": "tetra:craft_type",
+        "craft": "module"
+      },
+      {
+        "type": "tetra:material",
+        "material": {
+          "items": [
+            "caverns_and_chasms:necromium_ingot"
+          ]
+        }
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "type": "tetra:apply_improvements",
+      "improvements": {
+        "necromium_slowness_tool": 0
+      }
+    }
+  ]
+}

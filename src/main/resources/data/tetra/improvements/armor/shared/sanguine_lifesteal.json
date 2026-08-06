@@ -1,0 +1,8 @@
+[
+  {
+    "key": "sanguine_lifesteal",
+    "attributes": {
+      "caverns_and_chasms:lifesteal": 0.05
+    }
+  }
+]

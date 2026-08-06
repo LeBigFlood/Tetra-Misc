@@ -14,6 +14,10 @@
         "craft": "module"
       },
       {
+        "type": "tetra:aspect",
+        "aspect": "armor"
+      },
+      {
         "type": "tetra:material",
         "material": {
           "items": [
@@ -27,7 +31,7 @@
     {
       "type": "tetra:apply_improvements",
       "improvements": {
-        "necromium_slowness": 0
+        "necromium_slowness_armor": 0
       }
     }
   ]
