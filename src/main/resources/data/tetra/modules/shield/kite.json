@@ -1,4 +1,10 @@
 {
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "art_of_forging"
+    }
+  ],
     "replace": true,
     "type": "tetra:basic_major_module",
     "slots": [ 
@@ -43,7 +49,7 @@
                     "textureLocation": "tetra:textures/gui/aof_glyph.png",
                     "textureX": 224
                 },
-                "availableTextures": [ "wooden", "metal", "bone", "vent" ],
+                "availableTextures": [ "griefer", "wooden", "metal", "bone", "vent" ],
                 "models": [
                     {
                         "type": "tetra:shield",

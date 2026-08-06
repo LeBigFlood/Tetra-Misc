@@ -15,7 +15,20 @@
     "texture": "B4D02A"
   },
   "textures": [
+    "griefer",
     "metal"
+  ],
+  "textureOverrides": [
+    "item/module/shield/plate/tower",
+    "item/module/shield/plate/kite",
+    "item/module/shield/plate/heater",
+    "item/module/shield/plate/buckler"
+  ],
+  "attributees": {
+    "savage_and_ravage:explosive_damage_reduction": 0.2
+  },
+  "features": [
+    "blastproof"
   ],
   "material": {
     "items": [ "savage_and_ravage:blast_proof_plating" ]
@@ -28,8 +41,5 @@
       "type": "forge:mod_loaded",
       "modid": "savage_and_ravage"
     }
-  ],
-  "features": [
-    "blastproof"
   ]
 }

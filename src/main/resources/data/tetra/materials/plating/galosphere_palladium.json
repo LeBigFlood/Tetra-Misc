@@ -1,0 +1,38 @@
+{
+  "key": "palladium",
+  "category": "plating",
+  "primary": 4.5,
+  "secondary": 3.1,
+  "tertiary": 3.5,
+  "durability": 225,
+  "integrityCost": 1,
+  "integrityGain": 5,
+  "magicCapacity": 108,
+  "toolLevel": 0,
+  "toolEfficiency": 0,
+  "tints": {
+    "glyph": "EBF9FC",
+    "texture": "EBF9FC"
+  },
+  "textures": [
+    "metal"
+  ],
+  "attributes": {
+    "galosphere:illager_resistance": 1
+  },
+  "features": [
+    "illager_resistance"
+  ],
+  "material": {
+    "items": [ "galosphere:palladium_ingot" ]
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "savage_and_ravage"
+    }
+  ]
+}

@@ -1,12 +1,6 @@
 {
   "tetra.material.nightmare_claw": "Nightmare Claw",
   "tetra.material.nightmare_claw.prefix": "Nightmare Claw",
-  "tetra.material.thrasher_tooth": "Thrasher Tooth",
-  "tetra.material.thrasher_tooth.prefix": "Thrasher Tooth",
-  "tetra.material.hound_leader_fang": "Hound Leader Fang",
-  "tetra.material.hound_leader_fang.prefix": "Hound Fang",
-  "tetra.material.corrodent_teeth": "Corrodent Teeth",
-  "tetra.material.corrodent_teeth.prefix": "Corrodent Tooth",
 
   "tetra.material.manaweave_cloth": "Manaweave Cloth",
   "tetra.material.manaweave_cloth.prefix": "Manaweave",
@@ -27,13 +21,15 @@
   "tetra.material.polymer_plate": "Polymer Plate",
   "tetra.material.polymer_plate.prefix": "Polymer plated",
   "tetra.material.dark_metal_plate": "Dark Metal Plate",
-  "tetra.material.dark_metal_plate.prefix": "Dark metal-plated",
+  "tetra.material.dark_metal_plate.prefix": "Dark Metal-plated",
   "tetra.material.blast_proof_plating": "Blast Proof Plating",
   "tetra.material.blast_proof_plating.prefix": "Griefer",
   "tetra.material.vent_plate": "Repurposed plate",
   "tetra.material.vent_plate.prefix": "Repurposed plate",
   "tetra.material.living_flesh": "Living Flesh",
   "tetra.material.living_flesh.prefix": "Sanguine",
+  "tetra.material.palladium": "Palladium",
+  "tetra.material.palladium.prefix": "Palladium",
 
   "tetra.material.bone_handle": "Bone Handle",
   "tetra.material.bone_handle.prefix": "Bone Handle",
@@ -42,6 +38,8 @@
 
   "tetra.material.snail_shell": "Snail Shell",
   "tetra.material.snail_shell.prefix": "Snail Shell",
+  "tetra.material.spiny_shell": "Spiny Shell",
+  "tetra.material.spiny_shell.prefix": "Spiny",
 
   "tetra.material.dragonskin": "Dragonskin",
   "tetra.material.dragonskin.prefix": "Dragonskin",
@@ -60,11 +58,23 @@
   "tetra.material.cinderblock": "Cinder Brick",
   "tetra.material.cinderblock.prefix": "Cinderblock",
 
-
+  "tetra.material.thrasher_tooth": "Thrasher Tooth",
+  "tetra.material.thrasher_tooth.prefix": "Thrasher Tooth",
+  "tetra.material.hound_leader_fang": "Hound Leader Fang",
+  "tetra.material.hound_leader_fang.prefix": "Hound Fang",
+  "tetra.material.corrodent_teeth": "Corrodent Teeth",
+  "tetra.material.corrodent_teeth.prefix": "Corrodent Tooth",
+  "tetra.material.serrated_shark_tooth": "Serrated Shark Tooth",
+  "tetra.material.serrated_shark_tooth.prefix": "Serrated Tooth",
+  "tetra.material.whale_tooth": "Cachalot Whale Tooth",
+  "tetra.material.whale_tooth.prefix": "Whale Tooth",
+  "tetra.material.shark_tooth": "Shark Tooth",
+  "tetra.material.shark_tooth.prefix": "Shark Tooth",
 
 
 
   "tetra_sight.category.plating": "plating",
+  "tetra_sight.category.tooth": "tooth",
   "tetra.sight.category.reagent": "reagent",
 
 
@@ -95,12 +105,6 @@
   "tetra.module.double/fissile_core_housing.description": "A Fissile Core in it's housing, highly unstable and radioactive, used as a hammer head.\n  \nFurther covering the core is a bad idea.",
   "tetra.module.double/fissile_core_cover.name": "Fissile Core Cover",
   "tetra.module.double/fissile_core_cover.description": "A dense, thick cover put over the Fissile Core. The Core is now in a *very* delicate state between stable fission and criticality.",
-
-
-
-  "tetra.variant_category.plating.label": "Plating",
-  "tetra.variant.basic_hammer/cinderblock": "Cinderblock hammer",
-  "tetra.variant.basic_hammer/cinderblock.": "",
 
 
 
@@ -149,15 +153,15 @@
 
 
 
+  "tetra.variant_category.plating.label": "Plating",
+  "tetra.variant_category.tooth.label": "Tooth",
+
+  "tetra.variant.basic_hammer/cinderblock": "Cinderblock hammer",
   "tetra.variant.fissile_core_housing": "Fissile Core Housing",
   "tetra.variant.fissile_core_cover": "Fissile Core Cover",
 
 
 
-  "tetra.improvement.necromium_slowness.name": "Slowing",
-  "tetra.improvement.necromium_slowness.description": "Slows attacked entities",
-  "tetra.improvement.blastproof.name": "Blast-proof",
-  "tetra.improvement.blastproof.description": "Increased resistance to kinetic impacts",
   "tetra.improvement.irradiation.name": "Irradiating",
   "tetra.improvement.irradiation.description": "Inflicts debuffs unto attacked entities after a delay",
   "tetra.improvement.heavy_irradiation.name": "Heavily Irradiating",
@@ -166,9 +170,13 @@
 
 
   "tetra.material.feature.necromium_slowness": "Slowing",
-  "tetra.material.feature.necromium_slowness.tooltip": "Tool modules crafted from necromium will apply slowness onto enemies when attacking",
+  "tetra.material.feature.necromium_slowness.tooltip": "Tool modules crafted from this material afflict targets with §fSlowness§r\nArmor modules crafted from this material afflict attackers with §fSlowness§r",
   "tetra.material.feature.blastproof": "Blast-proof",
-  "tetra.material.feature.blastproof.tooltip": "Modules crafted from this material are resistant to kinetic impacts",
+  "tetra.material.feature.blastproof.tooltip": "Modules crafted from this material provide explosive damage reduction",
+  "tetra.material.feature.lifesteal": "Lifesteal",
+  "tetra.material.feature.lifesteal.tooltip": "Modules crafted from this material allow recovering health by dealing damage",
+  "tetra.material.feature.illager_resistance": "Illager Resist",
+  "tetra.material.feature.illager_resistance": "Modules crafted from this material provide additional resistance against Illagers-inflicted damage",
   "tetra.material.feature.ballistic": "Ballistic",
   "tetra.material.feature.ballistic.tooltip": "Hammer heads crafted from this material make the tool throwable",
 

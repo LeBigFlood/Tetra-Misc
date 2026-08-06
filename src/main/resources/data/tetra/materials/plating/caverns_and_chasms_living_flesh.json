@@ -18,13 +18,16 @@
     "metal",
     "bone"
   ],
+  "attributes": {
+    "caverns_and_chasms:lifesteal": 0.05
+  },
+  "features": [
+    "lifesteal"
+  ],
   "material": {
     "items": [
       "caverns_and_chasms:living_flesh"
     ]
-  },
-  "improvements": {
-    "settled": 1
   },
   "requiredTools": {
     "hammer_dig": "minecraft:iron"

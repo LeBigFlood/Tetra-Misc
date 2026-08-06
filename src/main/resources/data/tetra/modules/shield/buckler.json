@@ -42,7 +42,7 @@
                     "textureX": 48,
                     "textureY": 48
                 },
-                "availableTextures": [ "wooden", "metal", "bone", "vent" ],
+                "availableTextures": [ "griefer", "wooden", "metal", "bone", "vent" ],
                 "models": [
                     {
                         "type": "tetra:shield",
