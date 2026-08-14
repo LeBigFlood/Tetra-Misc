@@ -15,7 +15,7 @@
       "crushing": -8,
       "slam": [ -50, -1.4 ],
       "armorPenetration": 33,
-      "throwable": 0.25
+      "throwable": [ 0, 0.25 ]
     }
   }
 ]

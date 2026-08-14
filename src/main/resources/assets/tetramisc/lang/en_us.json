@@ -68,8 +68,8 @@
   "tetra.material.serrated_shark_tooth.prefix": "Serrated Tooth",
   "tetra.material.whale_tooth": "Cachalot Whale Tooth",
   "tetra.material.whale_tooth.prefix": "Whale Tooth",
-  "tetra.material.shark_tooth": "Shark Tooth",
-  "tetra.material.shark_tooth.prefix": "Shark Tooth",
+  "tetra.material.generic_tooth": "Animal Tooth",
+  "tetra.material.generic_tooth.prefix": "Animal Tooth",
 
 
 
@@ -80,8 +80,9 @@
 
 
   "tetra.synergy.single/battlespade": "Battlespade",
-  "tetra.synergy.single/warspade": "Warspade",
+  "tetra.synergy.single/shavlberd": "Shavlberd",
   "tetra.synergy.single/shavelin": "Shavelin",
+
   "tetra.synergy.double/demon_core": "Gamma Hammer",
 
 
@@ -100,6 +101,13 @@
   "tetra.module.single/battlespade.description": "A battlespade, sharp and weighty - able to both hack and bludgeon.",
   "tetra.module.single/battlespade.material_name": "%s battlespade",
   "tetra.module.single/battlespade.prefix": "%s",
+
+  "tetra.module.polearm/shavlberd.item_name": "Shavlberd",
+  "tetra.module.polearm/shavlberd.name": "Shavlberd",
+  "tetra.module.polearm/shavlberd.description": "A battlespade head, sharp and weighty - attached to a long, leverage-providing shaft.",
+  "tetra.module.polearm/shavlberd.material_name": "%s shavlberd",
+  "tetra.module.polearm/shavlberd.prefix": "%s",
+
   "tetra.module.double/fissile_core_housing.name": "Fissile Core Housing",
   "tetra.module.double/fissile_core_housing.item_name": "Fissile Core Club",
   "tetra.module.double/fissile_core_housing.description": "A Fissile Core in it's housing, highly unstable and radioactive, used as a hammer head.\n  \nFurther covering the core is a bad idea.",
@@ -134,6 +142,9 @@
   "tetra/schematic/double/basic_handle/hone_damage_5.name": "Hone: Damage V",
   "tetra/schematic/double/basic_handle/hone_damage_5.description": "Further hone the damage improvement for this module, increasing the damage bonus.",
 
+  "tetra/schematic/polearm/shavlberd.name": "Shavlberd head",
+  "tetra/schematic/polearm/shavlberd.description": "Forge a combat-oriented shovel from the given material. Battlespades are able to stun enemies.",
+  "tetra/schematic/polearm/shavlberd.slot1": "Head material",
 
   "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.name": "Fissile Core",
   "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.description": "Attach a Fissile Core to the left side of the handle, to be used as a hammer head.",
@@ -172,11 +183,13 @@
   "tetra.material.feature.slowness_affliction": "Slowing",
   "tetra.material.feature.slowness_affliction.tooltip": "Tool modules crafted from this material afflict targets with §fSlowness§r\nArmor modules crafted from this material afflict attackers with §fSlowness§r",
   "tetra.material.feature.blastproof": "Blast-proof",
-  "tetra.material.feature.blastproof.tooltip": "Modules crafted from this material provide explosive damage reduction",
+  "tetra.material.feature.blastproof.tooltip": "Armor modules crafted from this material provide explosive damage reduction",
   "tetra.material.feature.lifesteal": "Lifesteal",
-  "tetra.material.feature.lifesteal.tooltip": "Modules crafted from this material allow recovering health by dealing damage",
+  "tetra.material.feature.lifesteal.tooltip": "Armor modules crafted from this material allow recovering health by dealing damage",
   "tetra.material.feature.illager_resistance": "Illager Resist",
-  "tetra.material.feature.illager_resistance.tooltip": "Modules crafted from this material provide additional resistance against Illagers-inflicted damage",
+  "tetra.material.feature.illager_resistance.tooltip": "Armor modules crafted from this material provide additional resistance against Illager-inflicted damage",
+  "tetra.material.feature.spiny_shell_thorns": "Thorns",
+  "tetra.material.feature.spiny_shell_thorns.tooltip": "Armor modules crafted from this material are innately enchanted with §fThorns I§r",
   "tetra.material.feature.ballistic": "Ballistic",
   "tetra.material.feature.ballistic.tooltip": "Hammer heads crafted from this material make the tool throwable",
 

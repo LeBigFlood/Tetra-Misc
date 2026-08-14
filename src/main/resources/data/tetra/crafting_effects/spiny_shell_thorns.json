@@ -1,0 +1,38 @@
+{
+  "replace": true,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "born_in_chaos_v1"
+    }
+  ],
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:craft_type",
+        "craft": "module"
+      },
+      {
+        "type": "tetra:aspect",
+        "aspect": "armor"
+      },
+      {
+        "type": "tetra:material",
+        "material": {
+          "items": [
+            "born_in_chaos_v1:spiny_shell"
+          ]
+        }
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "type": "tetra:apply_enchantments",
+      "enchantments": {
+        "minecraft:thorns": 1
+      }
+    }
+  ]
+}

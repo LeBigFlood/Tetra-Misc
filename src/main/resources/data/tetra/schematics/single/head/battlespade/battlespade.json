@@ -33,7 +33,7 @@
     },
     "outcomes": [
       {
-        "materials": ["tetra:wood/", "tetra:stone/", "tetra:metal/", "tetra:gem/"],
+        "materials": ["tetra:wood/", "tetra:stone/", "tetra:metal/", "tetra:gem/", "tetra:bone/"],
         "countFactor": 2,
         "moduleKey": "single/battlespade",
         "moduleVariant": "battlespade/"

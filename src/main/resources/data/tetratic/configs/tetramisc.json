@@ -89,6 +89,15 @@
           }
         }
       }
+    },
+    "polearm/head": {
+      "polearm/shavlberd": {
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:warspade"
+          }
+        }
+      }
     }
   }
 }

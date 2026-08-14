@@ -1,0 +1,42 @@
+{
+  "replace": true,
+  "slots": [
+    "polearm/head"
+  ],
+  "materialSlotCount": 1,
+  "rarity": "temporary",
+  "displayType": "major",
+  "glyph": {
+    "textureLocation": "tetra:textures/gui/misc_glyph.png",
+    "textureX": 0
+  },
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:single/battlespade"
+  },
+  "translation": {
+    "primaryAttributes": {
+      "generic.attack_damage": 3
+    },
+    "secondaryAttributes": {
+      "generic.attack_damage": 1
+    },
+    "secondaryEffects": {
+      "stun": 2
+    },
+    "tools": {
+      "shovel_dig": [2, 2]
+    },
+    "durability": 3,
+    "integrity": -3,
+    "magicCapacity": 3
+  },
+  "outcomes": [
+    {
+      "materials": ["tetra:wood/", "tetra:stone/", "tetra:metal/", "tetra:gem/", "tetra:bone/"],
+      "countFactor": 2,
+      "moduleKey": "polearm/shavlberd",
+      "moduleVariant": "shavlberd/"
+    }
+  ]
+}
