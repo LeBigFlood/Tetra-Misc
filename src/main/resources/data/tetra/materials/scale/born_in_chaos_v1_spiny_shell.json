@@ -1,9 +1,9 @@
 {
   "key": "spiny_shell",
   "category": "scale",
-  "primary": 4.5,
+  "primary": 4.6,
   "secondary": 3,
-  "tertiary": 1,
+  "tertiary": 1.5,
   "durability": 324,
   "integrityCost": 1,
   "integrityGain": 4,
@@ -23,8 +23,11 @@
       "born_in_chaos_v1:spiny_shell"
     ]
   },
+  "features": [
+    "spiny_shell_thorns"
+  ],
   "requiredTools": {
-    "cut": "minecraft:stone"
+    "cut": "minecraft:iron"
   },
   "conditions": [
     {

@@ -1,5 +1,5 @@
 {
-  "key": "shark_tooth",
+  "key": "generic_tooth",
   "category": "tooth",
   "primary": 5.4,
   "secondary": 2,
@@ -19,7 +19,7 @@
     "crude"
   ],
   "material": {
-    "tag": "forge:shark_tooth"
+    "tag": "forge:generic_tooth"
   },
   "requiredTools": {
     "hammer_dig": "minecraft:iron"

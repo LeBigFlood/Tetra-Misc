@@ -8,7 +8,7 @@
   "integrityCost": 2,
   "integrityGain": 6,
   "magicCapacity": 150,
-  "toolLevel": "minecraft:iron",
+  "toolLevel": "minecraft:diamond",
   "toolEfficiency": 7,
   "tints": {
     "glyph": "EFDFAB",

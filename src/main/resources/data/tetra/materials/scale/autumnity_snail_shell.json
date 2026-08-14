@@ -10,9 +10,6 @@
   "magicCapacity": 84,
   "toolLevel": 0,
   "toolEfficiency": 0,
-  "attributes": {
-    "generic.knockback_resistance": 0.4
-  },
   "tints": {
     "glyph": "985a33",
     "texture": "985a33"
@@ -21,6 +18,9 @@
     "crude",
     "default"
   ],
+  "attributes": {
+    "generic.knockback_resistance": 0.4
+  },
   "material": {
     "items": [
       "autumnity:snail_shell_piece"
