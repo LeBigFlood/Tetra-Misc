@@ -1,0 +1,56 @@
+{
+  "replace": true,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "module": "single/energized_core"
+      },
+      {
+        "type": "tetra:schematic",
+        "schematic": "single/head/energized_core/supercharge"
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "type": "tetra:apply_list",
+      "effects": [
+        {
+          "outcome": {
+            "type": "tetra:lightning_strike",
+            "chance": 1
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:lightning_strike",
+            "chance": 0.75,
+            "delayTicks": 20
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:lightning_strike",
+            "chance": 0.75,
+            "delayTicks": 40
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:lightning_strike",
+            "chance": 0.5,
+            "delayTicks": 80
+          }
+        }
+      ]
+    }
+  ]
+}

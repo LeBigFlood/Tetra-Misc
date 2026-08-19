@@ -1,0 +1,48 @@
+{
+  "replace": true,
+  "slots": [ "single/head" ],
+  "materialSlotCount": 1,
+  "rarity": "temporary",
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 128,
+    "textureY": 240
+  },
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:locked",
+        "key": "tetra:energized_core/supercharge"
+      },
+      {
+        "type": "tetra:module",
+        "module": "single/energized_core"
+      },
+      {
+        "type": "tetra:improvement",
+        "improvement": "energized_core/warforged"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:improvement",
+          "improvement": "kataigida"
+        }
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "material": {
+        "items": [ "irons_spellbooks:lightning_upgrade_orb" ]
+      },
+      "requiredTools": {
+        "hammer_dig": "minecraft:diamond"
+      },
+      "improvements": {
+        "kataigida": 0
+      }
+    }
+  ]
+}

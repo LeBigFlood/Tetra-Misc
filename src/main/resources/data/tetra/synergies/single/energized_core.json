@@ -1,0 +1,30 @@
+[
+  {
+    "moduleVariants": [ "energized_core", "basic_handle/copper" ],
+    "attributes": {
+      "generic.attack_speed": 0.35
+    }
+  },
+  {
+    "moduleVariants": [ "energized_core", "long_handle/copper" ],
+    "attributes": {
+      "generic.attack_speed": 0.45
+    }
+  },
+  {
+    "moduleVariants": [ "energized_core", "light_handle/copper" ],
+    "attributes": {
+      "generic.attack_speed": 0.1
+    }
+  },
+  {
+    "moduleVariants": [ "energized_core", "long_handle/copper" ],
+    "improvements": [ "keravnos" ],
+    "name": "energized_core/lightning_strike"
+  },
+  {
+    "moduleVariants": [ "energized_core", "long_handle/copper" ],
+    "improvements": [ "kataigida" ],
+    "name": "energized_core/thunderstorm"
+  }
+]

@@ -22,6 +22,25 @@
               "parent": "bettercombat:battlespade"
             }
           }
+        },
+        "single/energized_core": {
+          "conditions": [
+            {
+              "type": "improvement",
+              "key": "single/head",
+              "improvement": "energized_core/warforged",
+              "config": {
+                "attributes": {
+                  "parent": "bettercombat:warhammer"
+                }
+              }
+            }
+          ],
+          "config": {
+            "attributes": {
+              "parent": "bettercombat:cudgel"
+            }
+          }
         }
       },
     "double/head_left": {

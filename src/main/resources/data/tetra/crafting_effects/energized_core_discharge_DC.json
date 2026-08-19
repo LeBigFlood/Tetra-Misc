@@ -1,0 +1,56 @@
+{
+  "replace": true,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "module": "single/energized_core"
+      },
+      {
+        "type": "tetra:improvement",
+        "improvement": "astrapi"
+      },
+      {
+        "type": "tetra:or",
+        "requirements": [
+          {
+            "type": "tetra:craft_type",
+            "craft": "improvement"
+          },
+          {
+            "type": "tetra:craft_type",
+            "craft": "repair"
+          }
+        ]
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "type": "tetra:apply_list",
+      "effects": [
+        {
+          "outcome": {
+            "type": "tetra:lightning_strike",
+            "chance": 0.33,
+            "delayTicks": 20
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:lightning_strike",
+            "chance": 0.25,
+            "delayTicks": 40
+          }
+        }
+      ]
+    }
+  ]
+}

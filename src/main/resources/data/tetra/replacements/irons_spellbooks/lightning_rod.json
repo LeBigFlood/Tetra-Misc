@@ -1,0 +1,24 @@
+[
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "irons_spellbooks"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "irons_spellbooks:lightning_rod"
+      ]
+    },
+    "item": "tetra:modular_single",
+    "modules": {
+      "single/head": [ "single/energized_core", "energized_core" ],
+      "single/handle": [ "single/long_handle", "long_handle/copper" ]
+    },
+    "improvements": {
+      "single/head:astrapi": 0,
+      "single/handle:workable": 1
+    }
+  }
+]

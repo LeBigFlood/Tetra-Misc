@@ -82,9 +82,9 @@
   "tetra.synergy.single/battlespade": "Battlespade",
   "tetra.synergy.single/shavlberd": "Shavlberd",
   "tetra.synergy.single/shavelin": "Shavelin",
-
   "tetra.synergy.double/demon_core": "Gamma Hammer",
-
+  "tetra.synergy.energized_core/lightning_strike": "§bLightning Strike§r",
+  "tetra.synergy.energized_core/thunderstorm": "§dThunderstorm§r",
 
 
   "item.tetra.scroll.single/battlespade.prefix": "Tools of War, Chapter 9",
@@ -93,7 +93,9 @@
   "item.tetra.scroll.demon_core.prefix": "Scheme",
   "item.tetra.scroll.demon_core.name": "Criticality Calibration",
   "item.tetra.scroll.demon_core.description": "Contains instructions detailing Fissile Core calibration\nA section appears to be scratched out - a tool with a thin, flat head is depicted near it",
-
+  "item.tetra.scroll.energized_core/supercharge.prefix": "Scheme",
+  "item.tetra.scroll.energized_core/supercharge.name": "Electrical Supercharge",
+  "item.tetra.scroll.energized_core/supercharge.description": "Contains various plans on advanced modification of Energized Cores, allows further improvement of Energized Core modules",
 
 
   "tetra.module.single/battlespade.item_name": "Battlespade",
@@ -108,11 +110,15 @@
   "tetra.module.polearm/shavlberd.material_name": "%s shavlberd",
   "tetra.module.polearm/shavlberd.prefix": "%s",
 
-  "tetra.module.double/fissile_core_housing.name": "Fissile Core Housing",
   "tetra.module.double/fissile_core_housing.item_name": "Fissile Core Club",
+  "tetra.module.double/fissile_core_housing.name": "Fissile Core Housing",
   "tetra.module.double/fissile_core_housing.description": "A Fissile Core in it's housing, highly unstable and radioactive, used as a hammer head.\n  \nFurther covering the core is a bad idea.",
   "tetra.module.double/fissile_core_cover.name": "Fissile Core Cover",
   "tetra.module.double/fissile_core_cover.description": "A dense, thick cover put over the Fissile Core. The Core is now in a *very* delicate state between stable fission and criticality.",
+
+  "tetra.module.single/energized_core.item_name": "Lightning Rod",
+  "tetra.module.single/energized_core.name": "Energized Core",
+  "tetra.module.single/energized_core.description": "An Energized Core - a solid chunk of copper, charged with lightning itself - attached to a handle.\n \nFunctions as a bludgeoning weapon.",
 
 
 
@@ -146,12 +152,18 @@
   "tetra/schematic/polearm/shavlberd.description": "Forge a combat-oriented shovel from the given material. Battlespades are able to stun enemies.",
   "tetra/schematic/polearm/shavlberd.slot1": "Head material",
 
-  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.name": "Fissile Core",
-  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.description": "Attach a Fissile Core to the left side of the handle, to be used as a hammer head.",
-  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.name": "Fissile Core Cover",
-  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.description": "Cover the previously attached Fissile Core with a particle-reflecting shell.\nAs the tool depicted in the scroll appears to be of times long gone, a §fknife§r will be used in it's place.\n  \nThis seems like a bad idea.",
-  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_housing.slot1": "Fissile Core",
-  "tetra/schematic/double/head/fissile_core_hammer/fissile_core_cover.slot1": "Fissile Core",
+  "tetra/schematic/double/fissile_core_hammer/fissile_core_housing.name": "Fissile Core",
+  "tetra/schematic/double/fissile_core_hammer/fissile_core_housing.description": "Attach a Fissile Core to the left side of the handle, to be used as a hammer head.",
+  "tetra/schematic/double/fissile_core_hammer/fissile_core_cover.name": "Fissile Core Cover",
+  "tetra/schematic/double/fissile_core_hammer/fissile_core_cover.description": "Cover the previously attached Fissile Core with a particle-reflecting shell.\nAs the tool depicted in the scroll appears to be of times long gone, a §fknife§r will be used in it's place.\n  \n§fThis seems like a bad idea.§r",
+  "tetra/schematic/double/fissile_core_hammer/fissile_core_housing.slot1": "Fissile Core",
+  "tetra/schematic/double/fissile_core_hammer/fissile_core_cover.slot1": "Fissile Core",
+
+  "tetra/schematic/single/head/energized_core/warforge.name": "Warforge",
+  "tetra/schematic/single/head/energized_core/warforge.description": "Warforge the tool to make it much more effective in combat. Offensive capabilites already present §fwill receive enhancements§r.",
+  "tetra/schematic/single/head/energized_core/supercharge.name": "Supercharge",
+  "tetra/schematic/single/head/energized_core/supercharge.description": "Focus the core's charge, reducing it's energy dissipation considerably. As a result, the core's §foffensive capabilities and attunement to magic§r are increased.",
+  "tetra/schematic/single/head/energized_core/supercharge.slot1": "Lightning Upgrade Orb",
 
 
 
@@ -161,6 +173,24 @@
   "tetra.improvement.battlespade/tempered.name": "Tempered",
   "tetra.improvement.battlespade/tempered.prefix": "Tempered",
   "tetra.improvement.battlespade/tempered.description": "Attacks partially ignore armor",
+  "tetra.improvement.battlespade_hone/damage.name": "Hone: Damage",
+  "tetra.improvement.battlespade_hone/damage.description": "Increases damage dealt",
+
+  "tetra.improvement.irradiation.name": "Irradiating",
+  "tetra.improvement.irradiation.description": "Inflicts debuffs unto attacked entities after a delay",
+  "tetra.improvement.heavy_irradiation.name": "Heavily Irradiating",
+  "tetra.improvement.heavy_irradiation.description": "Inflicts grievous debuffs unto attacked entities after a delay",
+
+  "tetra.improvement.energized_core/warforged.name": "Warforged",
+  "tetra.improvement.energized_core/warforged.description": "Makes this tool much more effective in combat",
+  "tetra.improvement.energized_core_hone/damage.name": "Hone: Damage",
+  "tetra.improvement.energized_core_hone/damage.description": "Increases damage dealt",
+  "tetra.improvement.astrapi.name": "Astrapi",
+  "tetra.improvement.astrapi.description": "Attack may deal light lightning damage",
+  "tetra.improvement.keravnos.name": "Keravnos",
+  "tetra.improvement.keravnos.description": "Attack may deal lightning damage",
+  "tetra.improvement.kataigida.name": "Kataigida",
+  "tetra.improvement.kataigida.description": "Attack may deal heavy lightning damage",
 
 
 
@@ -170,28 +200,24 @@
   "tetra.variant.basic_hammer/cinderblock": "Cinderblock hammer",
   "tetra.variant.fissile_core_housing": "Fissile Core Housing",
   "tetra.variant.fissile_core_cover": "Fissile Core Cover",
-
-
-
-  "tetra.improvement.irradiation.name": "Irradiating",
-  "tetra.improvement.irradiation.description": "Inflicts debuffs unto attacked entities after a delay",
-  "tetra.improvement.heavy_irradiation.name": "Heavily Irradiating",
-  "tetra.improvement.heavy_irradiation.description": "Inflicts grievous debuffs unto attacked entities after a delay",
+  "tetra.variant.energized_core": "Energized Core",
 
 
 
   "tetra.material.feature.slowness_affliction": "Slowing",
-  "tetra.material.feature.slowness_affliction.tooltip": "Tool modules crafted from this material afflict targets with §fSlowness§r\nArmor modules crafted from this material afflict attackers with §fSlowness§r",
+  "tetra.material.feature.slowness_affliction.tooltip": "Tool modules crafted from this material §eafflict targets§r with Slowness\nArmor modules crafted from this material §eafflict attackers§r with Slowness",
   "tetra.material.feature.blastproof": "Blast-proof",
-  "tetra.material.feature.blastproof.tooltip": "Armor modules crafted from this material provide explosive damage reduction",
+  "tetra.material.feature.blastproof.tooltip": "Armor modules crafted from this material provide §eexplosive damage reduction§r",
   "tetra.material.feature.lifesteal": "Lifesteal",
-  "tetra.material.feature.lifesteal.tooltip": "Armor modules crafted from this material allow recovering health by dealing damage",
+  "tetra.material.feature.lifesteal.tooltip": "Armor modules crafted from this material §eallow recovery of health through damage dealt§r",
   "tetra.material.feature.illager_resistance": "Illager Resist",
-  "tetra.material.feature.illager_resistance.tooltip": "Armor modules crafted from this material provide additional resistance against Illager-inflicted damage",
+  "tetra.material.feature.illager_resistance.tooltip": "Armor modules crafted from this material provide §eadditional resistance against Illager-inflicted damage§r",
   "tetra.material.feature.spiny_shell_thorns": "Thorns",
-  "tetra.material.feature.spiny_shell_thorns.tooltip": "Armor modules crafted from this material are innately enchanted with §fThorns I§r",
+  "tetra.material.feature.spiny_shell_thorns.tooltip": "Armor modules crafted from this material are innately enchanted with §eThorns I§r",
   "tetra.material.feature.ballistic": "Ballistic",
-  "tetra.material.feature.ballistic.tooltip": "Hammer heads crafted from this material make the tool throwable",
+  "tetra.material.feature.ballistic.tooltip": "Hammer heads crafted from this material §emake the tool throwable§r",
+  "tetra.material.feature.magical": "Magical",
+  "tetra.material.feature.magical.tooltip": "Modules crafted from this material §eincrease maximum mana§r and provide §ecooldown reduction§r",
 
 
 
