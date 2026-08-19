@@ -36,7 +36,7 @@
       "tools": {
         "hammer_dig": [ 5, 4 ]
       },
-      "durability": 973,
+      "durability": 800,
       "magicCapacity": 0,
       "rarity": "RARE",
       "glyph": {
@@ -45,11 +45,7 @@
         "textureX": 0,
         "textureY": 16
       },
-      "models": [
-        {
-          "location": "tetra:item/module/double/head/fissile_core_hammer/demon_core"
-        }
-      ]
+      "models": [{ "location": "tetra:item/module/double/head/fissile_core_hammer/demon_core" }]
     }
   ]
 }

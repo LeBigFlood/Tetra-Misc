@@ -25,6 +25,9 @@
         "double/basic_handle",
         "basic_handle/bone_handle"
       ]
+    },
+    "improvements": {
+      "double/head_left:double/warforged": 0
     }
   },
   {

@@ -17,8 +17,7 @@
       "key": "battlespade/",
       "attributes": {
         "generic.attack_speed": -1.5,
-        "generic.attack_damage": 0.5,
-        "generic.attacK_knockback": 1.5
+        "generic.attack_damage": 0.5
       },
       "effects": {
         "stun": [ 7.5, 1 ],
@@ -29,8 +28,8 @@
         "dowse": 1
       },
       "aspects": {
-        "edged_weapon": 1,
-        "blunt_weapon": 1,
+        "edged_weapon": 2,
+        "blunt_weapon": 2,
         "pointy_weapon": 1,
         "block_breaker": 2,
         "breakable": 2
@@ -57,11 +56,7 @@
           "textureX": 0
         },
         "availableTextures": [ "crude", "metal", "shiny" ],
-        "models": [
-          {
-            "location": "tetra:item/module/single/head/battlespade/"
-          }
-        ]
+        "models": [{"location": "tetra:item/module/single/head/battlespade/"}]
       }
     }
   ]

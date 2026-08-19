@@ -10,7 +10,7 @@
   },
   {
     "moduleVariants": [ "basic_hammer/cinderblock", "basic_hammer/cinderblock" ],
-    "improvements": ["double/warforged"],
+    "improvements": [ "double/warforged" ],
     "effects": {
       "crushing": -8,
       "slam": [ -50, -1.4 ],

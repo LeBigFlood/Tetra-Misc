@@ -5,7 +5,7 @@
     "polearm/head"
   ],
   "improvements": [
-    "tetra:polearm/head/halberd/",
+    "tetra:polearm/head/shavlberd/",
     "tetra:polearm/shared_head/",
     "tetra:polearm/head/shared/",
     "tetra:shared/"
@@ -28,8 +28,8 @@
         "dowse": 1
       },
       "aspects": {
-        "edged_weapon": 1,
-        "blunt_weapon": 1,
+        "edged_weapon": 2,
+        "blunt_weapon": 2,
         "pointy_weapon": 1,
         "block_breaker": 2,
         "breakable": 2

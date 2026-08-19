@@ -1,0 +1,11 @@
+{
+  "material": {
+    "items": [ "alexscaves:uranium" ],
+    "count": 3
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  },
+  "moduleKey": "double/fissile_core_housing_left",
+  "moduleVariant": "fissile_core_housing"
+}
