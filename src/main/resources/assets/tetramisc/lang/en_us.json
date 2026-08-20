@@ -99,16 +99,22 @@
 
 
   "tetra.module.single/battlespade.item_name": "Battlespade",
-  "tetra.module.single/battlespade.name": "Battlespade",
-  "tetra.module.single/battlespade.description": "A battlespade, sharp and weighty - able to both hack and bludgeon.",
+  "tetra.module.single/battlespade.name": "Battlespade hea",
+  "tetra.module.single/battlespade.description": "A battlespade head, weighty and sharp - able to both hack and bludgeon.",
   "tetra.module.single/battlespade.material_name": "%s battlespade",
   "tetra.module.single/battlespade.prefix": "%s",
 
   "tetra.module.polearm/shavlberd.item_name": "Shavlberd",
-  "tetra.module.polearm/shavlberd.name": "Shavlberd",
-  "tetra.module.polearm/shavlberd.description": "A battlespade head, sharp and weighty - attached to a long, leverage-providing shaft.",
+  "tetra.module.polearm/shavlberd.name": "Shavlberd head",
+  "tetra.module.polearm/shavlberd.description": "A shavlberd head, weighty and sharp - able to both hack and bludgeon.",
   "tetra.module.polearm/shavlberd.material_name": "%s shavlberd",
   "tetra.module.polearm/shavlberd.prefix": "%s",
+
+  "tetra.module.polearm/battlehammer.item_name": "Battlehammer",
+  "tetra.module.polearm/battlehammer.name": "Battlehammer head",
+  "tetra.module.polearm/battlehammer.description": "A battlehammer head, a strong, veritably heavy melee weapon, capable of stunning enemies and crushing their armor.",
+  "tetra.module.polearm/battlehammer.material_name": "%s battlehammer",
+  "tetra.module.polearm/battlehammer.prefix": "%s",
 
   "tetra.module.double/fissile_core_housing.item_name": "Fissile Core Club",
   "tetra.module.double/fissile_core_housing.name": "Fissile Core Housing",
@@ -151,6 +157,9 @@
   "tetra/schematic/polearm/shavlberd.name": "Shavlberd head",
   "tetra/schematic/polearm/shavlberd.description": "Forge a combat-oriented shovel from the given material. Battlespades are able to stun enemies.",
   "tetra/schematic/polearm/shavlberd.slot1": "Head material",
+  "tetra/schematic/polearm/battlehammer.name": "Battlehammer head",
+  "tetra/schematic/polearm/battlehammer.description": "Forge a heavy, double-sided hammer head from the given material. An exceptionally weighty weeapon, stuning enemies and crushing their armor.",
+  "tetra/schematic/polearm/battlehammer.slot1": "Head material",
 
   "tetra/schematic/double/fissile_core_hammer/fissile_core_housing.name": "Fissile Core",
   "tetra/schematic/double/fissile_core_hammer/fissile_core_housing.description": "Attach a Fissile Core to the left side of the handle, to be used as a hammer head.",
