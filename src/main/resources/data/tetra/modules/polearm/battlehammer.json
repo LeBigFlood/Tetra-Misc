@@ -1,0 +1,68 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "polearm/head"
+  ],
+  "improvements": [
+    "tetra:polearm/head/battlehammer/",
+    "tetra:polearm/shared_head/",
+    "tetra:polearm/head/shared/",
+    "tetra:shared/"
+  ],
+  "variants": [
+    {
+      "materials": [ "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:bone/" ],
+      "key": "battlehammer/",
+      "attributes": {
+        "generic.attack_speed": -1.1,
+        "generic.attack_damage": 2,
+        "generic.attacK_knockback": 2
+      },
+      "effects": {
+        "stun": [ 20, 2 ],
+        "crushing": 4,
+        "shieldbreaker": 1
+      },
+      "aspects": {
+        "blunt_weapon": 2,
+        "breakable": 2
+      },
+      "durability": -20,
+      "extract": {
+        "primaryAttributes": {
+          "generic.attack_damage": 1.5,
+          "generic.attack_speed": -0.1
+        },
+        "secondaryAttribute": {
+          "generic.attack_speed": -0.2,
+          "generic.attack_damage": 0.3
+        },
+        "primaryEffects": {
+          "crushing": 0.4
+        },
+        "secondaryEffects": {
+          "crushing": 0.3,
+          "stun": [ 5, 1 ]
+        },
+        "tertiaryEffects": {
+          "crushing": -0.1,
+          "stun": -0.25
+        },
+        "durability": 0.9,
+        "integrity": -1,
+        "magicCapacity": 1,
+        "glyph": {
+          "textureLocation": "tetra:textures/gui/misc_glyph.png",
+          "textureX": 16
+        },
+        "availableTextures": [ "metal", "bone", "crude", "shiny" ],
+        "models": [
+          {
+            "location": "tetra:item/module/polearm/head/battlehammer/"
+          }
+        ]
+      }
+    }
+  ]
+}

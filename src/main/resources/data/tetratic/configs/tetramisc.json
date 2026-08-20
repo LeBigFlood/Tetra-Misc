@@ -2,47 +2,47 @@
   "verison": 1.0,
   "attributemap": {
     "single/head": {
-        "single/battlespade": {
-          "conditions": [
-            {
-              "type": "module",
-              "key": "single/handle",
-              "value": "single/long_handle",
-              "config": {
-                "scaleY": 1.5,
-                "scaleZ": 1.5,
-                "attributes": {
-                  "parent": "bettercombat:warspade"
-                }
+      "single/battlespade": {
+        "conditions": [
+          {
+            "type": "module",
+            "key": "single/handle",
+            "value": "single/long_handle",
+            "config": {
+              "scaleY": 1.5,
+              "scaleZ": 1.5,
+              "attributes": {
+                "parent": "bettercombat:warspade"
               }
-            }
-          ],
-          "config": {
-            "attributes": {
-              "parent": "bettercombat:battlespade"
             }
           }
-        },
-        "single/energized_core": {
-          "conditions": [
-            {
-              "type": "improvement",
-              "key": "single/head",
-              "improvement": "energized_core/warforged",
-              "config": {
-                "attributes": {
-                  "parent": "bettercombat:warhammer"
-                }
-              }
-            }
-          ],
-          "config": {
-            "attributes": {
-              "parent": "bettercombat:cudgel"
-            }
+        ],
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:battlespade"
           }
         }
       },
+      "single/energized_core": {
+        "conditions": [
+          {
+            "type": "improvement",
+            "key": "single/head",
+            "improvement": "energized_core/warforged",
+            "config": {
+              "attributes": {
+                "parent": "bettercombat:warhammer"
+              }
+            }
+          }
+        ],
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:cudgel"
+          }
+        }
+      }
+    },
     "double/head_left": {
       "double/fissile_core_housing_left": {
         "config": {
@@ -114,6 +114,13 @@
         "config": {
           "attributes": {
             "parent": "bettercombat:warspade"
+          }
+        }
+      },
+      "polearm/battlehammer": {
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:heavy_staff"
           }
         }
       }
