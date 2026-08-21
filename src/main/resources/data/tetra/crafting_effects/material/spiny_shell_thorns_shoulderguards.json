@@ -14,8 +14,8 @@
         "craft": "module"
       },
       {
-        "type": "tetra:module",
-        "module": "leggings/cover"
+        "type": "tetra:slot",
+        "slot": "chest/arms"
       },
       {
         "type": "tetra:material",
@@ -34,7 +34,8 @@
         "type": "tetra:apply_enchantments",
         "enchantments": {
           "minecraft:thorns": 1
-        }
+        },
+        "stacking": "add"
       },
       "slots": [
         "chest/outer"

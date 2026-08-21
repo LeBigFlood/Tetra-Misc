@@ -15,12 +15,16 @@
     "texture": "56565F"
   },
   "textures": [
+    "heavy",
     "metal"
   ],
   "material": {
     "items": [
       "born_in_chaos_v1:armor_plate_from_dark_metal"
     ]
+  },
+  "improvements": {
+    "unyielding": 0
   },
   "requiredTools": {
     "hammer_dig": "minecraft:iron"

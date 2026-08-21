@@ -17,7 +17,8 @@
       "attributes": {
         "generic.attack_speed": -1.1,
         "generic.attack_damage": 2,
-        "generic.attacK_knockback": 2
+        "generic.attacK_knockback": 2,
+        "forge:reach_distance": -1.5
       },
       "effects": {
         "stun": [ 20, 2 ],
