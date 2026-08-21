@@ -176,6 +176,8 @@
 
 
 
+  "tetra.improvement.handle_hone/damage": "Hone: Damage",
+
   "tetra.improvement.battlespade/serrated.name": "Serrated",
   "tetra.improvement.battlespade/serrated.prefix": "Serrated",
   "tetra.improvement.battlespade/serrated.description": "Attacks may inflict bleed",
@@ -233,5 +235,9 @@
   "tetra.advancements.upgrades.fissile_core_hammer.title": "Tickling the Dragon's Tail",
   "tetra.advancements.upgrades.fissile_core_hammer.description": "Contruct a hammer from incredibly questionable materials\n\n§7Perhaps there is something more to this?",
   "tetra.advancements.upgrades.demon_core_hammer.title": "Well, That Does it",
-  "tetra.advancements.upgrades.demon_core_hammer.description": "Replicate a nuclear incident and experience the consequences"
+  "tetra.advancements.upgrades.demon_core_hammer.description": "Replicate a nuclear incident and experience the consequences",
+  "tetra.advancements.upgrades.cinderblock_hammer.title": "Tag, You're Bricked",
+  "tetra.advancements.upgrades.cinderblock_hammer.description": "Craft a hammer head from Cinder Bricks\n\n§7This makes the tool throwable",
+  "tetra.advancements.upgrades.lord_of_cinder.title": "Lord of Cinder",
+  "tetra.advancements.upgrades.lord_of_cinder.description": "Deal 50+ damage with a thrown Cinderblock Hammer"
 }

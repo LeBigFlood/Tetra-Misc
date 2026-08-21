@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "alexscaves:cinder_brick"
+    },
+    "title": {
+      "translate": "tetra.advancements.upgrades.cinderblock_hammer.title"
+    },
+    "description": {
+      "translate": "tetra.advancements.upgrades.cinderblock_hammer.description"
+    },
+    "frame": "task",
+    "hidden": true
+  },
+  "parent": "tetra:upgrades/workbench",
+  "criteria": {
+    "head_left": {
+      "trigger": "tetra:craft_module",
+      "conditions": {
+        "slot": "double/head_left",
+        "variant": "basic_hammer/cinderblock"
+      }
+    },
+    "head_right": {
+      "trigger": "tetra:craft_module",
+      "conditions": {
+        "slot": "double/head_right",
+        "variant": "basic_hammer/cinderblock"
+      }
+    }
+  },
+  "requirements": [
+    [ "head_left", "head_right" ]
+  ]
+}

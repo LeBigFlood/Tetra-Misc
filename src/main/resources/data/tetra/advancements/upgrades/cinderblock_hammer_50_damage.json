@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "item": "tetra:modular_double",
+      "nbt": "{\"id\": \"upgrades/cinderblock_hammer_50_damage\", \"double/head_left\": \"double/basic_hammer_left\",\"double/basic_hammer_left_material\": \"basic_hammer/cinderblock\",\"double/head_right\": \"double/basic_hammer_right\",\"double/basic_hammer_right_material\": \"basic_hammer/cinderblock\",\"double/handle\": \"double/basic_handle\",\"double/basic_handle_material\": \"basic_handle/forged_beam\"}"
+    },
+    "title": {
+      "translate": "tetra.advancements.upgrades.lord_of_cinder.title"
+    },
+    "description": {
+      "translate": "tetra.advancements.upgrades.lord_of_cinder.description"
+    },
+    "frame": "challenge",
+    "hidden": true
+  },
+  "parent": "tetra:upgrades/cinderblock_hammer",
+  "criteria": {
+    "damage_dealt": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "blocked": false,
+          "taken": {
+            "min": 50
+          },
+          "source_entity": {
+            "minecraft:entity_type": {
+              "type": "minecraft:player"
+            }
+          },
+          "type": {
+            "direct_entity": {
+              "type": "tetra:thrown_modular_item"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 100
+  }
+}
