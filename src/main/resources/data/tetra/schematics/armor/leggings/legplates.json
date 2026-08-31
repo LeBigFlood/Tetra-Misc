@@ -30,8 +30,14 @@
     },
     "outcomes": [
         {
-            "materials": ["tetra:metal/", "tetra:gem/", "tetra:scale/", "tetra:plating/"],
+            "materials": ["tetra:metal/", "tetra:gem/", "tetra:scale/"],
             "countFactor": 6,
+            "moduleKey": "armor/leggings/legplates",
+            "moduleVariant": "legplates/"
+        },
+        {
+            "materials": ["tetra:plating/"],
+            "countFactor": 4,
             "moduleKey": "armor/leggings/legplates",
             "moduleVariant": "legplates/"
         }

@@ -29,8 +29,14 @@
     },
     "outcomes": [
         {
-            "materials": ["tetra:metal/", "tetra:gem/", "tetra:scale/", "tetra:plating/"],
+            "materials": ["tetra:metal/", "tetra:gem/", "tetra:scale/"],
             "countFactor": 5,
+            "moduleKey": "armor/helmet/sallet",
+            "moduleVariant": "sallet/"
+        },
+        {
+            "materials": ["tetra:plating/"],
+            "countFactor": 4,
             "moduleKey": "armor/helmet/sallet",
             "moduleVariant": "sallet/"
         }

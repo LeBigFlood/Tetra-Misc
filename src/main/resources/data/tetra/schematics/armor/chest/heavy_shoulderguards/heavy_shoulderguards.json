@@ -41,8 +41,14 @@
             "moduleVariant": "heavy_shoulderguards/"
         },
         {
-            "materials": [ "tetra:metal/", "tetra:plating/" ],
+            "materials": [ "tetra:metal/" ],
             "countFactor": 6,
+            "moduleKey": "armor/chest/heavy_shoulderguards_flat",
+            "moduleVariant": "heavy_shoulderguards/"
+        },
+        {
+            "materials": [ "tetra:plating/" ],
+            "countFactor": 4,
             "moduleKey": "armor/chest/heavy_shoulderguards_flat",
             "moduleVariant": "heavy_shoulderguards/"
         },

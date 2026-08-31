@@ -41,8 +41,14 @@
             "moduleVariant": "heavy_legplates/"
         },
         {
-            "materials": [ "tetra:metal/", "tetra:plating/" ],
+            "materials": [ "tetra:metal/" ],
             "countFactor": 8,
+            "moduleKey": "armor/leggings/heavy_legplates_plate",
+            "moduleVariant": "heavy_legplates/"
+        },
+        {
+            "materials": [ "tetra:plating/" ],
+            "countFactor": 6,
             "moduleKey": "armor/leggings/heavy_legplates_plate",
             "moduleVariant": "heavy_legplates/"
         },
