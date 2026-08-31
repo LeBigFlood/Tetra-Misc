@@ -126,6 +126,10 @@
   "tetra.module.single/energized_core.name": "Energized Core",
   "tetra.module.single/energized_core.description": "An Energized Core - a solid chunk of copper, charged with lightning itself - attached to a handle.\n \nFunctions as a bludgeoning weapon.",
 
+  "tetra.module.armor/leggings/waistband.name": "Waistband",
+  "tetra.module.armor/leggings/waistband.description": "A sturdy band strung along the lower torso, providing active defense.",
+  "tetra.module.armor/leggings/waistband.material_name": "%s waistband",
+  "tetra.module.armor/leggings/waistband.prefix": "%s",
 
 
   "tetra/schematic/single/head/battlespade/battlespade.name": "Battlespade",
@@ -174,9 +178,18 @@
   "tetra/schematic/single/head/energized_core/supercharge.description": "Focus the core's charge, reducing it's energy dissipation considerably. As a result, the core's §foffensive capabilities and attunement to magic§r are increased.",
   "tetra/schematic/single/head/energized_core/supercharge.slot1": "Lightning Upgrade Orb",
 
+  "tetra/schematic/armor/leggings/waistband.name": "Waistband",
+  "tetra/schematic/armor/leggings/waistband.description": "Craft a waistband from the provided materials. The waistband provides active defense with no penalty to agility.",
+  "tetra/schematic/armor/leggings/waistband.slot1": "Material",
 
-
-  "tetra.improvement.handle_hone/damage": "Hone: Damage",
+  "tetra.improvement.handle_hone/damage.name": "Hone: Damage",
+  "tetra.improvement.handle_hone/damage.description": "Increases damage dealt",
+  "tetra.improvement.lightweight.name": "Lightweight",
+  "tetra.improvement.lightweight.description": "This armor module is crafted from lightweight materials, agility is increased",
+  "tetra.improvement.flexible.name": "Flexible",
+  "tetra.improvement.flexible.description": "This armor module is crafted from flexible materials, agility is slightly increased",
+  "tetra.improvement.tough.name": "Tough",
+  "tetra.improvement.tough.description": "This armor module is crafted from resilient materials, armor toughness is increased",
 
   "tetra.improvement.battlespade/serrated.name": "Serrated",
   "tetra.improvement.battlespade/serrated.prefix": "Serrated",
