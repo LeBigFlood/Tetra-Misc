@@ -5,18 +5,17 @@
       {
         "hitbox": "VERTICAL_PLANE",
         "damage_multiplier": 0.9,
-        "angle": 120,
+        "angle": 80,
         "upswing": 0.5,
         "animation": "bettercombat:one_handed_uppercut_right",
         "swing_sound": {
-          "id": "bettercombat:mace_slash",
-          "pitch": 1.2
+          "id": "bettercombat:mace_slash"
         }
       },
       {
         "hitbox": "VERTICAL_PLANE",
         "damage_multiplier": 1.2,
-        "angle": 120,
+        "angle": 80,
         "upswing": 0.5,
         "animation": "bettercombat:one_handed_slam",
         "swing_sound": {

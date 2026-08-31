@@ -4,7 +4,7 @@
     "attacks": [
       {
         "hitbox": "HORIZONTAL_PLANE",
-        "angle": 90,
+        "angle": 120,
         "upswing": 0.5,
         "animation": "bettercombat:one_handed_slash_horizontal_right",
         "swing_sound": {
@@ -13,7 +13,7 @@
       },
       {
         "hitbox": "HORIZONTAL_PLANE",
-        "angle": 90,
+        "angle": 120,
         "upswing": 0.5,
         "animation": "bettercombat:one_handed_slash_horizontal_left",
         "swing_sound": {
@@ -23,7 +23,7 @@
       {
         "hitbox": "VERTICAL_PLANE",
         "damage_multiplier": 0.9,
-        "angle": 120,
+        "angle": 80,
         "upswing": 0.5,
         "animation": "bettercombat:one_handed_uppercut_right",
         "swing_sound": {
@@ -34,7 +34,7 @@
       {
         "hitbox": "VERTICAL_PLANE",
         "damage_multiplier": 1.1,
-        "angle": 120,
+        "angle": 80,
         "upswing": 0.5,
         "animation": "bettercombat:one_handed_slam",
         "swing_sound": {

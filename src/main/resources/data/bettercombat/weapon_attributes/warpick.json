@@ -5,7 +5,7 @@
       {
         "hitbox": "VERTICAL_PLANE",
         "damage_multiplier": 0.9,
-        "angle": 120,
+        "angle": 80,
         "upswing": 0.5,
         "animation": "bettercombat:one_handed_uppercut_right",
         "swing_sound": {
@@ -14,9 +14,9 @@
       },
       {
         "hitbox": "HORIZONTAL_PLANE",
-        "angle": 90,
+        "angle": 100,
         "upswing": 0.5,
-        "animation": "bettercombat:one_handed_slash_horizontal_right",
+        "animation": "bettercombat:one_handed_slash_horizontal_left",
         "swing_sound": {
           "id": "bettercombat:pickaxe_swing"
         }
@@ -24,7 +24,7 @@
       {
         "hitbox": "VERTICAL_PLANE",
         "damage_multiplier": 1.2,
-        "angle": 120,
+        "angle": 80,
         "upswing": 0.5,
         "animation": "bettercombat:one_handed_slam",
         "swing_sound": {

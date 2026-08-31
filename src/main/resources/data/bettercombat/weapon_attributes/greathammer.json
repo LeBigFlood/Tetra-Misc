@@ -1,7 +1,6 @@
 {
   "attributes": {
-    "attack_range": 2.5,
-    "pose": "bettercombat:pose_two_handed_polearm",
+    "attack_range": 2,
     "two_handed": true,
     "attacks": [
       {
@@ -34,7 +33,7 @@
         "animation": "bettercombat:two_handed_slam",
         "swing_sound": {
           "id": "bettercombat:hammer_slam",
-          "volume": 1.15,          "pitch": 0.8
+          "pitch": 0.8
         }
       }
     ]
