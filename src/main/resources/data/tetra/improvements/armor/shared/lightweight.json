@@ -1,0 +1,16 @@
+[
+  {
+    "key": "lightweight",
+    "level": 1,
+    "attributes": {
+      "tetrawear:agility": 1
+    }
+  },
+  {
+    "key": "lightweight",
+    "level": 2,
+    "attributes": {
+      "tetrawear:agility": 2
+    }
+  }
+]

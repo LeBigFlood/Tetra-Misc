@@ -3,7 +3,7 @@
   "category": "plating",
   "primary": 3.5,
   "secondary": 1.4,
-  "tertiary": 6.2,
+  "tertiary": 6.6,
   "durability": 414,
   "integrityCost": 1,
   "integrityGain": 4,
@@ -21,7 +21,7 @@
     "items": [ "alexscaves:polymer_plate" ]
   },
   "improvements": {
-    "workable": 1
+    "lightweight": 1
   },
   "requiredTools": {
     "hammer_dig": "minecraft:stone"

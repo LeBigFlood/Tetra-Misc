@@ -23,6 +23,9 @@
       "alexsmobsdelight:seal_leather_gray"
     ]
   },
+  "improvements": {
+    "flexible": 2
+  },
   "requiredTools": {
     "cut": "minecraft:stone"
   },

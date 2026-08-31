@@ -15,6 +15,7 @@
     "texture": "EBF9FC"
   },
   "textures": [
+    "shiny",
     "metal"
   ],
   "attributes": {

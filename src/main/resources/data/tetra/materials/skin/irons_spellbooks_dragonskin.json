@@ -15,6 +15,7 @@
     "texture": "333333"
   },
   "textures": [
+    "heavy",
     "crude",
     "default"
   ],
@@ -25,6 +26,9 @@
   },
   "requiredTools": {
     "cut": "minecraft:iron"
+  },
+  "improvements": {
+    "tough": 1
   },
   "conditions":[
     {

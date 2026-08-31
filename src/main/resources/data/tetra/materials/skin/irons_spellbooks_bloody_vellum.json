@@ -19,7 +19,7 @@
     "irons_spellbooks:blood_spell_power": 0.05
   },
   "effects": {
-    "irons_spellbooks:mana_siphon": 100
+    "irons_spellbooks:mana_siphon": 125
   },
   "textures": [
     "crude",

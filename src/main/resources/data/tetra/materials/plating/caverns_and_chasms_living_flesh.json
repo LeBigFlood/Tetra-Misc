@@ -30,6 +30,9 @@
       "caverns_and_chasms:living_flesh"
     ]
   },
+  "improvements": {
+    "flexible": 1
+  },
   "requiredTools": {
     "hammer_dig": "minecraft:iron"
   },

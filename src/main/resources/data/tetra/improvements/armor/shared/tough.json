@@ -1,0 +1,16 @@
+[
+  {
+    "key": "tough",
+    "level": 1,
+    "attributes": {
+      "generic.armor_toughness": 0.5
+    }
+  },
+  {
+    "key": "tough",
+    "level": 2,
+    "attributes": {
+      "generic.armor_toughness": 1
+    }
+  }
+]

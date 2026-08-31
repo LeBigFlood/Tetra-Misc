@@ -1,7 +1,7 @@
 {
   "key": "dark_metal",
   "category": "metal",
-  "primary": 6.4,
+  "primary": 6.7,
   "secondary": 4.8,
   "tertiary": 2.2,
   "durability": 900,
@@ -19,9 +19,10 @@
     "shiny"
   ],
   "material": {
-    "items": [
-      "born_in_chaos_v1:dark_metal_ingot"
-    ]
+    "items": [ "born_in_chaos_v1:dark_metal_ingot" ]
+  },
+  "improvements": {
+    "tough": 1
   },
   "requiredTools": {
     "hammer_dig": "minecraft:iron"

@@ -15,14 +15,14 @@
     "texture": "FC5C22"
   },
   "textures": [
+    "heavy",
     "shiny",
     "metal"
   ],
   "material": {
     "items": [ "botanicadds:gaiasteel_ingot" ]
   },
-  "improvements":
-  {
+  "improvements": {
     "mana_repair": 2
   },
   "requiredTools": {

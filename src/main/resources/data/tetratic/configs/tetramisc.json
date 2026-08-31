@@ -120,7 +120,7 @@
       "polearm/battlehammer": {
         "config": {
           "attributes": {
-            "parent": "bettercombat:heavy_staff"
+            "parent": "bettercombat:greathammer"
           }
         }
       }

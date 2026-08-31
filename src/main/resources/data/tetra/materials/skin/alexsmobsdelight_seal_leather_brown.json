@@ -23,6 +23,9 @@
       "alexsmobsdelight:seal_leather_brown"
     ]
   },
+  "improvements": {
+    "flexible": 2
+  },
   "requiredTools": {
     "cut": "minecraft:stone"
   },

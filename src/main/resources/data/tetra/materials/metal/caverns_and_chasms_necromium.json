@@ -15,6 +15,7 @@
     "texture": "79948e"
   },
   "textures": [
+    "heavy",
     "metal",
     "shiny"
   ],
@@ -25,9 +26,7 @@
     "slowness_affliction"
   ],
   "material": {
-    "items": [
-      "caverns_and_chasms:necromium_ingot"
-    ]
+    "items": [ "caverns_and_chasms:necromium_ingot" ]
   },
   "requiredTools": {
     "hammer_dig": "minecraft:diamond"

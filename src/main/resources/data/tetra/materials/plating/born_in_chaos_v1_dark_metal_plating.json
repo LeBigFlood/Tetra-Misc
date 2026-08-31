@@ -1,9 +1,9 @@
 {
   "key": "dark_metal_plate",
   "category": "plating",
-  "primary": 7,
-  "secondary": 3.7,
-  "tertiary": 4,
+  "primary": 6.7,
+  "secondary": 4.5,
+  "tertiary": 5.8,
   "durability": 1500,
   "integrityCost": 2,
   "integrityGain": 8,
@@ -24,7 +24,8 @@
     ]
   },
   "improvements": {
-    "unyielding": 0
+    "flexible": 1,
+    "tough": 2
   },
   "requiredTools": {
     "hammer_dig": "minecraft:iron"
