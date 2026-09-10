@@ -131,9 +131,20 @@
   "tetra.module.armor/leggings/waistband.material_name": "%s waistband",
   "tetra.module.armor/leggings/waistband.prefix": "%s",
 
+  "tetra.module.greatsword/estoc_blade.item_name": "Estoc",
+  "tetra.module.greatsword/estoc_blade.name": "Estoc blade",
+  "tetra.module.greatsword/estoc_blade.description": "An estoc - an edgeless blade with a sharp, hard point.",
+  "tetra.module.greatsword/estoc_blade.material_name": "%s estoc",
+  "tetra.module.greatsword/estoc_blade.prefix": "%s",
+
+  "tetra.module.greatsword/falchion_blade.item_name": "Falchion",
+  "tetra.module.greatsword/falchion_blade.name": "Falchion blade",
+  "tetra.module.greatsword/falchion_blade.description": "A falchion - a heavy, lightly-curved blade with a hook on one side. Hook allows prying enemy defenses away.",
+  "tetra.module.greatsword/falchion_blade.material_name": "%s falchion",
+  "tetra.module.greatsword/falchion_blade.prefix": "%s",
 
   "tetra/schematic/single/head/battlespade/battlespade.name": "Battlespade",
-  "tetra/schematic/single/head/battlespade/battlespade.description": "Forge a combat-oriented shovel from the given material. Battlespades are able to stun enemies. \nProvides passive effects based on the tool's modules.\n \nMaterial §fhardness§r increases §fdamage§r.\nMaterial §fdensity§r slightly increases §fdamage§r.",
+  "tetra/schematic/single/head/battlespade/battlespade.description": "Forge a combat-oriented shovel from the given material. Battlespades are able to stun enemies.\n  \nMaterial §fhardness§r increases §fdamage§r.\nMaterial §fdensity§r slightly increases §fdamage§r.",
   "tetra/schematic/single/head/battlespade/battlespade.slot1": "Head material",
   "tetra/schematic/single/head/battlespade/tempered_1.name": "Temper",
   "tetra/schematic/single/head/battlespade/tempered_1.description": "Temper the head, greatly increasing its hardness. Causes some of the damage dealt to ignore armor.",
@@ -157,6 +168,13 @@
   "tetra/schematic/double/basic_handle/hone_damage_4.description": "Further hone the damage improvement for this module, increasing the damage bonus.",
   "tetra/schematic/double/basic_handle/hone_damage_5.name": "Hone: Damage V",
   "tetra/schematic/double/basic_handle/hone_damage_5.description": "Further hone the damage improvement for this module, increasing the damage bonus.",
+
+  "tetra/schematic/greatsword/falchion_blade/hone_hook_1.name": "Hone: Hook",
+  "tetra/schematic/greatsword/falchion_blade/hone_hook_1.description": "Hone the blade's hook, making it reduce targets' armor for longer.",
+  "tetra/schematic/greatsword/falchion_blade/hone_hook_2.name": "Hone: Hook II",
+  "tetra/schematic/greatsword/falchion_blade/hone_hook_2.description": "Further hone the hook to increase amount of armor reduced and length of armor reduction effect.",
+  "tetra/schematic/greatsword/falchion_blade/hone_hook_3.name": "Hone: Hook III",
+  "tetra/schematic/greatsword/falchion_blade/hone_hook_3.description": "Further hone the blade to improve amount of armor reduced",
 
   "tetra/schematic/polearm/shavlberd.name": "Shavlberd head",
   "tetra/schematic/polearm/shavlberd.description": "Forge a combat-oriented shovel from the given material. Battlespades are able to stun enemies.",
@@ -182,8 +200,19 @@
   "tetra/schematic/armor/leggings/waistband.description": "Craft a waistband from the provided materials. The waistband provides active defense with no penalty to agility.",
   "tetra/schematic/armor/leggings/waistband.slot1": "Material",
 
+  "tetra/schematic/greatsword/estoc_blade.name": "Estoc blade",
+  "tetra/schematic/greatsword/estoc_blade.description": "Replace the current sword blade with an edgeless, sharply-pointed estoc blade.\n  \nMaterial §fhardness§r increases §fdamage§r and §farmor penetration§r.",
+  "tetra/schematic/greatsword/estoc_blade.slot1": "Blade material",
+
+  "tetra/schematic/greatsword/falchion_blade.name": "Falchion blade",
+  "tetra/schematic/greatsword/falchion_blade.description": "Replace the current sword blade with a thick, broad, lighly-curved blade. A hook is present on the backside, allowing the sword to pry away enemy armor.\n  \nMaterial §fhardness§r increases §fdamage§r.\nMaterial §fdensity§r slightly increases §fdamage§r.",
+  "tetra/schematic/greatsword/falchion_blade.slot1": "Blade material",
+
+
+
   "tetra.improvement.handle_hone/damage.name": "Hone: Damage",
   "tetra.improvement.handle_hone/damage.description": "Increases damage dealt",
+
   "tetra.improvement.lightweight.name": "Lightweight",
   "tetra.improvement.lightweight.description": "This armor module is crafted from lightweight materials, agility is increased",
   "tetra.improvement.flexible.name": "Flexible",
@@ -215,6 +244,9 @@
   "tetra.improvement.keravnos.description": "Attack may deal lightning damage",
   "tetra.improvement.kataigida.name": "Kataigida",
   "tetra.improvement.kataigida.description": "Attack may deal heavy lightning damage",
+
+  "tetra.improvement.hone_hook.name": "Hone: Hook",
+  "tetra.improvement.hone_hook.description": "Prying enemy defenses away is more effective",
 
 
 

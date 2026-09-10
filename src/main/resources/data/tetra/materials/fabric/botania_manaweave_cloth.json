@@ -21,8 +21,7 @@
   "material": {
     "items": ["botania:manaweave_cloth"]
   },
-  "improvements":
-  {
+  "improvements": {
     "mana_repair": 2
   },
   "requiredTools": {

@@ -60,7 +60,7 @@
                     "textureX": 208,
                     "textureY": 16
                 },
-                "availableTextures": [ "metal", "heavy" ],
+                "availableTextures": [ "griefer", "sanguine", "necromium", "darkplate", "metal", "heavy" ],
                 "models": [
                     {
                         "location": "tetrawear:item/module/leggings/cover/heavy_legplates/plate_"
@@ -79,6 +79,12 @@
                         "type": "tetrawear:custom",
                         "model": "tetrawear:heavy_legplates/plate_right",
                         "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "inner",
+                        "parts": [ "leftLeg", "rightLeg" ],
+                        "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/inner_"
                     }
                 ]
             }

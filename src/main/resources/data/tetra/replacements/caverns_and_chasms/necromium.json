@@ -13,18 +13,12 @@
     },
     "item": "tetra:modular_double",
     "modules": {
-      "double/head_left": [
-        "double/basic_axe_left",
-        "basic_axe/necromium"
-      ],
-      "double/head_right": [
-        "double/butt_right",
-        "butt/necromium"
-      ],
-      "double/handle": [
-        "double/basic_handle",
-        "basic_handle/stick"
-      ]
+      "double/head_left": ["double/basic_axe_left", "basic_axe/necromium"],
+      "double/head_right": ["double/butt_right", "butt/necromium"],
+      "double/handle": ["double/basic_handle", "basic_handle/stick"]
+    },
+    "improvements": {
+      "double/handle:basic_handle/soot": 0
     }
   },
   {
@@ -41,18 +35,12 @@
     },
     "item": "tetra:modular_double",
     "modules": {
-      "double/head_left": [
-        "double/hoe_left",
-        "hoe/necromium"
-      ],
-      "double/head_right": [
-        "double/butt_right",
-        "butt/necromium"
-      ],
-      "double/handle": [
-        "double/basic_handle",
-        "basic_handle/stick"
-      ]
+      "double/head_left": ["double/hoe_left", "hoe/necromium"],
+      "double/head_right": ["double/butt_right", "butt/necromium"],
+      "double/handle": ["double/basic_handle", "basic_handle/stick"]
+    },
+    "improvements": {
+      "double/handle:basic_handle/soot": 0
     }
   },
   {
@@ -69,18 +57,12 @@
     },
     "item": "tetra:modular_double",
     "modules": {
-      "double/head_left": [
-        "double/basic_pickaxe_left",
-        "basic_pickaxe/necromium"
-      ],
-      "double/head_right": [
-        "double/basic_pickaxe_right",
-        "basic_pickaxe/necromium"
-      ],
-      "double/handle": [
-        "double/basic_handle",
-        "basic_handle/stick"
-      ]
+      "double/head_left": ["double/basic_pickaxe_left", "basic_pickaxe/necromium"],
+      "double/head_right": ["double/basic_pickaxe_right", "basic_pickaxe/necromium"],
+      "double/handle": ["double/basic_handle", "basic_handle/stick"]
+    },
+    "improvements": {
+      "double/handle:basic_handle/soot": 0
     }
   },
   {
@@ -97,14 +79,11 @@
     },
     "item": "tetra:modular_single",
     "modules": {
-      "single/head": [
-        "single/basic_shovel",
-        "basic_shovel/necromium"
-      ],
-      "single/handle": [
-        "single/basic_handle",
-        "basic_handle/stick"
-      ]
+      "single/head": ["single/basic_shovel", "basic_shovel/necromium"],
+      "single/handle": ["single/basic_handle", "basic_handle/stick"]
+    },
+    "improvements": {
+      "single/handle:basic_handle/soot": 0
     }
   },
   {
@@ -121,22 +100,87 @@
     },
     "item": "tetra:modular_sword",
     "modules": {
-      "sword/blade": [
-        "sword/basic_blade",
-        "basic_blade/necromium"
-      ],
-      "sword/hilt": [
-        "sword/basic_hilt",
-        "basic_hilt/stick"
-      ],
-      "sword/pommel": [
-        "sword/decorative_pommel",
-        "decorative_pommel/necromium"
-      ],
-      "sword/guard": [
-        "sword/makeshift_guard",
-        "makeshift_guard/necromium"
+      "sword/blade": ["sword/basic_blade", "basic_blade/necromium"],
+      "sword/hilt": ["sword/basic_hilt", "basic_hilt/stick"],
+      "sword/pommel": ["sword/decorative_pommel", "decorative_pommel/necromium"],
+      "sword/guard": ["sword/makeshift_guard", "makeshift_guard/necromium"]
+    },
+    "improvements": {
+      "sword/hilt:basic_hilt/soot": 0
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "caverns_and_chasms"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "caverns_and_chasms:necromium_helmet"
       ]
+    },
+    "item": "tetrawear:modular_helmet",
+    "modules": {
+      "helmet/lining": ["armor/helmet/standard_lining", "helmet/standard_lining/makeshift"],
+      "helmet/cover": ["armor/helmet/sallet", "sallet/necromium"]
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "caverns_and_chasms"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "caverns_and_chasms:necromium_chestplate"
+      ]
+    },
+    "item": "tetrawear:modular_chest",
+    "modules": {
+      "chest/inner": ["armor/chest/harness", "harness/makeshift"],
+      "chest/outer": ["armor/chest/cuirass", "cuirass/necromium"],
+      "chest/arms": ["armor/chest/shoulderguards", "shoulderguards/necromium"]
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "caverns_and_chasms"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "caverns_and_chasms:necromium_leggings"
+      ]
+    },
+    "item": "tetrawear:modular_leggings",
+    "modules": {
+      "leggings/cover": ["armor/leggings/legplates", "legplates/necromium"],
+      "leggings/lining": ["armor/leggings/underpants",  "underpants/makeshift"]
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "caverns_and_chasms"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "caverns_and_chasms:necromium_boots"
+      ]
+    },
+    "item": "tetrawear:modular_boots",
+    "modules": {
+      "boots/body": ["armor/boots/plate_body", "plate_body/necromium"],
+      "boots/lining": ["armor/boots/standard_lining", "standard_lining/makeshift"],
+      "boots/sole": ["armor/boots/makeshift_sole", "makeshift_sole/necromium"]
     }
   }
 ]

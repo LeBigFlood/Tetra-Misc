@@ -51,7 +51,7 @@
                     "textureLocation": "tetrawear:textures/gui/glyphs.png",
                     "textureX": 176
                 },
-                "availableTextures": [ "heavy", "shiny", "metal" ],
+                "availableTextures": [ "griefer", "sanguine", "necromium", "darkplate", "spiny", "heavy", "shiny", "metal" ],
                 "models": [
                     {
                         "location": "tetrawear:item/module/boots/body/plate/"

@@ -1,0 +1,89 @@
+[
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "caverns_and_chasms"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "caverns_and_chasms:sanguine_helmet"
+      ]
+    },
+    "item": "tetrawear:modular_helmet",
+    "modules": {
+      "helmet/lining": ["armor/helmet/standard_lining", "helmet/standard_lining/makeshift"],
+      "helmet/cover": ["armor/helmet/sallet", "sallet/living_flesh"]
+    },
+    "improvements": {
+      "helmet/cover:flexible": 1
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "caverns_and_chasms"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "caverns_and_chasms:sanguine_chestplate"
+      ]
+    },
+    "item": "tetrawear:modular_chest",
+    "modules": {
+      "chest/inner": ["armor/chest/harness", "harness/makeshift"],
+      "chest/outer": ["armor/chest/cuirass", "cuirass/living_flesh"],
+      "chest/arms": ["armor/chest/shoulderguards", "shoulderguards/living_flesh"]
+    },
+    "improvements": {
+      "chest/outer:flexible": 1,
+      "chest/arms:flexible": 1
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "caverns_and_chasms"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "caverns_and_chasms:sanguine_leggings"
+      ]
+    },
+    "item": "tetrawear:modular_leggings",
+    "modules": {
+      "leggings/cover": ["armor/leggings/legplates", "legplates/living_flesh"],
+      "leggings/lining": ["armor/leggings/underpants", "underpants/makeshift"]
+    },
+    "improvements": {
+      "leggings/cover:flexible": 1
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "caverns_and_chasms"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "caverns_and_chasms:sanguine_boots"
+      ]
+    },
+    "item": "tetrawear:modular_boots",
+    "modules": {
+      "boots/body": ["armor/boots/plate_body", "plate_body/living_flesh"],
+      "boots/lining": ["armor/boots/standard_lining", "standard_lining/makeshift"],
+      "boots/sole": ["armor/boots/makeshift_sole", "makeshift_sole/living_flesh"]
+    },
+    "improvements": {
+      "boots/body:flexible": 1
+    }
+  }
+]

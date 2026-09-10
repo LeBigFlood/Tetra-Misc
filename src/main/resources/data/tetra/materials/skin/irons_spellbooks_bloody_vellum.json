@@ -30,6 +30,9 @@
       "irons_spellbooks:bloody_vellum"
     ]
   },
+  "improvements": {
+    "flexible": 1
+  },
   "requiredTools": {
     "cut": "minecraft:stone"
   }

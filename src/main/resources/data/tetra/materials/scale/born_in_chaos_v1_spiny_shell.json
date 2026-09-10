@@ -15,6 +15,9 @@
     "texture": "A1E1EE"
   },
   "textures": [
+    "spiny",
+    "scale",
+    "heavy",
     "crude",
     "default"
   ],
@@ -22,6 +25,9 @@
     "items": [
       "born_in_chaos_v1:spiny_shell"
     ]
+  },
+  "improvements": {
+    "tough": 1
   },
   "features": [
     "spiny_shell_thorns"

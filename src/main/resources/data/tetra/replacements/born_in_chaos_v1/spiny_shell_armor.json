@@ -1,0 +1,46 @@
+[
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "born_in_chaos_v1"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "born_in_chaos_v1:spiny_shell_armor_helmet"
+      ]
+    },
+    "item": "tetrawear:modular_helmet",
+    "modules": {
+      "helmet/lining": ["armor/helmet/standard_lining", "helmet/standard_lining/makeshift"],
+      "helmet/cover": ["armor/helmet/sallet", "sallet/spiny_shell"]
+    },
+    "improvements": {
+      "helmet/cover:tough": 1
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "born_in_chaos_v1"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "born_in_chaos_v1:spiny_shell_armor_chestplate"
+      ]
+    },
+    "item": "tetrawear:modular_chest",
+    "modules": {
+      "chest/inner": ["armor/chest/harness", "harness/makeshift"],
+      "chest/outer": ["armor/chest/cuirass", "cuirass/spiny_shell"],
+      "chest/arms": ["armor/chest/heavy_shoulderguards_curved", "heavy_shoulderguards/spiny_shell"]
+    },
+    "improvements": {
+      "chest/outer:tough": 1,
+      "chest/arms:tough": 1
+    }
+  }
+]

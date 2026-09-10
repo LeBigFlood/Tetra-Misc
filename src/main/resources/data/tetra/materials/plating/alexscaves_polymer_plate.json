@@ -15,13 +15,14 @@
     "texture": "DCEEEE"
   },
   "textures": [
-    "metal"
+    "metal",
+    "default"
   ],
   "material": {
     "items": [ "alexscaves:polymer_plate" ]
   },
   "improvements": {
-    "lightweight": 1
+    "lightweight": 2
   },
   "requiredTools": {
     "hammer_dig": "minecraft:stone"

@@ -1,0 +1,19 @@
+{
+    "textures": [
+      "heavy",
+      "scale"
+    ],
+    "improvements": {
+      "tough": 1
+    },
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "alexsmobs"
+        },
+        {
+            "type": "forge:mod_loaded",
+            "modid": "tetranomicon"
+        }
+    ]
+}

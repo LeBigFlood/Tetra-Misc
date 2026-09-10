@@ -1,0 +1,12 @@
+{
+    "improvements": {
+      "flexible": 2,
+      "tough": 1
+    },
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "art_of_forging"
+      }
+    ]
+}

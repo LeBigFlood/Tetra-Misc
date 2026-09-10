@@ -49,7 +49,7 @@
                     "textureLocation": "tetra:textures/gui/aof_glyph.png",
                     "textureX": 224
                 },
-                "availableTextures": [ "griefer", "wooden", "metal", "bone", "vent" ],
+                "availableTextures": [ "griefer", "sanguine", "darkplate", "wooden", "metal", "bone", "vent" ],
                 "models": [
                     {
                         "type": "tetra:shield",

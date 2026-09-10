@@ -11,8 +11,8 @@
   "toolLevel": "minecraft:netherite",
   "toolEfficiency": 8,
   "tints": {
-    "glyph": "6f707b",
-    "texture": "6f707b"
+    "glyph": "777888",
+    "texture": "777888"
   },
   "textures": [
     "metal",

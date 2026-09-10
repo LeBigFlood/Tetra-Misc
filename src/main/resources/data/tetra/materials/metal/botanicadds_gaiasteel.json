@@ -23,7 +23,10 @@
     "items": [ "botanicadds:gaiasteel_ingot" ]
   },
   "improvements": {
-    "mana_repair": 2
+    "mana_repair": 2,
+    "tough": 2,
+    "flexible": 1,
+    "unyielding": 0
   },
   "requiredTools": {
     "hammer_dig": "minecraft:netherite"

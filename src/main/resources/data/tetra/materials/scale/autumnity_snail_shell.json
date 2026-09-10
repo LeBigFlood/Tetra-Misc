@@ -15,11 +15,13 @@
     "texture": "985a33"
   },
   "textures": [
+    "scale",
+    "heavy",
     "crude",
     "default"
   ],
   "attributes": {
-    "generic.knockback_resistance": 0.4
+    "generic.knockback_resistance": 0.25
   },
   "material": {
     "items": [

@@ -1,0 +1,16 @@
+{
+    "improvements": {
+      "flexible": 2,
+      "lightweight": 1
+    },
+    "conditions": [
+        {
+            "type": "forge:mod_loaded",
+            "modid": "alexsmobs"
+        },
+        {
+            "type": "forge:mod_loaded",
+            "modid": "tetranomicon"
+        }
+    ]
+}

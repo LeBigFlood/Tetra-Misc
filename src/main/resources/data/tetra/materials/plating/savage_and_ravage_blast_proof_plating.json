@@ -11,8 +11,7 @@
   "toolLevel": 0,
   "toolEfficiency": 0,
   "tints": {
-    "glyph": "B4D02A",
-    "texture": "B4D02A"
+    "glyph": "A7E628"
   },
   "textures": [
     "griefer",
@@ -25,7 +24,7 @@
     "item/module/shield/plate/heater",
     "item/module/shield/plate/buckler"
   ],
-  "attributees": {
+  "attributes": {
     "savage_and_ravage:explosive_damage_reduction": 0.2
   },
   "features": [
@@ -33,6 +32,9 @@
   ],
   "material": {
     "items": [ "savage_and_ravage:blast_proof_plating" ]
+  },
+  "improvements": {
+    "tough": 1
   },
   "requiredTools": {
     "hammer_dig": "minecraft:iron"

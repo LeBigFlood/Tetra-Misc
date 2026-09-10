@@ -36,7 +36,7 @@
             "moduleVariant": "cuirass/"
         },
         {
-            "materials": ["tetra:plating"],
+            "materials": ["tetra:plating/"],
             "countFactor": 4,
             "moduleKey": "armor/chest/cuirass",
             "moduleVariant": "cuirass/"

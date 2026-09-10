@@ -15,6 +15,7 @@
     "texture": "79948e"
   },
   "textures": [
+    "necromium",
     "heavy",
     "metal",
     "shiny"
@@ -29,7 +30,7 @@
     "items": [ "caverns_and_chasms:necromium_ingot" ]
   },
   "requiredTools": {
-    "hammer_dig": "minecraft:diamond"
+    "hammer_dig": "minecraft:iron"
   },
   "conditions": [
     {
