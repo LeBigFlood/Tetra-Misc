@@ -35,7 +35,7 @@
             "schematics": [ "tetra:energized_core/supercharge" ],
             "intricate": true,
             "material": 2,
-            "ribbon": "10A0FF",
+            "ribbon": "27BBF0",
             "glyphs": [ 8, 7, 9, 2 ]
           }
         ]

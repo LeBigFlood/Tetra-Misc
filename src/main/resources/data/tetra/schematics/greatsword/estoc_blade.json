@@ -1,0 +1,40 @@
+{
+    "replace": true,
+    "slots": [ "greatsword/blade" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+      "textureLocation": "tetra:textures/gui/misc_glyph.png",
+      "textureX": 32
+    },
+    "translation": {
+      "primaryAttributes": {
+        "generic.attack_damage": 2
+      },
+      "secondaryAttributes": {
+        "generic.attack_damage": 1,
+        "generic.attack_speed": -1
+      },
+      "primaryEffects": {
+        "armorPenetration": 2,
+        "skewering": 1
+      },
+      "secondaryEffects": {
+        "armorPenetration": 1
+      },
+      "tertiaryEffects": {
+        "armorPenetration": -1
+      },
+      "durability": 2,
+      "integrity": -3,
+      "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:metal/" ],
+            "countFactor": 2,
+            "moduleKey": "greatsword/estoc_blade",
+            "moduleVariant": "estoc_blade/"
+        }
+    ]
+}

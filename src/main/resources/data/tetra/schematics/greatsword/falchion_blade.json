@@ -1,0 +1,33 @@
+{
+    "replace": true,
+    "slots": [ "greatsword/blade" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+      "textureLocation": "tetra:textures/gui/misc_glyph.png",
+      "textureX": 48
+    },
+    "translation": {
+      "primaryAttributes": {
+        "generic.attack_damage": 3
+      },
+      "secondaryAttributes": {
+        "generic.attack_damage": 2,
+        "generic.attack_speed": -2
+      },
+      "secondaryEffects": {
+        "sweeping": 1
+      },
+      "durability": 3,
+      "integrity": -3,
+      "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:wood/", "tetra:stone/", "tetra:metal/", "tetra:gem/", "tetra:bone/" ],
+            "countFactor": 3,
+            "moduleKey": "greatsword/falchion_blade",
+            "moduleVariant": "falchion_blade/"
+        }
+    ]
+}

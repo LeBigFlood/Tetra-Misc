@@ -1,0 +1,34 @@
+{
+    "slots": [
+        "greatsword/blade"
+    ],
+    "materialSlotCount": 0,
+    "displayType": "improvement",
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+              "type": "tetra:improvement",
+              "improvement": "hone_hook",
+              "level": 2
+            },
+            {
+              "type": "tetra:aspect",
+              "aspect": "honed",
+              "level": {
+                "min": 4
+              }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "requiredTools": {
+                "hammer_dig": "minecraft:iron"
+            },
+            "improvements": {
+                "hone_hook": 3
+            }
+        }
+    ]
+}

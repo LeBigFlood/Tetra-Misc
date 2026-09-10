@@ -1,11 +1,11 @@
 {
   "attributes": {
-    "attack_range": 2,
+    "attack_range": 2.5,
     "two_handed": true,
     "attacks": [
       {
         "hitbox": "HORIZONTAL_PLANE",
-        "damage_multiplier": 0.8,
+        "damage_multiplier": 0.9,
         "angle": 180,
         "upswing": 0.5,
         "animation": "bettercombat:two_handed_slash_horizontal_right",
@@ -16,13 +16,13 @@
       },
       {
         "hitbox": "VERTICAL_PLANE",
-        "damage_multiplier": 1.2,
-        "angle": 80,
+        "damage_multiplier": 0.8,
+        "angle": 180,
         "upswing": 0.5,
-        "animation": "bettercombat:two_handed_slash_vertical_left",
+        "animation": "bettercombat:two_handed_slash_horizontal_left",
         "swing_sound": {
-          "id": "bettercombat:hammer_slam",
-          "pitch": 0.8
+          "id": "bettercombat:mace_slash",
+          "pitch": 0.9
         }
       },
       {
@@ -30,7 +30,7 @@
         "damage_multiplier": 1.4,
         "angle": 140,
         "upswing": 0.5,
-        "animation": "bettercombat:two_handed_slam",
+        "animation": "bettercombat:two_handed_slam_heavy",
         "swing_sound": {
           "id": "bettercombat:hammer_slam",
           "pitch": 0.8

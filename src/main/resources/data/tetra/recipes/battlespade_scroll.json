@@ -32,7 +32,7 @@
             "schematics": [ "tetra:single/battlespade" ],
             "intricate": false,
             "material": 2,
-            "ribbon": "FFF92B",
+            "ribbon": "F0DC27",
             "glyphs": [ 1, 10, 5, 8 ]
           }
         ]

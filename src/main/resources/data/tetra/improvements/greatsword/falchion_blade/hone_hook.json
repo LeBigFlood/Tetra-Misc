@@ -1,0 +1,35 @@
+[
+  {
+    "key": "hone_hook",
+    "level": 1,
+    "integrity": -1,
+    "aspects": {
+      "honed": 1
+    },
+    "effects": {
+      "pry": [ 0, 2 ]
+    }
+  },
+  {
+    "key": "hone_hook",
+    "level": 2,
+    "integrity": -1,
+    "aspects": {
+      "honed": 2
+    },
+    "effects": {
+      "pry": [ 2, 2 ]
+    }
+  },
+  {
+    "key": "hone_hook",
+    "level": 3,
+    "integrity": -2,
+    "aspects": {
+      "honed": 3
+    },
+    "effects": {
+      "pry": [ 1, 1 ]
+    }
+  }
+]

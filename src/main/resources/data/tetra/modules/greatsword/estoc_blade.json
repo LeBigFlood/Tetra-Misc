@@ -1,0 +1,58 @@
+{
+    "replace": true,
+    "slots": [ "greatsword/blade" ],
+    "type": "tetra:basic_major_module",
+    "improvements": [
+        "tetra:greatsword/estoc_blade/",
+        "tetra:greatsword/shared_blade",
+        "tetra:greatsword/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:metal/" ],
+            "key": "estoc_blade/",
+            "attributes": {
+                "generic.attack_speed": -1.6,
+                "generic.attack_damage": 0.65
+            },
+            "effects": {
+                "armorPenetration": 7.5,
+                "skewering": [ 2, 3 ]
+            },
+            "aspects": {
+                "pointy_weapon": 2,
+                "breakable": 2
+            },
+            "durability": -20,
+            "extract": {
+                "primaryAttributes": {
+                    "generic.attack_damage": 0.7
+                },
+                "secondaryAttributes": {
+                    "generic.attack_damage": 0.1,
+                    "generic.attack_speed": -0.1
+                },
+                "primaryEffects": {
+                    "armorPenetration": 5,
+                    "skewering": [ 0.4, 0.2 ]
+                },
+                "secondaryEffects": {
+                  "armorPenetration": 2
+                },
+                "tertiaryEffects": {
+                  "armorPenetration": -3
+                },
+                "durability": 0.9,
+                "integrity": -1,
+                "magicCapacity": 1,
+                "glyph": {
+                  "textureLocation": "tetra:textures/gui/misc_glyph.png",
+                  "textureX": 32
+                },
+                "availableTextures": [ "metal", "shiny" ],
+                "models": [{ "location":  "tetra:item/module/greatsword/blade/estoc_blade/" }]
+            }
+        }
+    ]
+}
