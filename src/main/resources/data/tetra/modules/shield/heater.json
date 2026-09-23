@@ -11,7 +11,7 @@
     ],
     "variants": [
         {
-            "materials": [ "tetra:wood/", "tetra:metal/", "tetra:bone/", "tetra:plating/" ],
+            "materials": [ "tetra:wood/", "tetra:metal/", "tetra:bone/", "tetra:plating/", "tetra:misc/vent_plate" ],
             "key": "heater/",
             "attributes": {
                 "tetra:ability_damage": 1,

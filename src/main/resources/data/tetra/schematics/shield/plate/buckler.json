@@ -28,7 +28,7 @@
     },
     "outcomes": [
         {
-            "materials": [ "tetra:wood/", "tetra:metal/", "tetra:bone/", "tetra:plating/" ],
+            "materials": [ "tetra:wood/", "tetra:metal/", "tetra:bone/", "tetra:plating/", "tetra:misc/vent_plate" ],
             "moduleKey": "shield/buckler",
             "moduleVariant": "buckler/"
         }
