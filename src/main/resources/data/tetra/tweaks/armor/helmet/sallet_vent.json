@@ -1,0 +1,13 @@
+[
+  {
+    "improvement": "sallet_vent/adjustable",
+    "key": "sallet_vent/adjustable",
+    "steps": 5,
+    "properties": {
+      "attributes": {
+        "**tetrawear:energy_attack_cost": -0.035,
+        "**tetrawear:energy_harvest_cost": 0.035
+      }
+    }
+  }
+]

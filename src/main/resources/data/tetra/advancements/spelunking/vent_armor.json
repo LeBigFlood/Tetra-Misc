@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "item": "tetramisc:forged_compound_plating"
+    },
+    "title": {
+      "translate": "tetramisc.advancements.spelunking.vent_armor.title"
+    },
+    "description": {
+      "translate": "tetramisc.advancements.spelunking.vent_armor.description"
+    },
+    "frame": "task",
+    "hidden": true
+  },
+  "parent": "tetra:spelunking/containers",
+  "criteria": {
+    "vent_armor_helmet": {
+      "trigger": "tetra:craft_module",
+      "conditions": {
+        "slot": "helmet/cover",
+        "variant": "sallet_vent"
+      }
+    },
+    "vent_armor_cuirass": {
+      "trigger": "tetra:craft_module",
+      "conditions": {
+        "slot": "chest/outer",
+        "variant": "cuirass_vent"
+      }
+    },
+    "vent_armor_shoulderguards": {
+      "trigger": "tetra:craft_module",
+      "conditions": {
+        "slot": "chest/arms",
+        "variant": "heavy_shoulderguards/vent_plate"
+      }
+    },
+    "vent_armor_legplates": {
+      "trigger": "tetra:craft_module",
+      "conditions": {
+        "slot": "leggings/cover",
+        "variant": "heavy_legplates/vent_plate"
+      }
+    },
+    "vent_armor_boots": {
+      "trigger": "tetra:craft_module",
+      "conditions": {
+        "slot": "boots/body",
+        "variant": "vent_body"
+      }
+    }
+  },
+  "requirements": [
+    [ "vent_armor_helmet", "vent_armor_cuirass", "vent_armor_shoulderguards", "vent_armor_legplates", "vent_armor_boots" ]
+  ]
+}

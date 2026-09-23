@@ -1,0 +1,49 @@
+{
+    "display": {
+        "icon": {
+            "item": "tetra:forged_bolt"
+        },
+        "title": {
+            "translate": "tetramisc.advancements.spelunking.vent_armor_adjustable.title"
+        },
+        "description": {
+            "translate": "tetramisc.advancements.spelunking.vent_armor_adjustable.description"
+        }
+    },
+    "parent": "tetra:spelunking/vent_armor",
+    "criteria": {
+        "sallet_vent/adjustable": {
+            "trigger": "tetra:craft_improvement",
+            "conditions": {
+                "improvement": "sallet_vent/adjustable"
+            }
+        },
+        "cuirass_vent/adjustable": {
+            "trigger": "tetra:craft_improvement",
+            "conditions": {
+                "improvement": "cuirass_vent/adjustable"
+            }
+        },
+        "heavy_shoulderguards/adjustable": {
+            "trigger": "tetra:craft_improvement",
+            "conditions": {
+                "improvement": "heavy_shoulderguards/adjustable"
+            }
+        },
+        "heavy_legplates/adjustable": {
+            "trigger": "tetra:craft_improvement",
+            "conditions": {
+                "improvement": "heavy_legplates/adjustable"
+            }
+        },
+        "vent_body/adjustable": {
+            "trigger": "tetra:craft_improvement",
+            "conditions": {
+                "improvement": "vent_body/adjustable"
+            }
+        }
+    },
+    "requirements": [
+        [ "sallet_vent/adjustable", "cuirass_vent/adjustable", "heavy_shoulderguards/adjustable", "heavy_legplates/adjustable", "vent_body/adjustable" ]
+    ]
+}

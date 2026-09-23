@@ -1,0 +1,43 @@
+{
+    "replace": true,
+    "slots": [ "boots/body" ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureX": 16,
+        "textureY": 240
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:module",
+                "variant": "vent_body"
+            },
+            {
+                "type": "tetra:aspect",
+                "aspect": "honed",
+                "level": { "min": 4 }
+            },
+            {
+                "type": "tetra:not",
+                "requirement": {
+                    "type": "tetra:improvement",
+                    "improvement": "vent_body_hone/dodge_cost"
+                }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "requiredTools": {
+                "hammer_dig": "minecraft:gold"
+            },
+            "improvements": {
+                "vent_body_hone/dodge_cost": 1
+            }
+        }
+    ]
+}

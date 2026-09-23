@@ -1,0 +1,38 @@
+{
+    "replace": true,
+    "slots": [ "chest/outer" ],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 0
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:module",
+                "module": "armor/chest/cuirass_vent",
+                "variant": "cuirass_vent"
+            },
+            {
+                "type": "tetra:not",
+                "requirement": {
+                    "type": "tetra:improvement",
+                    "improvement": "cuirass_vent/adjustable"
+                }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "material": {
+                "items": [ "tetra:forged_bolt" ],
+                "count": 4
+            },
+            "improvements": {
+                "cuirass_vent/adjustable": 0
+            }
+        }
+    ]
+}

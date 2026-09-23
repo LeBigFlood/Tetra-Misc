@@ -1,0 +1,38 @@
+{
+    "replace": true,
+    "slots": [ "boots/body" ],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 176
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:module",
+                "module": "armor/boots/vent_body",
+                "variant": "vent_body"
+            },
+            {
+                "type": "tetra:not",
+                "requirement": {
+                    "type": "tetra:improvement",
+                    "improvement": "vent_body/adjustable"
+                }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "material": {
+                "items": [ "tetra:forged_bolt" ],
+                "count": 2
+            },
+            "improvements": {
+                "vent_body/adjustable": 0
+            }
+        }
+    ]
+}

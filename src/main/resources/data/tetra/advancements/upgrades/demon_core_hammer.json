@@ -4,10 +4,10 @@
       "item": "alexscaves:nuclear_bomb"
     },
     "title": {
-      "translate": "tetra.advancements.upgrades.demon_core_hammer.title"
+      "translate": "tetramisc.advancements.upgrades.demon_core_hammer.title"
     },
     "description": {
-      "translate": "tetra.advancements.upgrades.demon_core_hammer.description"
+      "translate": "tetramisc.advancements.upgrades.demon_core_hammer.description"
     },
     "frame": "challenge",
     "hidden": true

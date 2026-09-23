@@ -3,6 +3,8 @@
         "greatsword/blade"
     ],
     "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
     "displayType": "improvement",
     "requirement": {
         "type": "tetra:and",

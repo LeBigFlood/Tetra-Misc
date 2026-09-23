@@ -34,6 +34,17 @@
             "countFactor": 3,
             "moduleKey": "armor/boots/plate_body",
             "moduleVariant": "plate_body/"
+        },
+        {
+            "material": {
+                "items": ["tetramisc:forged_compound_plating"],
+                "count": 2
+            },
+            "requiredTools": {
+                "hammer_dig": "minecraft:diamond"
+            },
+            "moduleKey": "armor/boots/vent_body",
+            "moduleVariant": "vent_body"
         }
     ]
 }

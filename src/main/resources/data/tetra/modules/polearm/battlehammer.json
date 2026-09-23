@@ -15,10 +15,11 @@
       "materials": [ "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:bone/" ],
       "key": "battlehammer/",
       "attributes": {
-        "generic.attack_speed": -1.1,
+        "generic.attack_speed": -1,
         "generic.attack_damage": 2,
         "generic.attacK_knockback": 2,
-        "forge:reach_distance": -1.5
+        "forge:reach_distance": -1,
+        "forge:attack_distance": -1
       },
       "effects": {
         "stun": [ 20, 2 ],
@@ -36,7 +37,7 @@
           "generic.attack_speed": -0.15
         },
         "secondaryAttribute": {
-          "generic.attack_speed": -0.2,
+          "generic.attack_speed": -0.15,
           "generic.attack_damage": 0.3
         },
         "primaryEffects": {

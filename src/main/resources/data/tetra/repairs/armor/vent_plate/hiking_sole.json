@@ -1,0 +1,11 @@
+{
+  "material": {
+    "items": [ "tetra:metal_scrap" ],
+    "count": 8
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  },
+  "moduleKey": "armor/chest/hiking_sole",
+  "moduleVariant": "hiking_sole/vent_plate"
+}

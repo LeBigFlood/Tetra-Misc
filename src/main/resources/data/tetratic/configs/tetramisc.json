@@ -124,6 +124,22 @@
           }
         }
       }
+    },
+    "greatsword/blade": {
+      "greatsword/estoc_blade": {
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:estoc"
+          }
+        }
+      },
+      "greatsword/falchion_blade": {
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:curved_greatsword"
+          }
+        }
+      }
     }
   }
 }

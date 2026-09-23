@@ -11,7 +11,7 @@
               "type": "tetra:not",
               "requirement": {
                 "type": "tetra:improvement",
-                "improvement": "hone_hook_1"
+                "improvement": "hone_hook"
                   }
             },
             {

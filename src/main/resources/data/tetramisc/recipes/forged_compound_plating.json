@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "lvl",
+    "blb",
+    "lvl"
+  ],
+  "key": {
+    "l": {
+      "item": "tetramisc:forged_fragments"
+    },
+    "b": {
+      "item": "tetra:forged_bolt"
+    },
+    "v": {
+      "item": "tetra:vent_plate"
+    }
+  },
+  "result": {
+    "item": "tetramisc:forged_compound_plating"
+  }
+}

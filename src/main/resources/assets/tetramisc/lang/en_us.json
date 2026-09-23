@@ -87,6 +87,7 @@
   "tetra.synergy.energized_core/thunderstorm": "§dThunderstorm§r",
 
 
+
   "item.tetra.scroll.single/battlespade.prefix": "Tools of War, Chapter 9",
   "item.tetra.scroll.single/battlespade.name": "Battlespades",
   "item.tetra.scroll.single/battlespade.description": "Contains various plans on how to make combat-oriented shovels, allows construction of battlespades in a workbench",
@@ -96,6 +97,10 @@
   "item.tetra.scroll.energized_core/supercharge.prefix": "Scheme",
   "item.tetra.scroll.energized_core/supercharge.name": "Electrical Supercharge",
   "item.tetra.scroll.energized_core/supercharge.description": "Contains various plans on advanced modification of Energized Cores, allows further improvement of Energized Core modules",
+
+  "item.tetramisc.forged_fragments": "Metal Fragments",
+  "item.tetramisc.forged_compound_plating": "Compound Plating",
+
 
 
   "tetra.module.single/battlespade.item_name": "Battlespade",
@@ -143,6 +148,27 @@
   "tetra.module.greatsword/falchion_blade.material_name": "%s falchion",
   "tetra.module.greatsword/falchion_blade.prefix": "%s",
 
+  "tetra.module.sword/curved_guard.name": "Curved guard",
+  "tetra.module.sword/curved_guard.description": "A curved guard that allows the hand to move freely.",
+  "tetra.module.sword/curved_guard.material_name": "%s curved guard",
+
+  "tetra.module.greatsword/curved_guard.name": "Curved guard",
+  "tetra.module.greatsword/curved_guard.description": "A curved guard that allows hand to move freely.",
+  "tetra.module.greatsword/curved_guard.material_name": "%s curved guard",
+
+  "tetra.module.armor/chest/cuirass_vent.name": "Lamellar cuirass",
+  "tetra.module.armor/chest/cuirass_vent.description": "A heavy cuirass formed from a multitude of metal plates.\n  \nIncreases poise, but weakens dodges.",
+  "tetra.module.armor/chest/cuirass_vent.item_name": "Plate Cuirass",
+
+  "tetra.module.armor/boots/vent_body.name": "Compound body",
+  "tetra.module.armor/boots/vent_body.description": "Numerous joined plates, small and large, covering lower legs and feet.\n  \nMakes dodging harder and less effective.",
+  "tetra.module.armor/boots/vent_body.item_name": "Plate Sabatons",
+
+  "tetra.module.armor/helmet/sallet_vent.name": "Compound armet",
+  "tetra.module.armor/helmet/sallet_vent.description": "Hard yet flexible plates forged into a protective, visored helmet.\n  \nHeightens attack and harvest energy consumption.",
+  "tetra.module.armor/helmet/sallet_vent.item_name": "Plate Helmet",
+
+
   "tetra/schematic/single/head/battlespade/battlespade.name": "Battlespade",
   "tetra/schematic/single/head/battlespade/battlespade.description": "Forge a combat-oriented shovel from the given material. Battlespades are able to stun enemies.\n  \nMaterial §fhardness§r increases §fdamage§r.\nMaterial §fdensity§r slightly increases §fdamage§r.",
   "tetra/schematic/single/head/battlespade/battlespade.slot1": "Head material",
@@ -158,6 +184,7 @@
   "tetra/schematic/single/head/battlespade/serrated_2.description": "Hone the serrated improvement, increases the damage dealt to 8.",
   "tetra/schematic/single/head/battlespade/serrated_3.name": "Hone: Serrated III",
   "tetra/schematic/single/head/battlespade/serrated_3.description": "Further hone the serrated improvement, increases the damage dealt to 16.",
+
   "tetra/schematic/double/basic_handle/hone_damage_1.name": "Hone: Damage I",
   "tetra/schematic/double/basic_handle/hone_damage_1.description": "Hone the module to increase the overall damage.",
   "tetra/schematic/double/basic_handle/hone_damage_2.name": "Hone: Damage II",
@@ -208,6 +235,67 @@
   "tetra/schematic/greatsword/falchion_blade.description": "Replace the current sword blade with a thick, broad, lighly-curved blade. A hook is present on the backside, allowing the sword to pry away enemy armor.\n  \nMaterial §fhardness§r increases §fdamage§r.\nMaterial §fdensity§r slightly increases §fdamage§r.",
   "tetra/schematic/greatsword/falchion_blade.slot1": "Blade material",
 
+  "tetra/schematic/sword/curved_guard.name": "Curved guard",
+  "tetra/schematic/sword/curved_guard.description": "Craft a curved guard which permits more hand movement, providing additional swing speed.",
+  "tetra/schematic/sword/curved_guard.slot1": "Guard material",
+
+  "tetra/schematic/greatsword/curved_guard.name": "Curved guard",
+  "tetra/schematic/greatsword/curved_guard.description": "Craft a curved guard which permits more hand movement, providing additional swing speed.",
+  "tetra/schematic/greatsword/curved_guard.slot1": "Guard material",
+
+  "tetra/schematic/armor/boots/body/body_adjustable.name": "Adjustable",
+  "tetra/schematic/armor/boots/body/body_adjustable.description": "Install adjustable bolts into key plate overlap points on the greaves, allowing the wearer to shift the balance between dodge penalties.",
+  "tetra/schematic/armor/boots/body/body_adjustable.slot1": "Bolts",
+
+  "tetra/schematic/armor/chest/cuirass/cuirass_adjustable.name": "Adjustable",
+  "tetra/schematic/armor/chest/cuirass/cuirass_adjustable.description": "Install adjustable bolts into key plate overlap points on the cuirass, allowing the wearer to shift the balance between poise bonus and dodge malus.",
+  "tetra/schematic/armor/chest/cuirass/cuirass_adjustable.slot1": "Bolts",
+
+  "tetra/schematic/armor/helmet/sallet/sallet_adjustable.name": "Adjustable",
+  "tetra/schematic/armor/helmet/sallet/sallet_adjustable.description": "Install adjustable bolts into key plate overlap points on the sallet, allowing the wearer to shift the balance between energy cost penalties.",
+  "tetra/schematic/armor/helmet/sallet/sallet_adjustable.slot1": "Bolts",
+
+  "tetra/schematic/armor/boots/body/hone_dodge_cost_boots_1.name": "Hone: Dodge cost",
+  "tetra/schematic/armor/boots/body/hone_dodge_cost_boots_1.description": "Hone the boot body to reduce the energy cost penalty of dodging.",
+  "tetra/schematic/armor/boots/body/hone_dodge_cost_boots_2.name": "Hone: Dodge costS",
+  "tetra/schematic/armor/boots/body/hone_dodge_cost_boots_2.description": "Hone the boot body to further reduce the energy cost penalty of dodging.",
+  "tetra/schematic/armor/boots/body/hone_dodge_strength_boots_1.name": "Hone: Dodge strength",
+  "tetra/schematic/armor/boots/body/hone_dodge_strength_boots_1.description": "Hone the boot body to reduce the dodge strength penalty.",
+  "tetra/schematic/armor/boots/body/hone_dodge_strength_boots_2.name": "Hone: Dodge strength",
+  "tetra/schematic/armor/boots/body/hone_dodge_strength_boots_2.description": "Hone the boot to further reduce the dodge strength penalty.",
+
+  "tetra/schematic/armor/chest/cuirass/hone_dodge_cost_chest_1.name": "Hone: Dodge cost",
+  "tetra/schematic/armor/chest/cuirass/hone_dodge_cost_chest_1.description": "Hone the cuirass to reduce the energy cost penalty of dodging.",
+  "tetra/schematic/armor/chest/cuirass/hone_dodge_cost_chest_2.name": "Hone: Dodge cost",
+  "tetra/schematic/armor/chest/cuirass/hone_dodge_cost_chest_2.description": "Hone the cuirass to further reduce the energy cost penalty of dodging.",
+  "tetra/schematic/armor/chest/cuirass/hone_knockback_resistance_1.name": "Hone: Knockback resist",
+  "tetra/schematic/armor/chest/cuirass/hone_knockback_resistance_1.description": "Hone the cuirass to enhance it's knockback resistance.",
+  "tetra/schematic/armor/chest/cuirass/hone_knockback_resistance_2.name": "Hone: Knockback resist",
+  "tetra/schematic/armor/chest/cuirass/hone_knockback_resistance_2.description": "Hone the cuirass to further enhance it's knockback resistance.",
+
+  "tetra/schematic/armor/helmet/sallet/hone_attack_cost_1.name": "Hone: Attack cost",
+  "tetra/schematic/armor/helmet/sallet/hone_attack_cost_1.description": "Hone the sallet to reduce the energy cost penalty of attacking.",
+  "tetra/schematic/armor/helmet/sallet/hone_attack_cost_2.name": "Hone: Attack cost",
+  "tetra/schematic/armor/helmet/sallet/hone_attack_cost_2.description": "Hone the sallet to further reduce the energy cost penalty of attacking.",
+  "tetra/schematic/armor/helmet/sallet/hone_harvest_cost_1.name": "Hone: Harvest cost",
+  "tetra/schematic/armor/helmet/sallet/hone_harvest_cost_1.description": "Hone the sallet to reduce the energy cost penalty of harvesting.",
+  "tetra/schematic/armor/helmet/sallet/hone_harvest_cost_2.name": "Hone: Harvest cost",
+  "tetra/schematic/armor/helmet/sallet/hone_harvest_cost_2.description": "Hone the sallet to further reduce the energy cost penalty of harvesting.",
+
+
+
+  "tetra.tweak.vent_body/adjustable.label": "Dodge",
+  "tetra.tweak.vent_body/adjustable.left": "Dodge energy cost",
+  "tetra.tweak.vent_body/adjustable.right": "Dodge strength",
+
+  "tetra.tweak.cuirass_vent/adjustable.label": "Poise",
+  "tetra.tweak.cuirass_vent/adjustable.left": "Dodge energy cost",
+  "tetra.tweak.cuirass_vent/adjustable.right": "Knockback resist",
+
+  "tetra.tweak.sallet_vent/adjustable.label": "Energy cost",
+  "tetra.tweak.sallet_vent/adjustable.left": "Harvest",
+  "tetra.tweak.sallet_vent/adjustable.right": "Attack",
+
 
 
   "tetra.improvement.handle_hone/damage.name": "Hone: Damage",
@@ -248,6 +336,28 @@
   "tetra.improvement.hone_hook.name": "Hone: Hook",
   "tetra.improvement.hone_hook.description": "Prying enemy defenses away is more effective",
 
+  "tetra.improvement.vent_body/adjustable.name": "Adjustable",
+  "tetra.improvement.vent_body/adjustable.description": "Allows shifting of dodge penalties",
+  "tetra.improvement.cuirass_vent/adjustable.name": "Adjustable",
+  "tetra.improvement.cuirass_vent/adjustable.description": "Allows shifting of speed penalties",
+  "tetra.improvement.sallet_vent/adjustable.name": "Adjustable",
+  "tetra.improvement.sallet_vent/adjustable.description": "Allows shifting of energy usage penalties",
+
+  "tetra.improvement.vent_body_hone/dodge_cost.name": "Hone: Dodge energy cost",
+  "tetra.improvement.vent_body_hone/dodge_cost.description": "Reduces the energy cost penalty",
+  "tetra.improvement.vent_body_hone/dodge_strength.name": "Hone: Dodge strength",
+  "tetra.improvement.vent_body_hone/dodge_strength.description": "Reduces the dodge stregth penalty",
+
+  "tetra.improvement.cuirass_vent_hone/dodge_cost.name": "Hone: Dodge energy cost",
+  "tetra.improvement.cuirass_vent_hone/dodge_cost.description": "Reduces the dodge cost penalty",
+  "tetra.improvement.cuirass_vent_hone/knockback_resistance.name": "Hone: Knockback resistance",
+  "tetra.improvement.cuirass_vent_hone/knockback_resistance.description": "Increases knockback resistance",
+
+  "tetra.improvement.sallet_vent_hone/attack_cost.name": "Hone: Attack energy cost",
+  "tetra.improvement.sallet_vent_hone/attack_cost.description": "Reduces the energy cost penalty for attacking",
+  "tetra.improvement.sallet_vent_hone/harvest_cost.name": "Hone: Harvest energy cost",
+  "tetra.improvement.sallet_vent_hone/harvest_cost.description": "Reduces the energy cost penalty for harvesting",
+
 
 
   "tetra.variant_category.plating.label": "Plating",
@@ -257,6 +367,9 @@
   "tetra.variant.fissile_core_housing": "Fissile Core Housing",
   "tetra.variant.fissile_core_cover": "Fissile Core Cover",
   "tetra.variant.energized_core": "Energized Core",
+  "tetra.variant.cuirass_vent": "Compound breastplate",
+  "tetra.variant.vent_body": "Compound body",
+  "tetra.variant.sallet_vent": "Compound sallet",
 
 
 
@@ -277,12 +390,20 @@
 
 
 
-  "tetra.advancements.upgrades.fissile_core_hammer.title": "Tickling the Dragon's Tail",
-  "tetra.advancements.upgrades.fissile_core_hammer.description": "Contruct a hammer from incredibly questionable materials\n\n§7Perhaps there is something more to this?",
-  "tetra.advancements.upgrades.demon_core_hammer.title": "Well, That Does it",
-  "tetra.advancements.upgrades.demon_core_hammer.description": "Replicate a nuclear incident and experience the consequences",
-  "tetra.advancements.upgrades.cinderblock_hammer.title": "Tag, You're Bricked",
-  "tetra.advancements.upgrades.cinderblock_hammer.description": "Craft a hammer head from Cinder Bricks\n\n§7This makes the tool throwable",
-  "tetra.advancements.upgrades.lord_of_cinder.title": "Lord of Cinder",
-  "tetra.advancements.upgrades.lord_of_cinder.description": "Deal 50+ damage with a thrown Cinderblock Hammer"
+  "tetramisc.advancements.upgrades.fissile_core_hammer.title": "Tickling the Dragon's Tail",
+  "tetramisc.advancements.upgrades.fissile_core_hammer.description": "Contruct a hammer from incredibly questionable materials\n\n§7Perhaps there is something more to this?",
+  "tetramisc.advancements.upgrades.demon_core_hammer.title": "Well, That Does it",
+  "tetramisc.advancements.upgrades.demon_core_hammer.description": "Replicate a nuclear incident and experience the consequences",
+
+  "tetramisc.advancements.upgrades.cinderblock_hammer.title": "Tag, You're Bricked",
+  "tetramisc.advancements.upgrades.cinderblock_hammer.description": "Craft a hammer head from Cinder Bricks\n\n§7This makes the tool throwable",
+  "tetramisc.advancements.upgrades.lord_of_cinder.title": "Lord of Cinder",
+  "tetramisc.advancements.upgrades.lord_of_cinder.description": "Deal 50+ damage with a thrown Cinderblock Hammer",
+
+  "tetramisc.advancements.spelunking.vent_armor.title": "Ancient Protection",
+  "tetramisc.advancements.spelunking.vent_armor.description": "Craft an armor module from ancient materials\n\n§7Salvaging these materials may produce something of use",
+  "tetramisc.advancements.spelunking.vent_armor_set.title": "Cover Me in Rust of Aeons Past",
+  "tetramisc.advancements.spelunking.vent_armor_set.description": "Craft a full set of armor from ancient materials both raw and processed",
+  "tetramisc.advancements.spelunking.vent_armor_adjustable.title": "Dynamic Defense",
+  "tetramisc.advancements.spelunking.vent_armor_adjustable.description": "Install bolts unto an armor module, allowing it's properties to be tweaked"
 }

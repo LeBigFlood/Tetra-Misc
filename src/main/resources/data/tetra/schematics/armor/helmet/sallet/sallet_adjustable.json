@@ -1,0 +1,38 @@
+{
+    "replace": true,
+    "slots": [ "helmet/cover" ],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 224
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:module",
+                "module": "armor/helmet/sallet_vent",
+                "variant": "sallet_vent"
+            },
+            {
+                "type": "tetra:not",
+                "requirement": {
+                    "type": "tetra:improvement",
+                    "improvement": "sallet_vent/adjustable"
+                }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "material": {
+                "items": [ "tetra:forged_bolt" ],
+                "count": 3
+            },
+            "improvements": {
+                "sallet_vent/adjustable": 0
+            }
+        }
+    ]
+}

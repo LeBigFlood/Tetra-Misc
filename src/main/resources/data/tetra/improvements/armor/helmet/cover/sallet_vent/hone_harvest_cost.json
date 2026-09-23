@@ -1,0 +1,23 @@
+[
+    {
+        "key": "sallet_vent_hone/harvest_cost",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "attributes": {
+            "**tetrawear:energy_harvest_cost": -0.075
+        }
+    },
+    {
+        "key": "sallet_vent_hone/harvest_cost",
+        "level": 2,
+        "integrity": -1,
+        "aspects": {
+            "honed": 2
+        },
+        "attributes": {
+            "**tetrawear:energy_harvest_cost": -0.15
+        }
+    }
+]

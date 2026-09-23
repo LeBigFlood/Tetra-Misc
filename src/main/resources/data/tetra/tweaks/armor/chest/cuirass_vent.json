@@ -1,0 +1,13 @@
+[
+    {
+        "improvement": "cuirass_vent/adjustable",
+        "key": "cuirass_vent/adjustable",
+        "steps": 10,
+        "properties": {
+            "attributes": {
+                "generic.knockback_resistance": 0.05,
+                "**tetrawear:dodge_energy_cost": 0.02
+            }
+        }
+    }
+]

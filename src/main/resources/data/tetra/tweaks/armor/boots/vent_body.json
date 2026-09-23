@@ -1,0 +1,13 @@
+[
+  {
+    "improvement": "vent_body/adjustable",
+    "key": "vent_body/adjustable",
+    "steps": 10,
+    "properties": {
+      "attributes": {
+        "**tetrawear:dodge_strength": 0.03,
+        "**tetrawear:dodge_energy_cost": 0.03
+      }
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "material": {
+    "items": [ "tetramisc:forged_fragments" ],
+    "count": 4
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  },
+  "moduleKey": "shield/tower",
+  "moduleVariant": "tower/vent_plate"
+}

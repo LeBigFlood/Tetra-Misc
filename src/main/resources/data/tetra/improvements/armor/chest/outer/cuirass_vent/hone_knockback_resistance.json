@@ -1,0 +1,23 @@
+[
+    {
+        "key": "cuirass_vent_hone/knockback_resistance",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "attributes": {
+            "generic.knockback_resistance": 0.2
+        }
+    },
+    {
+        "key": "cuirass_vent_hone/knockback_resistance",
+        "level": 2,
+        "integrity": -1,
+        "aspects": {
+            "honed": 2
+        },
+        "attributes": {
+            "generic.knockback_resistance": 0.4
+        }
+    }
+]

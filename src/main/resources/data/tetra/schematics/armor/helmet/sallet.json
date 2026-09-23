@@ -39,6 +39,17 @@
             "countFactor": 4,
             "moduleKey": "armor/helmet/sallet",
             "moduleVariant": "sallet/"
+        },
+        {
+            "material": {
+                "items": ["tetramisc:forged_compound_plating"],
+                "count": 2
+            },
+            "requiredTools": {
+                "hammer_dig": "minecraft:diamond"
+            },
+            "moduleKey": "armor/helmet/sallet_vent",
+            "moduleVariant": "sallet_vent"
         }
     ]
 }

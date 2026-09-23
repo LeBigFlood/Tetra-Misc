@@ -1,0 +1,60 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tetrawear"
+    }
+  ],
+    "replace": true,
+    "slots": [ "boots/body" ],
+    "type": "tetra:basic_major_module",
+    "improvements": [
+        "tetra:armor/boots/trim",
+        "tetra:armor/boots/body/plate_body/",
+        "tetra:armor/boots/body/vent_body/",
+        "tetra:armor/boots/body/shared/",
+        "tetra:armor/boots/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "tweakKey": "tetra:armor/boots/vent_body",
+    "variants": [
+        {
+            "key": "vent_body",
+            "attributes": {
+                "generic.armor": 3,
+                "tetrawear:agility": -1,
+                "generic.armor_toughness": 2,
+                "**tetrawear:dodge_strength": -0.15,
+                "**tetrawear:dodge_energy_cost": 0.15
+            },
+            "aspects": {
+                "armor": 2,
+                "armor_feet": 2,
+                "heavy_armor": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "durability": 191,
+            "integrity": -1,
+            "magicCapacity": 84,
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "textureX": 176,
+                "tint": "vent_glyph"
+                },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/boots/body/plate/vent"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "leftLeg", "rightLeg" ],
+                    "texture": "tetrawear:model/module/boots/body/plate/vent"
+                }
+            ]
+        }
+    ]
+}

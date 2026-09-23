@@ -20,7 +20,7 @@
     "bone"
   ],
   "attributes": {
-    "caverns_and_chasms:lifesteal": 0.05
+    "**caverns_and_chasms:lifesteal": 0.05
   },
   "features": [
     "lifesteal"

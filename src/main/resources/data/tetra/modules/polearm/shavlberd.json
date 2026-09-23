@@ -17,7 +17,7 @@
       "attributes": {
         "generic.attack_speed": -1.5,
         "generic.attack_damage": 1,
-        "generic.attacK_knockback": 1.5
+        "generic.attacK_knockback": 1
       },
       "effects": {
         "stun": [ 7.5, 1 ],

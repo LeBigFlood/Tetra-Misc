@@ -1,0 +1,11 @@
+{
+  "material": {
+    "items": [ "tetramisc:forged_fragments" ],
+    "count": 3
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:iron"
+  },
+  "moduleKey": "shield/kite",
+  "moduleVariant": "kite/vent_plate"
+}

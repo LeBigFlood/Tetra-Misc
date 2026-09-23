@@ -4,10 +4,10 @@
       "item": "alexscaves:cinder_brick"
     },
     "title": {
-      "translate": "tetra.advancements.upgrades.cinderblock_hammer.title"
+      "translate": "tetramisc.advancements.upgrades.cinderblock_hammer.title"
     },
     "description": {
-      "translate": "tetra.advancements.upgrades.cinderblock_hammer.description"
+      "translate": "tetramisc.advancements.upgrades.cinderblock_hammer.description"
     },
     "frame": "task",
     "hidden": true
