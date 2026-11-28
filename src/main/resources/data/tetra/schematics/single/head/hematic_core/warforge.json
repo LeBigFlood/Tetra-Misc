@@ -1,0 +1,42 @@
+{
+  "replace": true,
+  "slots": [ "single/head" ],
+  "materialSlotCount": 0,
+  "rarity": "temporary",
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 128,
+    "textureY": 240
+  },
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:locked",
+        "key": "tetra:warforge/hammer"
+      },
+      {
+        "type": "tetra:module",
+        "module": "single/hematic_core"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:improvement",
+          "improvement": "hematic_core/warforged"
+        }
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "requiredTools": {
+        "hammer_dig": "minecraft:iron"
+      },
+      "improvements": {
+        "hematic_core/warforged": 0,
+        "limni_aimatos": 0
+      }
+    }
+  ]
+}

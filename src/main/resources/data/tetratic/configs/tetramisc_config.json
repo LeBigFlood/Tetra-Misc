@@ -1,0 +1,205 @@
+{
+  "version": 1.0,
+  "attributemap": {
+    "single/head": {
+      "single/battlespade": {
+        "conditions": [
+          {
+            "type": "module",
+            "value": "single/long_handle",
+            "config": {
+              "scaleY": 1.5,
+              "scaleZ": 1.5,
+              "attributes": {
+                "parent": "bettercombat:warspade"
+              }
+            }
+          }
+        ],
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:battlespade"
+          }
+        }
+      },
+      "single/spearhead": {
+        "config": {
+          "type": "module",
+          "value": "single/long_handle",
+          "scaleY": 2.0,
+          "scaleZ": 1.5,
+          "attributes": {
+            "parent": "bettercombat:lance"
+          }
+        }
+      },
+      "single/energized_core": {
+        "conditions": [
+          {
+            "type": "improvement",
+            "improvement": "energized_core/warforged",
+            "config": {
+              "attributes": {
+                "parent": "bettercombat:mace"
+              }
+            }
+          }
+        ],
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:cudgel"
+          }
+        }
+      },
+      "single/frigid_core": {
+        "conditions": [
+          {
+            "type": "improvement",
+            "improvement": "frigid_core/warforged",
+            "config": {
+              "attributes": {
+                "parent": "bettercombat:waraxe"
+              }
+            }
+          }
+        ],
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:cudgel"
+          }
+        }
+      },
+      "single/hematic_core": {
+        "conditions": [
+          {
+            "type": "improvement",
+            "improvement": "hematic_core/warforged",
+            "config": {
+              "attributes": {
+                "parent": "bettercombat:warpick"
+              }
+            }
+          }
+        ],
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:cudgel"
+          }
+        }
+      },
+      "single/molten_core": {
+        "conditions": [
+          {
+            "type": "improvement",
+            "improvement": "molten_core/warforged",
+            "config": {
+              "attributes": {
+                "parent": "bettercombat:warhammer"
+              }
+            }
+          }
+        ],
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:cudgel"
+          }
+        }
+      }
+    },
+    "double/head_left": {
+      "double/fissile_core_housing_left": {
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:mace"
+          }
+        }
+      },
+      "double/basic_hammer_left": {
+        "conditions": [
+          {
+            "type": "improvement",
+            "improvement": "double/warforged",
+            "config": {
+              "attributes": {
+                "parent": "bettercombat:warhammer"
+              }
+            }
+          }
+        ],
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:cudgel"
+          }
+        }
+      },
+      "double/basic_axe_left": {
+        "conditions": [
+          {
+            "type": "improvement",
+            "improvement": "double/warforged",
+            "config": {
+              "attributes": {
+                "parent": "bettercombat:waraxe"
+              }
+            }
+          }
+        ],
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:axe"
+          }
+        }
+      },
+      "double/basic_pickaxe_left": {
+        "conditions": [
+          {
+            "type": "improvement",
+            "improvement": "double/warforged",
+            "config": {
+              "attributes": {
+                "parent": "bettercombat:warpick"
+              }
+            }
+          }
+        ],
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:pickaxe"
+          }
+        }
+      }
+    },
+    "polearm/head": {
+      "polearm/shavlberd": {
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:warspade"
+          }
+        }
+      },
+      "polearm/battlehammer": {
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:greathammer"
+          }
+        }
+      }
+    },
+    "greatsword/blade": {
+      "greatsword/estoc_blade": {
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:estoc"
+          }
+        }
+      },
+      "greatsword/falchion_blade": {
+        "config": {
+          "attributes": {
+            "parent": "bettercombat:curved_greatsword"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "key": "thalassa_aimatos",
+    "group": "blood",
+    "attributes": {
+      "generic.attack_damage": 1,
+      "**irons_spellbooks:blood_spell_power": 0.1,
+      "**irons_spellbooks:spell_power": 0.05,
+      "**irons_spellbooks:summon_damage": 0.05
+    },
+    "effects": {
+      "thalassa_aimatos": 1,
+      "intuit": 1
+    },
+    "models": [
+      {
+        "location": "tetra:item/module/single/head/hematic_core/improvements/thalassa_aimatos",
+        "emission": 5
+      }
+    ]
+  }
+]

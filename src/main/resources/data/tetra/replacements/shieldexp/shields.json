@@ -1,0 +1,162 @@
+[
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "shieldexp"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "shieldexp:wooden_shield"
+      ]
+    },
+    "item": "tetra:modular_shield",
+    "modules": {
+      "shield/plate": [
+        "shield/heater",
+        "heater/oak"
+      ],
+      "shield/grip": [
+        "shield/basic_grip",
+        "basic_grip/stick"
+      ]
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "shieldexp"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "shieldexp:iron_shield"
+      ]
+    },
+    "item": "tetra:modular_shield",
+    "modules": {
+      "shield/plate": [
+        "shield/heater",
+        "heater/iron"
+      ],
+      "shield/grip": [
+        "shield/basic_grip",
+        "basic_grip/oak"
+      ]
+    },
+    "improvements": {
+      "shield/plate:shield/studs/iron": 0,
+      "shield/plate:shield/trim/iron": 0
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "shieldexp"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "shieldexp:golden_shield"
+      ]
+    },
+    "item": "tetra:modular_shield",
+    "modules": {
+      "shield/plate": [
+        "shield/heater",
+        "heater/gold"
+      ],
+      "shield/grip": [
+        "shield/basic_grip",
+        "basic_grip/oak"
+      ]
+    },
+    "improvements": {
+      "shield/plate:shield/studs/gold": 0,
+      "shield/plate:shield/trim/gold": 0
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "shieldexp"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "shieldexp:diamond_shield"
+      ]
+    },
+    "item": "tetra:modular_shield",
+    "modules": {
+      "shield/plate": [
+        "shield/tower",
+        "tower/diamond"
+      ],
+      "shield/grip": [
+        "shield/basic_grip",
+        "basic_grip/oak"
+      ]
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "shieldexp"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "shieldexp:netherite_shield"
+      ]
+    },
+    "item": "tetra:modular_shield",
+    "modules": {
+      "shield/plate": [
+        "shield/tower",
+        "tower/netherite"
+      ],
+      "shield/grip": [
+        "shield/basic_grip",
+        "basic_grip/oak"
+      ]
+    },
+    "improvements": {
+      "shield/plate:shield/studs/netherite": 0,
+      "shield/plate:shield/trim/netherite": 0
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "shieldexp"
+      },
+      {
+        "type": "forge:mod_loaded",
+        "modid": "savage_and_ravage"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "shieldexp:griefer_shield"
+      ]
+    },
+    "item": "tetra:modular_shield",
+    "modules": {
+      "shield/plate": [
+        "shield/heater",
+        "heater/blast_proof_plating"
+      ],
+      "shield/grip": [
+        "shield/basic_grip",
+        "basic_grip/oak"
+      ]
+    }
+  }
+]

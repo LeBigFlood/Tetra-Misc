@@ -3,9 +3,15 @@
     "slots": [ "greatsword/blade" ],
     "materialSlotCount": 1,
     "displayType": "major",
+    "rarity": "temporary",
     "glyph": {
       "textureLocation": "tetra:textures/gui/misc_glyph.png",
       "textureX": 48
+    },
+    "preview": "revealable",
+    "requirement": {
+      "type": "tetra:locked",
+      "key": "tetra:greatsword/falchion"
     },
     "translation": {
       "primaryAttributes": {

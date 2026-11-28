@@ -1,7 +1,7 @@
 {
   "key": "polymer_plate",
   "category": "plating",
-  "primary": 3.5,
+  "primary": 3.8,
   "secondary": 1.4,
   "tertiary": 6.6,
   "durability": 414,
@@ -22,7 +22,8 @@
     "items": [ "alexscaves:polymer_plate" ]
   },
   "improvements": {
-    "lightweight": 2
+    "lightweight": 2,
+    "flexible": 1
   },
   "requiredTools": {
     "hammer_dig": "minecraft:stone"

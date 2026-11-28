@@ -1,7 +1,7 @@
 [
   {
     "key": "astrapi",
-    "group": "electricity",
+    "group": "lightning",
     "effects": {
       "astrapi": 1
     }

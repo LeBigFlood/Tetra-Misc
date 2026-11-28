@@ -1,0 +1,100 @@
+{
+  "trigger": "tetra:apply_hit_effects",
+  "effect": "limni_aimatos",
+  "condition": {
+    "type": "tetra:random",
+    "chance": 0.5
+  },
+  "outcome": {
+    "type": "tetra:multiple",
+    "outcomes": [
+      {
+        "type": "tetra:particle",
+        "particle": {
+          "type": "irons_spellbooks:blood"
+        },
+        "position": {
+          "type": "tetra:entity_position",
+          "entity": "target",
+          "origin": "center"
+        },
+        "count": 30,
+        "speed": 0.5,
+        "spread": [
+          0.75,
+          0.75,
+          0.75
+        ]
+      },
+      {
+        "type": "tetra:sound",
+        "sound": "irons_spellbooks:spell.sacrifice.blood_explosion",
+        "position": {
+          "type": "tetra:entity_position",
+          "entity": "target"
+        },
+        "volume": 0.9
+      },
+      {
+        "type": "tetra:conditioned",
+        "condition": {
+          "type": "tetra:random",
+          "chance": 1
+        },
+        "outcome": {
+          "type": "tetra:multiple",
+          "outcomes": [
+            {
+              "type": "tetra:multiple",
+              "outcomes": [
+                {
+                  "type": "tetra:apply_effect",
+                  "effect": "tetra:bleeding",
+                  "entity": "target",
+                  "duration": 80,
+                  "amplifier": 1,
+                  "stackDurationCap": 120,
+                  "visible": false
+                },
+                {
+                  "type": "tetra:apply_effect",
+                  "effect": "minecraft:weakness",
+                  "entity": "target",
+                  "duration": 160,
+                  "amplifier": 1,
+                  "stackDurationCap": 200,
+                  "visible": false
+                }
+              ]
+            },
+            {
+              "type": "tetra:multiple",
+              "outcomes": [
+                {
+                  "type": "tetra:apply_effect",
+                  "effect": "tetra:bleeding",
+                  "entity": "target",
+                  "duration": 160,
+                  "amplifier": 0,
+                  "stackDurationCap": 200,
+                  "visible": false
+                },
+                {
+                  "type": "tetra:apply_effect",
+                  "effect": "minecraft:weakness",
+                  "entity": "target",
+                  "duration": 100,
+                  "amplifier": 0,
+                  "stackDurationCap": 200,
+                  "visible": true
+                }
+              ]
+            }
+          ],
+          "count": 1,
+          "random": true
+        }
+      }
+    ]
+  }
+}

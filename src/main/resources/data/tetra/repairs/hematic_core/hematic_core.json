@@ -1,0 +1,9 @@
+{
+  "material": {
+    "items": [ "irons_spellbooks:blood_vial" ],
+    "count": 1
+  },
+  "moduleKey": "single/hematic_core",
+  "moduleVariant": "hematic_core",
+  "experienceCost": 3
+}

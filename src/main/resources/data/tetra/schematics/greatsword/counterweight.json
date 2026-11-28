@@ -1,0 +1,25 @@
+{
+    "replace": false,
+    "slots": [
+        "greatsword/pommel"
+    ],
+    "materialSlotCount": 1,
+    "displayType": "minor",
+    "glyph": {
+        "textureX": 32,
+        "textureY": 112
+    },
+    "translation": {
+        "secondaryEffects": {
+            "counterweight": 2
+        },
+        "durability": 1
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:tooth/" ],
+            "moduleKey": "greatsword/counterweight",
+            "moduleVariant": "counterweight/"
+        }
+    ]
+}

@@ -14,7 +14,7 @@
     "item": "tetra:modular_single",
     "modules": {
       "single/head": [ "single/energized_core", "energized_core" ],
-      "single/handle": [ "single/long_handle", "long_handle/copper" ]
+      "single/handle": [ "single/basic_handle", "basic_handle/copper" ]
     },
     "improvements": {
       "single/head:astrapi": 0,

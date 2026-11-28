@@ -2,7 +2,7 @@
   "display": {
     "icon": {
       "item": "tetrawear:modular_chest",
-      "nbt": "{\"id\": \"spelunking/vent_armor_set\", \"chest/outer\": \"chest/outer\",\"armor/chest/cuirass_vent_material\": \"cuirass_vent\",\"chest/arms\": \"armor/chest/heavy_shoulderguards_vent\",\"armor/chest/heavy_shoulderguards_vent_material\": \"heavy_shoulderguards/vent\",\"chest/inner\": \"armor/chest/undercoat\",\"armor/chest/undercoat_material\": \"undercoat/vent_mesh\"}"
+      "nbt": "{\"id\": \"spelunking/vent_armor_set\", \"chest/outer\": \"armor/chest/cuirass_vent\",\"armor/chest/cuirass_vent_material\": \"cuirass_vent\",\"chest/arms\": \"armor/chest/heavy_shoulderguards_vent\",\"armor/chest/heavy_shoulderguards_vent_material\": \"heavy_shoulderguards/vent\",\"chest/inner\": \"armor/chest/undercoat\",\"armor/chest/undercoat_material\": \"undercoat/forged_mesh\"}"
     },
     "title": {
       "translate": "tetramisc.advancements.spelunking.vent_armor_set.title"
@@ -13,7 +13,7 @@
     "frame": "challenge",
     "hidden": true
   },
-  "parent": "tetra:spelunking/vent_armor",
+  "parent": "tetra:spelunking/vent_armor_compound",
   "criteria": {
     "vent_armor_helmet": {
       "trigger": "tetra:craft_module",

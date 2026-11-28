@@ -1,0 +1,15 @@
+{
+  "textureOverrides": [
+    "model/module/boots/body/lining/standard/",
+    "model/module/chest/inner/undercoat/",
+    "model/module/helmet/lining/standard_lining/",
+    "model/module/leggings/lining/underpants/",
+    "model/module/leggings/attachment/waistband/"
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tetrawear"
+    }
+  ]
+}

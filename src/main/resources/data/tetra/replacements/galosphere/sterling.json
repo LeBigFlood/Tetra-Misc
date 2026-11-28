@@ -1,0 +1,82 @@
+[
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "galosphere"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "galosphere:sterling_helmet"
+      ]
+    },
+    "item": "tetrawear:modular_helmet",
+    "modules": {
+      "helmet/lining": ["armor/helmet/standard_lining", "helmet/standard_lining/makeshift"],
+      "helmet/cover": ["armor/helmet/sallet", "sallet/palladium"]
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "galosphere"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "galosphere:sterling_chestplate"
+      ]
+    },
+    "item": "tetrawear:modular_chest",
+    "modules": {
+      "chest/inner": ["armor/chest/harness", "harness/leather"],
+      "chest/outer": ["armor/chest/vest", "vest/leather"],
+      "chest/arms": ["armor/chest/shoulderguards", "shoulderguards/palladium"]
+    },
+    "improvements": {
+      "chest/outer:dye/dye_brown": 0
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "galosphere"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "galosphere:sterling_leggings"
+      ]
+    },
+    "item": "tetrawear:modular_leggings",
+    "modules": {
+      "leggings/cover": ["armor/leggings/legplates", "legplates/palladium"],
+      "leggings/lining": ["armor/leggings/pants", "pants/leather"]
+    },
+    "improvements": {
+      "leggings/lining:dye/dye_brown": 0
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "galosphere"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "galosphere:sterling_boots"
+      ]
+    },
+    "item": "tetrawear:modular_boots",
+    "modules": {
+      "boots/body": ["armor/boots/plate_body", "plate_body/palladium"],
+      "boots/lining": ["armor/boots/standard_lining", "standard_lining/makeshift"],
+      "boots/sole": ["armor/boots/snowwalker_sole", "snowwalker_sole/leather"]
+    }
+  }
+]

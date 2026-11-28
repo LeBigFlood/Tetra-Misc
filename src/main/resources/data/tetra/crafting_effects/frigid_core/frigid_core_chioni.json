@@ -1,0 +1,79 @@
+{
+  "replace": true,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "module": "single/frigid_core"
+      },
+      {
+        "type": "tetra:schematic",
+        "schematic": "single/head/frigid_core/warforge"
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "type": "tetra:apply_list",
+      "effects": [
+        {
+          "outcome": {
+            "type": "tetra:spawn_effect_cloud",
+            "effect": "irons_spellbooks:chilled",
+            "amplifier": 1,
+            "duration": 100,
+            "cloudDuration": 200,
+            "radius": 3
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:set_blocks",
+            "blockState": {
+              "Name": "minecraft:powder_snow"
+            },
+            "requireReplaceable": true,
+            "solidBelow": true,
+            "radius": 3,
+            "count": 8,
+            "sound": {
+              "type": "irons_spellbooks:loop.cone_of_cold"
+            },
+            "particle": "irons_spellbooks:snowflake",
+            "delay": 8,
+            "randomDelay": 3,
+            "fxInterval": 10
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:set_blocks",
+            "blockState": {
+              "Name": "minecraft:snow_block"
+            },
+            "requireReplaceable": true,
+            "solidBelow": true,
+            "radius": 3,
+            "count": 3,
+            "sound": {
+              "type": "irons_spellbooks:loop.cone_of_cold",
+              "volume": 1.2,
+              "pitch": 0.85
+            },
+            "particle": "irons_spellbooks:snow_dust",
+            "delay": 20,
+            "randomDelay": 3,
+            "fxInterval": 10
+          }
+        }
+      ]
+    }
+  ]
+}

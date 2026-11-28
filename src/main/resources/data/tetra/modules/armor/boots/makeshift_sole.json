@@ -5,12 +5,10 @@
       "modid": "tetrawear"
     }
   ],
-    "replace": true,
-    "slots": [ "boots/sole" ],
-    "type": "tetra:basic_module",
+    "replace": false,
     "variants": [
         {
-            "materials": [ "tetra:skin/", "tetra:metal/", "tetra:gem/", "tetra:plating/" ],
+            "materials": [ "tetra:plating/" ],
             "key": "makeshift_sole/",
             "durability": 27,
             "extract": {
@@ -20,7 +18,7 @@
                     "textureX": 56,
                     "textureY": 112
                 },
-                "availableTextures": [ "griefer", "sanguine", "necromium", "darkplate", "spiny", "default", "heavy" ],
+                "availableTextures": [ "default", "heavy" ],
                 "models": [
                     {
                         "type": "tetrawear:humanoid",

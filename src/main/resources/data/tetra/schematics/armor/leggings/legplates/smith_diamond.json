@@ -1,0 +1,22 @@
+{
+    "replace": true,
+    "slots": [ "leggings/cover" ],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 224
+    },
+    "requirement": {
+        "type": "tetra:module",
+        "module": "armor/leggings/legplates",
+        "variant": "legplates/diamond"
+    },
+    "outcomes": [
+        {
+            "materials": ["tetra:metal/netherite", "tetra:metal/necromium", "tetra:plating/dark_metal_plate"],
+            "moduleKey": "armor/leggings/legplates",
+            "moduleVariant": "legplates/"
+        }
+    ]
+}

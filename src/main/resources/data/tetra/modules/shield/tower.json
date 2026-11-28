@@ -1,5 +1,5 @@
 {
-    "replace": true,
+    "replace": false,
     "type": "tetra:basic_major_module",
     "slots": [
         "shield/plate"
@@ -11,7 +11,7 @@
     ],
     "variants": [
         {
-            "materials": [ "tetra:wood/", "tetra:metal/", "tetra:bone/", "tetra:plating/", "tetra:misc/vent_plate" ],
+            "materials": [ "tetra:plating/" ],
             "key": "tower/",
             "attributes": {
                 "tetra:ability_damage": 5,
@@ -42,7 +42,49 @@
                 "glyph": {
                     "textureY": 48
                 },
-                "availableTextures": [ "griefer", "sanguine", "darkplate", "wooden", "metal", "bone", "vent" ],
+                "availableTextures": [ "wooden", "metal", "bone", "vent" ],
+                "models": [
+                    {
+                        "type": "tetra:shield",
+                        "model": "tetra:plate/tower",
+                        "texture": "tetra:item/module/shield/plate/tower/"
+                    }
+                ]
+            }
+        },
+        {
+            "materials": [ "tetra:gem/diamond" ],
+            "key": "tower/",
+            "attributes": {
+                "tetra:ability_damage": 5,
+                "tetra:ability_cooldown": 5
+            },
+            "aspects": {
+                "blunt_weapon": 1,
+                "breakable": 2
+            },
+            "effects": {
+                "blocking": 12
+            },
+            "durability": 98,
+            "extract": {
+                "primaryAttributes": {
+                    "tetra:ability_damage": 0.6
+                },
+                "secondaryAttributes": {
+                    "tetra:ability_damage": 0.4,
+                    "tetra:ability_cooldown": 0.5
+                },
+                    "tertiaryAttributes": {
+                    "tetra:ability_cooldown": -0.25
+                },
+                "durability": 0.5,
+                "integrity": -1,
+                "magicCapacity": 1,
+                      "glyph": {
+                      "textureY": 48
+                    },
+                "availableTextures": [ "shiny" ],
                 "models": [
                     {
                         "type": "tetra:shield",

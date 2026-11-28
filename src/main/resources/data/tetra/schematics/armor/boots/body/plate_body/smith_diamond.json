@@ -1,0 +1,22 @@
+{
+    "replace": true,
+    "slots": [ "boots/body" ],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 224
+    },
+    "requirement": {
+        "type": "tetra:module",
+        "module": "armor/boots/plate_body",
+        "variant": "plate_body/diamond"
+    },
+    "outcomes": [
+        {
+            "materials": ["tetra:metal/netherite", "tetra:metal/necromium", "tetra:plating/dark_metal_plate"],
+            "moduleKey": "armor/boots/plate_body",
+            "moduleVariant": "plate_body/"
+        }
+    ]
+}

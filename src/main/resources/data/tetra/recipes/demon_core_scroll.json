@@ -1,4 +1,10 @@
 {
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "pattern": [
     "rcr",
@@ -31,10 +37,11 @@
           {
             "key": "demon_core",
             "schematics": [ "tetra:demon_core" ],
+            "details": "nuclear_stick",
             "intricate": false,
             "material": 1,
             "ribbon": "27F027",
-            "glyphs": [ 6, 3, 10, 2 ]
+            "glyphs": [ 6, 3, 15, 11 ]
           }
         ]
       }

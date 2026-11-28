@@ -1,0 +1,22 @@
+{
+    "replace": true,
+    "slots": [ "chest/arms" ],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 224
+    },
+    "requirement": {
+        "type": "tetra:module",
+        "module": "armor/chest/heavy_shoulderguards_curved",
+        "variant": "heavy_shoulderguards/diamond"
+    },
+    "outcomes": [
+        {
+            "materials": ["tetra:metal/netherite", "tetra:metal/necromium", "tetra:plating/dark_metal_plate"],
+            "moduleKey": "armor/chest/heavy_shoulderguards_flat",
+            "moduleVariant": "heavy_shoulderguards/"
+        }
+    ]
+}

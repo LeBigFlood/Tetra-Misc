@@ -11,15 +11,25 @@
   "toolLevel": 0,
   "toolEfficiency": 0,
   "tints": {
-    "glyph": "EBF9FC",
-    "texture": "EBF9FC"
+    "glyph": "CCE9E7",
+    "texture": "CCE9E7"
   },
   "textures": [
+    "palladium",
     "shiny",
     "metal"
   ],
+  "textureOverrides": [
+    "model/module/boots/body/plate/",
+    "model/module/chest/arms/heavy_shoulderguards/spaulders_plate_",
+    "model/module/chest/arms/shoulderguards/",
+    "model/module/chest/outer/cuirass/",
+    "model/module/helmet/cover/sallet/",
+    "model/module/leggings/cover/heavy_legplates/plate_",
+    "model/module/leggings/cover/legplates/"
+  ],
   "attributes": {
-    "galosphere:illager_resistance": 1
+    "galosphere:illager_resistance": 2
   },
   "features": [
     "illager_resistance"
@@ -33,7 +43,7 @@
   "conditions": [
     {
       "type": "forge:mod_loaded",
-      "modid": "savage_and_ravage"
+      "modid": "galosphere"
     }
   ]
 }

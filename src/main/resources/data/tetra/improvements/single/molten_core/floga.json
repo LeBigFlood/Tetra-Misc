@@ -1,0 +1,14 @@
+[
+  {
+    "key": "floga",
+    "group": "fire",
+    "effects": {
+      "floga": 1
+    },
+    "models": [
+      {
+        "location": "tetra:item/module/single/head/molten_core/improvements/floga"
+      }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "key": "kite/plated",
+    "durability": 150,
+    "attributes": {
+      "tetra:ability_cooldown": -2,
+      "tetra:ability_damage": 0.5,
+      "**tetrawear:energy_attack_cost": -0.15
+    }
+  }
+]

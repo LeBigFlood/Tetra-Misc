@@ -1,7 +1,7 @@
 {
   "material": {
-    "items": [ "tetra:metal_scrap" ],
-    "count": 8
+    "items": [ "tetramisc:forged_fragments" ],
+    "count": 3
   },
   "requiredTools": {
     "hammer_dig": "minecraft:iron"

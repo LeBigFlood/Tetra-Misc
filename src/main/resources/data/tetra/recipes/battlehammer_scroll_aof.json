@@ -1,0 +1,56 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "art_of_forging"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "secrets_of_forging_revelations"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " ia",
+    " mi",
+    "s  "
+  ],
+  "key": {
+    "a": {
+      "tag": "minecraft:anvil"
+    },
+    "i": {
+      "item": "minecraft:iron_block"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    },
+    "m": {
+      "type": "tetra:scroll",
+      "key": "single/head/mace_head/mace_head",
+      "schematics": [""],
+      "intricate": false,
+      "material": 1,
+      "ribbon": "560060"
+    }
+      },
+  "result": {
+    "item": "tetra:scroll_rolled",
+    "count": 1,
+    "nbt": {
+      "BlockEntityTag": {
+        "data": [
+          {
+            "key": "polearm/battlehammer",
+            "schematics": [ "tetra:polearm/battlehammer" ],
+            "details": "ancient_warfare",
+            "intricate": false,
+            "material": 2,
+            "ribbon": "82D81F",
+            "glyphs": [ 4, 14, 1, 7 ]
+          }
+        ]
+      }
+    }
+  }
+}

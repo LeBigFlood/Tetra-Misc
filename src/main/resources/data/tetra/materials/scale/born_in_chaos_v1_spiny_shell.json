@@ -21,6 +21,16 @@
     "crude",
     "default"
   ],
+  "textureOverrides": [
+    "model/module/boots/body/plate/",
+    "model/module/chest/arms/heavy_shoulderguards/base_curved_",
+    "model/module/chest/arms/heavy_shoulderguards/spaulders_curved_",
+    "model/module/chest/arms/shoulderguards/",
+    "model/module/chest/outer/cuirass/",
+    "model/module/helmet/cover/sallet/",
+    "model/module/leggings/cover/heavy_legplates/skirt_",
+    "model/module/leggings/cover/legplates/"
+  ],
   "material": {
     "items": [
       "born_in_chaos_v1:spiny_shell"

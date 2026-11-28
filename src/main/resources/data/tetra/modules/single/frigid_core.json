@@ -1,0 +1,43 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [ "single/head" ],
+  "renderLayer": "high",
+  "improvements": [
+    "tetra:single/frigid_core/",
+    "tetra:single/shared_head/",
+    "tetra:single/head/shared/",
+    "tetra:single/shared/",
+    "tetra:shared/"
+  ],
+  "variants": [
+    {
+      "key": "frigid_core",
+      "attributes": {
+        "generic.attack_damage": 3.25,
+        "generic.attack_speed": -1.2,
+        "**irons_spellbooks:ice_spell_power": 0.05
+      },
+      "aspects": {
+        "breakable": 2,
+        "blunt_weapon": 1
+      },
+      "durability": 524,
+      "integrity": -1,
+      "magicCapacity": 112,
+      "rarity": "RARE",
+      "glyph": {
+        "textureLocation": "tetra:textures/gui/misc_glyph.png",
+        "textureX": 32,
+        "textureY": 16
+      },
+      "models": [{ "location": "tetra:item/module/single/head/frigid_core/frigid_core" }]
+    }
+  ]
+}

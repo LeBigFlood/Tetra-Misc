@@ -11,13 +11,29 @@
   "toolLevel": 0,
   "toolEfficiency": 0,
   "tints": {
-    "glyph": "973D3D"
+    "glyph": "973D3D",
+    "texture": "973D3D"
   },
   "textures": [
     "sanguine",
     "heavy",
     "metal",
     "bone"
+  ],
+  "textureOverrides": [
+    "item/module/shield/plate/buckler/",
+    "item/module/shield/plate/heater/",
+    "item/module/shield/plate/kite/",
+    "item/module/shield/plate/tower/",
+    "model/module/boots/body/plate/",
+    "model/module/chest/arms/heavy_shoulderguards/spaulders_plate_",
+    "model/module/chest/arms/heavy_shoulderguards/inner_",
+    "model/module/chest/arms/shoulderguards/",
+    "model/module/chest/outer/cuirass/",
+    "model/module/helmet/cover/sallet/",
+    "model/module/leggings/cover/heavy_legplates/inner_",
+    "model/module/leggings/cover/heavy_legplates/plate_",
+    "model/module/leggings/cover/legplates/"
   ],
   "attributes": {
     "**caverns_and_chasms:lifesteal": 0.05

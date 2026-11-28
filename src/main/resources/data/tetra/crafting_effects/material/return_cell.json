@@ -1,0 +1,24 @@
+{
+  "replace": true,
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:craft_type",
+        "craft": "module"
+      },
+      {
+        "type": "tetra:material",
+        "material": {
+          "items": [ "tetra:thermal_cell" ]
+        }
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "type": "tetra:loot_table",
+      "lootTable": "tetramisc:crafting/return_cell"
+    }
+  ]
+}

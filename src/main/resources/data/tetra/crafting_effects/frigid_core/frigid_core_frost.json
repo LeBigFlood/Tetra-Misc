@@ -1,0 +1,69 @@
+{
+  "replace": true,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "module": "single/frigid_core"
+      },
+      {
+        "type": "tetra:or",
+        "requirements": [
+          {
+            "type": "tetra:craft_type",
+            "craft": "improvement"
+          },
+          {
+            "type": "tetra:craft_type",
+            "craft": "repair"
+          }
+        ]
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "type": "tetra:apply_list",
+      "effects": [
+        {
+          "outcome": {
+            "type": "tetra:spawn_effect_cloud",
+            "effect": "irons_spellbooks:chilled",
+            "amplifier": 0,
+            "duration": 100,
+            "cloudDuration": 100,
+            "radius": 3,
+            "chance": 0.33,
+            "waitTime": 10
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:set_blocks",
+            "blockState": {
+              "Name": "minecraft:snow"
+            },
+            "requireReplaceable": true,
+            "solidBelow": true,
+            "radius": 2,
+            "count": 5,
+            "sound": {
+              "type": "irons_spellbooks:loop.cone_of_cold"
+            },
+            "particle": "irons_spellbooks:snowflake",
+            "delay": 8,
+            "randomDelay": 3,
+            "fxInterval": 10
+          }
+        }
+      ]
+    }
+  ]
+}

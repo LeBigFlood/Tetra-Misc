@@ -1,0 +1,24 @@
+[
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "irons_spellbooks"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "irons_spellbooks:pyrium_staff"
+      ]
+    },
+    "item": "tetra:modular_single",
+    "modules": {
+      "single/head": [ "single/molten_core", "molten_core" ],
+      "single/handle": [ "single/basic_handle", "basic_handle/netherite" ]
+    },
+    "improvements": {
+      "single/head:spitha": 0,
+      "single/handle:hone_gild": 2
+    }
+  }
+]

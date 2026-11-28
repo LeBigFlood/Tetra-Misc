@@ -4,8 +4,9 @@
     "polearm/head"
   ],
   "materialSlotCount": 1,
-  "rarity": "temporary",
   "displayType": "major",
+  "rarity": "temporary",
+  "preview": "revealable",
   "glyph": {
     "textureLocation": "tetra:textures/gui/misc_glyph.png",
     "textureX": 0

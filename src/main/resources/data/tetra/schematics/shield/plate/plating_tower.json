@@ -1,0 +1,41 @@
+{
+    "replace": true,
+    "slots": [ "shield/plate" ],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "rarity": "temporary",
+    "requirement": {
+      "type": "tetra:and",
+      "requirements": [
+        {
+          "type": "tetra:module",
+          "variant": "tower/vent_plate"
+        },
+        {
+          "type": "tetra:not",
+          "requirement": {
+            "type": "tetra:improvement",
+            "improvement": "tower/plated"
+          }
+        }
+      ]
+    },
+    "glyph": {
+        "textureX": 32,
+        "textureY": 240
+    },
+    "outcomes": [
+        {
+            "material": {
+              "items": ["tetramisc:forged_compound_plating"],
+              "count": 1
+            },
+            "requiredTools": {
+              "hammer_dig": "minecraft:diamond"
+            },
+            "improvements": {
+                "tower/plated": 0
+            }
+        }
+    ]
+}

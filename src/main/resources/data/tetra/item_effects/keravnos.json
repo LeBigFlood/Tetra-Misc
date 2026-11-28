@@ -49,7 +49,7 @@
         "outcome": {
           "type": "tetra:damage_entity",
           "entity": "target",
-          "amount": 4,
+          "amount": 5,
           "damageType": "irons_spellbooks:lightning_magic"
         }
       },
@@ -60,9 +60,26 @@
           "type": "tetra:apply_effect",
           "effect": "tetra:stun",
           "entity": "target",
-          "duration": 60,
+          "duration": 80,
           "amplifier": 0,
-          "stackDurationCap": 60
+          "stackDurationCap": 100
+        }
+      },
+      {
+        "type": "tetra:conditioned",
+        "condition": {
+          "type": "tetra:random",
+          "chance": 0.66
+        },
+        "outcome": {
+          "type": "tetra:apply_effect",
+          "effect": "irons_spellbooks:charged",
+          "entity": "attacker",
+          "duration": 120,
+          "amplifier": 0,
+          "stackDurationCap": 200,
+          "stackAmplifierCap": 2,
+          "visible": false
         }
       }
     ]

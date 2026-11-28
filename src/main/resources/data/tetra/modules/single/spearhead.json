@@ -1,5 +1,5 @@
 {
-  "replace": true,
+  "replace": false,
   "type": "tetra:basic_major_module",
   "slots": [
     "single/head"
@@ -12,7 +12,7 @@
   ],
   "variants": [
     {
-      "materials": [ "tetra:wood/", "tetra:stone/", "tetra:metal/", "tetra:gem/", "tetra:bone/", "tetra:tooth/" ],
+      "materials": [ "tetra:tooth/" ],
       "key": "spearhead/",
       "attributes": {
         "generic.attack_speed": -0.9

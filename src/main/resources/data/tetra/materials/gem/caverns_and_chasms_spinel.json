@@ -4,10 +4,10 @@
   "primary": 5.5,
   "secondary": 2.5,
   "tertiary": 0,
-  "durability": 1000,
+  "durability": 746,
   "integrityCost": 2,
   "integrityGain": 2,
-  "magicCapacity": 102,
+  "magicCapacity": 96,
   "toolLevel": "minecraft:diamond",
   "toolEfficiency": 7,
   "tints": {

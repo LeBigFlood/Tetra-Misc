@@ -1,0 +1,102 @@
+{
+  "replace": true,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "module": "single/frigid_core"
+      },
+      {
+        "type": "tetra:schematic",
+        "schematic": "single/head/frigid_core/cryogenize"
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "type": "tetra:apply_list",
+      "effects": [
+        {
+          "outcome": {
+            "type": "tetra:spawn_effect_cloud",
+            "effect": "irons_spellbooks:chilled",
+            "amplifier": 2,
+            "duration": 100,
+            "cloudDuration": 300,
+            "radius": 5
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:set_blocks",
+            "blockState": {
+              "Name": "minecraft:powder_snow"
+            },
+            "requireReplaceable": true,
+            "solidBelow": true,
+            "radius": 5,
+            "count": 20,
+            "sound": {
+              "type": "irons_spellbooks:loop.cone_of_cold",
+              "volume": 1.1,
+              "pitch": 1.15
+            },
+            "particle": "irons_spellbooks:snowflake",
+            "delay": 8,
+            "randomDelay": 3,
+            "fxInterval": 30
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:set_blocks",
+            "blockState": {
+              "Name": "minecraft:snow_block"
+            },
+            "requireReplaceable": true,
+            "solidBelow": true,
+            "radius": 5,
+            "count": 9,
+            "sound": {
+              "type": "irons_spellbooks:loop.cone_of_cold",
+              "volume": 1.2,
+              "pitch": 0.85
+            },
+            "particle": "irons_spellbooks:snow_dust",
+            "delay": 30,
+            "randomDelay": 5,
+            "fxInterval": 50
+          }
+        },
+        {
+          "outcome": {
+            "type": "tetra:set_blocks",
+            "blockState": {
+              "Name": "minecraft:ice"
+            },
+            "requireReplaceable": true,
+            "solidBelow": true,
+            "radius": 3,
+            "count": 4,
+            "sound": {
+              "type": "irons_spellbooks:loop.cone_of_cold",
+              "volume": 1.2,
+              "pitch": 0.6
+            },
+            "particle": "irons_spellbooks:snow_dust",
+            "delay": 60,
+            "randomDelay": 8,
+            "fxInterval": 30
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " r ",
+    " g ",
+    " m "
+  ],
+  "key": {
+    "r": {
+      "item": "irons_spellbooks:fire_rune"
+    },
+    "m": {
+      "item": "irons_spellbooks:mithril_scrap"
+    },
+    "g": {
+      "type": "tetra:scroll",
+      "key": "hone/gild_1",
+      "schematics": [""],
+      "intricate": true,
+      "material": 2,
+      "ribbon": "d4b057"
+        }
+      },
+  "result": {
+    "item": "tetra:scroll_rolled",
+    "count": 1,
+    "nbt": {
+      "BlockEntityTag": {
+        "data": [
+          {
+            "key": "molten_core/enkindle",
+            "schematics": [ "tetra:molten_core/enkindle" ],
+            "details": "elements",
+            "intricate": true,
+            "material": 0,
+            "ribbon": "F48C14",
+            "glyphs": [ 3, 7, 1, 12 ]
+          }
+        ]
+      }
+    }
+  }
+}

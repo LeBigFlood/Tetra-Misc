@@ -7,6 +7,10 @@
       {
         "type": "forge:mod_loaded",
         "modid": "art_of_forging"
+      },
+      {
+        "type": "forge:mod_loaded",
+        "modid": "tetrawear"
       }
     ]
 }

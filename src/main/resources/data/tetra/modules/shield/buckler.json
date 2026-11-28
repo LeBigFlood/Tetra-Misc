@@ -1,5 +1,5 @@
 {
-    "replace": true,
+    "replace": false,
     "type": "tetra:basic_major_module",
     "slots": [
         "shield/plate"
@@ -11,7 +11,7 @@
     ],
     "variants": [
         {
-            "materials": [ "tetra:wood/", "tetra:metal/", "tetra:bone/", "tetra:plating/", "tetra:misc/vent_plate" ],
+            "materials": [ "tetra:plating/" ],
             "key": "buckler/",
             "attributes": {
                 "tetra:ability_damage": 1,
@@ -42,7 +42,7 @@
                     "textureX": 48,
                     "textureY": 48
                 },
-                "availableTextures": [ "griefer", "sanguine", "darkplate", "wooden", "metal", "bone", "vent" ],
+                "availableTextures": [ "wooden", "metal", "bone", "vent" ],
                 "models": [
                     {
                         "type": "tetra:shield",

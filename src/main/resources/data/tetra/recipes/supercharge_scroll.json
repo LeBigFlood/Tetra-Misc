@@ -1,19 +1,22 @@
 {
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "ara",
+    " r ",
     " g ",
-    "aea"
+    " m "
   ],
   "key": {
-    "e": {
-      "item": "irons_spellbooks:energized_core"
-    },
     "r": {
-      "item": "irons_spellbooks:blank_rune"
+      "item": "irons_spellbooks:lightning_rune"
     },
-    "a": {
-      "item": "irons_spellbooks:arcane_ingot"
+    "m": {
+      "item": "irons_spellbooks:mithril_scrap"
     },
     "g": {
       "type": "tetra:scroll",
@@ -33,9 +36,10 @@
           {
             "key": "energized_core/supercharge",
             "schematics": [ "tetra:energized_core/supercharge" ],
+            "details": "elements",
             "intricate": true,
-            "material": 2,
-            "ribbon": "27BBF0",
+            "material": 0,
+            "ribbon": "FFF726",
             "glyphs": [ 8, 7, 9, 2 ]
           }
         ]

@@ -49,6 +49,7 @@
                     {
                       "type": "tetrawear:humanoid",
                       "layer": "outer",
+                      "renderLayer": "HIGHEST",
                       "parts": [ "body" ],
                       "texture": "tetrawear:model/module/leggings/attachment/waistband/"
                     }
@@ -89,6 +90,7 @@
                     {
                       "type": "tetrawear:humanoid",
                       "layer": "outer",
+                      "renderLayer": "HIGHEST",
                       "parts": [ "body" ],
                       "texture": "tetrawear:model/module/leggings/attachment/waistband/"
                     }
@@ -129,6 +131,7 @@
                     {
                       "type": "tetrawear:humanoid",
                       "layer": "outer",
+                      "renderLayer": "HIGHEST",
                       "parts": [ "body" ],
                       "texture": "tetrawear:model/module/leggings/attachment/waistband/"
                     }

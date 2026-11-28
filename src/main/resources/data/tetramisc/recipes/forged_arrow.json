@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " l ",
+    " s ",
+    " f "
+  ],
+  "key": {
+    "l": {
+      "item": "tetramisc:forged_fragments"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    },
+    "f": {
+      "item": "minecraft:feather"
+    }
+  },
+  "result": {
+    "item": "tetramisc:forged_arrow",
+    "count": 4
+  }
+}

@@ -1,5 +1,5 @@
 {
-    "replace": true,
+    "replace": false,
     "slots": [
         "double/head_left",
         "double/head_right"
@@ -27,7 +27,7 @@
     },
     "outcomes": [
         {
-            "materials": [ "tetra:wood/", "tetra:stone/", "tetra:metal/", "tetra:gem/", "tetra:tooth/" ],
+            "materials": [ "tetra:tooth/" ],
             "moduleKey": "double/claw",
             "moduleVariant": "claw/"
         }

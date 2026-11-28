@@ -1,0 +1,10 @@
+[
+  {
+    "key": "buckler/plated",
+    "durability": 120,
+    "attributes": {
+      "generic.armor_toughness": 1,
+      "generic.armor": 2
+    }
+  }
+]

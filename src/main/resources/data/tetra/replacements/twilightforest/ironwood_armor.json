@@ -1,0 +1,76 @@
+[
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "twilightforest"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "twilightforest:ironwood_helmet"
+      ]
+    },
+    "item": "tetrawear:modular_helmet",
+    "modules": {
+      "helmet/lining": ["armor/helmet/standard_lining", "helmet/standard_lining/makeshift"],
+      "helmet/cover": ["armor/helmet/sallet", "sallet/ironwood"]
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "twilightforest"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "twilightforest:ironwood_chestplate"
+      ]
+    },
+    "item": "tetrawear:modular_chest",
+    "modules": {
+      "chest/inner": ["armor/chest/harness", "harness/makeshift"],
+      "chest/outer": ["armor/chest/cuirass", "cuirass/ironwood"],
+      "chest/arms": ["armor/chest/shoulderguards", "shoulderguards/ironwood"]
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "twilightforest"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "twilightforest:ironwood_leggings"
+      ]
+    },
+    "item": "tetrawear:modular_leggings",
+    "modules": {
+      "leggings/cover": ["armor/leggings/legplates", "legplates/ironwood"],
+      "leggings/lining": ["armor/leggings/underpants", "underpants/makeshift"]
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "twilightforest"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "twilightforest:ironwood_boots"
+      ]
+    },
+    "item": "tetrawear:modular_boots",
+    "modules": {
+      "boots/body": ["armor/boots/plate_body", "plate_body/ironwood"],
+      "boots/lining": ["armor/boots/standard_lining", "standard_lining/makeshift"],
+      "boots/sole": ["armor/boots/makeshift_sole", "makeshift_sole/ironwood"]
+    }
+  }
+]

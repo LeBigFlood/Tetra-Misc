@@ -1,0 +1,103 @@
+{
+  "trigger": "tetra:apply_hit_effects",
+  "effect": "pachni",
+  "condition": {
+    "type": "tetra:random",
+    "chance": 0.5
+  },
+  "outcome": {
+    "type": "tetra:multiple",
+    "outcomes": [
+      {
+        "type": "tetra:particle",
+        "particle": {
+          "type": "irons_spellbooks:snowflake"
+        },
+        "position": {
+          "type": "tetra:entity_position",
+          "entity": "target",
+          "origin": "center"
+        },
+        "count": 5,
+        "speed": 0.1,
+        "spread": [
+          0.75,
+          0.75,
+          0.75
+        ]
+      },
+      {
+        "type": "tetra:sound",
+        "sound": "irons_spellbooks:ice_impact",
+        "position": {
+          "type": "tetra:entity_position",
+          "entity": "target"
+        },
+        "volume": 1.5
+      },
+      {
+        "type": "tetra:apply_effect",
+        "effect": "irons_spellbooks:chilled",
+        "entity": "target",
+        "duration": 60,
+        "amplifier": 0,
+        "stackDurationCap": 120,
+        "visible": true
+      },
+      {
+        "type": "tetra:apply_effect",
+        "effect": "irons_spellbooks:slowed",
+        "entity": "target",
+        "duration": 80,
+        "amplifier": 2,
+        "stackDurationCap": 100,
+        "visible": false
+      },
+      {
+        "type": "tetra:conditioned",
+        "condition": {
+          "type": "tetra:entity",
+          "entity": "target",
+          "canFreeze": true
+        },
+        "outcome": {
+          "type": "tetra:entity_property",
+          "entity": "target",
+          "property": "freezingTicks",
+          "value": 100
+        }
+      },
+      {
+        "type": "tetra:conditioned",
+        "condition": {
+          "type": "tetra:entity",
+          "entity": "target",
+          "canFreeze": false,
+          "condition": {
+            "minecraft:effects": [
+              "irons_spellbooks:chilled"
+            ]
+          }
+        },
+        "outcome": {
+          "type": "tetra:loop",
+          "outcome": {
+            "type": "tetra:delay",
+            "delay": 30,
+            "outcome": {
+              "type": "tetra:damage_entity",
+              "entity": "target",
+              "amount": 1,
+              "damageType": "minecraft:freeze"
+            }
+          },
+          "count": {
+            "type": "tetra:random",
+            "min": 1,
+            "max": 5
+          }
+        }
+      }
+    ]
+  }
+}

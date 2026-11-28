@@ -14,6 +14,17 @@
     "glyph": "79948e",
     "texture": "79948e"
   },
+  "textureOverrides": [
+    "model/module/boots/body/plate/",
+    "model/module/chest/arms/heavy_shoulderguards/spaulders_plate_",
+    "model/module/chest/arms/heavy_shoulderguards/inner_",
+    "model/module/chest/arms/shoulderguards/",
+    "model/module/chest/outer/cuirass/",
+    "model/module/helmet/cover/sallet/",
+    "model/module/leggings/cover/heavy_legplates/inner_",
+    "model/module/leggings/cover/heavy_legplates/plate_",
+    "model/module/leggings/cover/legplates/"
+  ],
   "textures": [
     "necromium",
     "heavy",

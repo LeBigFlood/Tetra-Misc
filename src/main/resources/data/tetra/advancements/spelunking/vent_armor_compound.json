@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "item": "tetramisc:forged_compound_plating"
+    },
+    "title": {
+      "translate": "tetramisc.advancements.spelunking.vent_armor_compound.title"
+    },
+    "description": {
+      "translate": "tetramisc.advancements.spelunking.vent_armor_compound.description"
+    },
+    "frame": "task",
+    "hidden": true
+  },
+  "parent": "tetra:spelunking/vent_armor",
+  "criteria": {
+    "vent_armor_helmet": {
+      "trigger": "tetra:craft_module",
+      "conditions": {
+        "slot": "helmet/cover",
+        "variant": "sallet_vent"
+      }
+    },
+    "vent_armor_cuirass": {
+      "trigger": "tetra:craft_module",
+      "conditions": {
+        "slot": "chest/outer",
+        "variant": "cuirass_vent"
+      }
+    },
+    "vent_armor_boots": {
+      "trigger": "tetra:craft_module",
+      "conditions": {
+        "slot": "boots/body",
+        "variant": "vent_body"
+      }
+    }
+  },
+  "requirements": [
+    [ "vent_armor_helmet", "vent_armor_cuirass", "vent_armor_boots" ]
+  ]
+}

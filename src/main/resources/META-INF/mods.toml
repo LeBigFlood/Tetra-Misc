@@ -1,6 +1,6 @@
 modLoader = "javafml"
 loaderVersion = "${loader_version_range}"
-issueTrackerURL="https://github.com/lebigflood/Tetra-Misc/issues"
+issueTrackerURL="https://www.curseforge.com/minecraft/mc-mods/tetra-misc/comments"
 license = "${mod_license}"
 
 [[mods]]
@@ -40,6 +40,13 @@ ordering="AFTER"
 side="BOTH"
 
 [[dependencies."${mod_id}"]]
+modId="tetratic_combat_expanded"
+mandatory=false
+versionRange="[2.8.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies."${mod_id}"]]
 modId="tetracelium"
 mandatory=false
 versionRange="[1.3.2,)"
@@ -47,9 +54,9 @@ ordering="AFTER"
 side="BOTH"
 
 [[dependencies."${mod_id}"]]
-modId="tetrawear"
+modId="tetra_re_enlarged"
 mandatory=false
-versionRange="[1.0.0,)"
+versionRange="[1.2.0,)"
 ordering="AFTER"
 side="BOTH"
 
@@ -64,5 +71,12 @@ side="BOTH"
 modId="secrets_of_forging_revelations"
 mandatory=false
 versionRange="[1.3.5,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies."${mod_id}"]]
+modId="tetrawear"
+mandatory=false
+versionRange="[1.0.0,)"
 ordering="AFTER"
 side="BOTH"

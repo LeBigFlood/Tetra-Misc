@@ -1,5 +1,11 @@
 {
     "textures": [
         "heavy"
-    ]
+    ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tetrawear"
+    }
+  ]
 }

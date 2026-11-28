@@ -24,9 +24,6 @@
     "items": [ "alexscaves:cinder_brick" ],
     "count": 2
   },
-  "improvements": {
-    "workable": 1
-  },
   "requiredTools": {
     "hammer_dig": "minecraft:wood"
   },

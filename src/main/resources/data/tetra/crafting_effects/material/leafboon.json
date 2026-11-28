@@ -1,0 +1,94 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "twilightforest"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tetrawear"
+    }
+  ],
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:craft_type",
+        "craft": "module"
+      },
+      {
+        "type": "tetra:aspect",
+        "aspect": "armor",
+        "level": 2
+      },
+      {
+        "type": "tetra:material",
+        "material": {
+          "items": [
+            "twilightforest:steeleaf_ingot"
+          ]
+        }
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "type": "tetra:apply_list",
+      "count": 1,
+      "effects": [
+        {
+          "requirement": {
+            "type": "tetra:aspect",
+            "aspect": "armor_feet",
+            "level": 2
+          },
+          "outcome": {
+            "type": "tetra:apply_enchantments",
+            "enchantments": {
+              "minecraft:feather_falling": 2
+            }
+          }
+        },
+        {
+          "requirement": {
+            "type": "tetra:aspect",
+            "aspect": "armor_chest",
+            "level": 2
+          },
+          "outcome": {
+            "type": "tetra:apply_enchantments",
+            "enchantments": {
+              "minecraft:blast_protection": 2
+            }
+          }
+        },
+        {
+          "requirement": {
+            "type": "tetra:aspect",
+            "aspect": "armor_head",
+            "level": 2
+          },
+          "outcome": {
+            "type": "tetra:apply_enchantments",
+            "enchantments": {
+              "minecraft:projectile_protection": 2
+            }
+          }
+        },
+        {
+          "requirement": {
+            "type": "tetra:aspect",
+            "aspect": "armor_legs",
+            "level": 2
+          },
+          "outcome": {
+            "type": "tetra:apply_enchantments",
+            "enchantments": {
+              "minecraft:fire_protection": 2
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -4,15 +4,16 @@
     "polearm/head"
   ],
   "materialSlotCount": 1,
-  "rarity": "temporary",
   "displayType": "major",
+  "rarity": "temporary",
+  "preview": "revealable",
   "glyph": {
     "textureLocation": "tetra:textures/gui/misc_glyph.png",
     "textureX": 16
   },
   "requirement": {
     "type": "tetra:locked",
-    "key": "tetra:single/head/mace_head/mace_head"
+    "key": "tetra:polearm/battlehammer"
   },
   "translation": {
     "primaryAttributes": {
@@ -29,7 +30,7 @@
       "crushing": 1,
       "stun": 1
     },
-    "tetriaryEffects": {
+    "tertiaryEffects": {
       "crushing": -1,
       "stun": -1
     },

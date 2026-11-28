@@ -1,0 +1,90 @@
+{
+  "trigger": "tetra:apply_hit_effects",
+  "effect": "lakkouva_aimatos",
+  "condition": {
+    "type": "tetra:random",
+    "chance": 0.5
+  },
+  "outcome": {
+    "type": "tetra:multiple",
+    "outcomes": [
+      {
+        "type": "tetra:particle",
+        "particle": {
+          "type": "minecraft:soul"
+        },
+        "position": {
+          "type": "tetra:entity_position",
+          "entity": "target",
+          "origin": "center"
+        },
+        "count": 3,
+        "speed": 0.1,
+        "spread": [
+          0.75,
+          0.75,
+          0.75
+        ]
+      },
+      {
+        "type": "tetra:sound",
+        "sound": "irons_spellbooks:spell.telekinesis.loop",
+        "position": {
+          "type": "tetra:entity_position",
+          "entity": "target"
+        },
+        "volume": 1
+      },
+      {
+        "type": "tetra:conditioned",
+        "condition": {
+          "type": "tetra:random",
+          "chance": 1
+        },
+        "outcome": {
+          "type": "tetra:multiple",
+          "outcomes": [
+            {
+              "type": "tetra:apply_effect",
+              "effect": "minecraft:slowness",
+              "entity": "target",
+              "duration": 150,
+              "amplifier": 1,
+              "stackDurationCap": 200,
+              "visible": false
+            },
+            {
+              "type": "tetra:apply_effect",
+              "effect": "minecraft:weakness",
+              "entity": "target",
+              "duration": 150,
+              "amplifier": 0,
+              "stackDurationCap": 200,
+              "visible": false
+            },
+            {
+              "type": "tetra:apply_effect",
+              "effect": "minecraft:poison",
+              "entity": "target",
+              "duration": 200,
+              "amplifier": 0,
+              "stackDurationCap": 200,
+              "visible": true
+            },
+            {
+              "type": "tetra:apply_effect",
+              "effect": "minecraft:blindness",
+              "entity": "target",
+              "duration": 100,
+              "amplifier": 0,
+              "stackDurationCap": 100,
+              "visible": true
+            }
+          ],
+          "count": 1,
+          "random": true
+        }
+      }
+    ]
+  }
+}

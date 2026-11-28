@@ -1,0 +1,13 @@
+[
+  {
+    "key": "heater/plated",
+    "durability": 120,
+    "attributes": {
+      "tetra:ability_cooldown": -1,
+      "**tetrawear:energy_attack_cost": -0.3
+    },
+    "effects": {
+      "blocking": 3
+    }
+  }
+]

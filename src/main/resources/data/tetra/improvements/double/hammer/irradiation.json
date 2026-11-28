@@ -1,6 +1,7 @@
 [
   {
     "key": "irradiation",
+    "group": "radiation",
     "effects": {
       "irradiation": 1
     }

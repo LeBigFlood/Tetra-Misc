@@ -7,5 +7,6 @@
     "hammer_dig": "minecraft:stone"
   },
   "moduleKey": "single/energized_core",
-  "moduleVariant": "energized_core"
+  "moduleVariant": "energized_core",
+  "experienceCost": 2
 }

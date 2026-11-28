@@ -1,4 +1,10 @@
 {
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "secrets_of_forging_revelations"
+    }
+  ],
   "replace": true,
   "type": "tetra:basic_major_module",
   "slots": [
@@ -17,11 +23,12 @@
       "attributes": {
         "generic.attack_speed": -1.5,
         "generic.attack_damage": 1,
-        "generic.attacK_knockback": 1
+        "generic.attack_knockback": 1
       },
       "effects": {
         "stun": [ 7.5, 1 ],
-        "sweeping": 5
+        "sweeping": 5,
+        "throwable": [ 1, 0.5 ]
       },
       "tools": {
         "shovel_flatten": 1,
@@ -31,6 +38,7 @@
         "edged_weapon": 2,
         "blunt_weapon": 2,
         "pointy_weapon": 1,
+        "throwable": 1,
         "block_breaker": 2,
         "breakable": 2
       },
@@ -48,7 +56,7 @@
         "tools": {
           "shovel_dig": [ 0.75, 0.75 ]
         },
-        "durability": 1,
+        "durability": 0.9,
         "integrity": -1,
         "magicCapacity": 1,
         "glyph": {

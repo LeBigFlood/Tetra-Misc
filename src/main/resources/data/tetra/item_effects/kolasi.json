@@ -1,0 +1,84 @@
+{
+  "trigger": "tetra:apply_hit_effects",
+  "effect": "kolasi",
+  "condition": {
+    "type": "tetra:random",
+    "chance": 0.66
+  },
+  "outcome": {
+    "type": "tetra:multiple",
+    "outcomes": [
+      {
+        "type": "tetra:particle",
+        "particle": {
+          "type": "irons_spellbooks:dragon_fire"
+        },
+        "position": {
+          "type": "tetra:entity_position",
+          "entity": "target",
+          "origin": "center"
+        },
+        "count": 10,
+        "speed": 0.25,
+        "spread": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "type": "tetra:particle",
+        "particle": {
+          "type": "irons_spellbooks:fiery_smoke"
+        },
+        "position": {
+          "type": "tetra:entity_position",
+          "entity": "target",
+          "origin": "center"
+        },
+        "count": 3,
+        "speed": 0.1,
+        "spread": [
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      {
+        "type": "tetra:sound",
+        "sound": "irons_spellbooks:entity.fire_boss.hurt",
+        "position": {
+          "type": "tetra:entity_position",
+          "entity": "target"
+        },
+        "volume": 1
+      },
+      {
+        "type": "tetra:entity_property",
+        "entity": "target",
+        "property": "burningDuration",
+        "value": 120
+      },
+      {
+        "type": "tetra:apply_effect",
+        "effect": "irons_spellbooks:rend",
+        "entity": "target",
+        "duration": 100,
+        "amplifier": 1,
+        "stackDurationCap": 200,
+        "stackAmplifierCap": 9,
+        "visible": true
+      },
+      {
+        "type": "tetra:apply_effect",
+        "effect": "irons_spellbooks:immolate",
+        "entity": "target",
+        "amplifier": 1,
+        "duration": 200,
+        "stackDurationCap": 200,
+        "stackAmplifierCap": 2,
+        "visible": true
+      }
+    ]
+  }
+}

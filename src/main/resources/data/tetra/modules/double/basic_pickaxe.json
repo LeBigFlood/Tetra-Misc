@@ -1,5 +1,5 @@
 {
-    "replace": true,
+    "replace": false,
     "type": "tetra:multi_major_module",
     "slots": [
         "double/head_left",
@@ -17,7 +17,7 @@
     ],
     "variants": [
         {
-            "materials": [ "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:gem/", "tetra:tooth/" ],
+            "materials": [ "tetra:tooth/" ],
             "key": "basic_pickaxe/",
             "attributes": {
                 "generic.attack_damage": -2,

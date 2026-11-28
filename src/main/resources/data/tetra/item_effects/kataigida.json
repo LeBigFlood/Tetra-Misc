@@ -60,9 +60,41 @@
           "type": "tetra:apply_effect",
           "effect": "tetra:stun",
           "entity": "target",
-          "duration": 80,
+          "duration": 120,
           "amplifier": 0,
-          "stackDurationCap": 80
+          "stackDurationCap": 140
+        }
+      },
+      {
+        "type": "tetra:conditioned",
+        "condition": {
+          "type": "tetra:random",
+          "chance": 0.66
+        },
+        "outcome": {
+          "type": "tetra:multiple",
+          "outcomes": [
+            {
+              "type": "tetra:apply_effect",
+              "effect": "irons_spellbooks:charged",
+              "entity": "attacker",
+              "duration": 120,
+              "amplifier": 1,
+              "stackDurationCap": 200,
+              "stackAmplifierCap": 4,
+              "visible": false
+            },
+            {
+              "type": "tetra:apply_effect",
+              "effect": "irons_spellbooks:thunderstorm",
+              "entity": "attacker",
+              "duration": 160,
+              "amplifier": 1,
+              "stackDurationCap": 250,
+              "stackAmplifierCap": 4,
+              "visible": false
+            }
+          ]
         }
       }
     ]

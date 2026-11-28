@@ -1,0 +1,48 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [ "single/head" ],
+  "renderLayer": "high",
+  "improvements": [
+    "tetra:single/molten_core/",
+    "tetra:single/shared_head/",
+    "tetra:single/head/shared/",
+    "tetra:single/shared/",
+    "tetra:shared/"
+  ],
+  "variants": [
+    {
+      "key": "molten_core",
+      "attributes": {
+        "generic.attack_damage": 8,
+        "generic.attack_speed": -1.3,
+        "**irons_spellbooks:fire_spell_power": 0.05,
+        "**irons_spellbooks:cast_time_reduction": 0.05
+      },
+      "effects": {
+        "fierySelf": [ 2, 0.30 ]
+      },
+      "aspects": {
+        "breakable": 2,
+        "blazing": 1,
+        "blunt_weapon": 1
+      },
+      "durability": 811,
+      "integrity": -1,
+      "magicCapacity": 112,
+      "rarity": "EPIC",
+      "glyph": {
+        "textureLocation": "tetra:textures/gui/misc_glyph.png",
+        "textureX": 32,
+        "textureY": 16
+      },
+      "models": [{ "location": "tetra:item/module/single/head/molten_core/pyrinas" }]
+    }
+  ]
+}

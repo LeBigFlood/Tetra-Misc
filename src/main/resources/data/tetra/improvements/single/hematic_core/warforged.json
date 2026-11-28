@@ -1,0 +1,14 @@
+[
+  {
+    "key": "hematic_core/warforged",
+    "group": "warforge",
+    "integrity": -1,
+    "effects": {
+      "severing": [ 20, 2 ],
+      "sweeping": [ 2, 2 ]
+    },
+    "aspects": {
+      "blunt_weapon": 1
+    }
+  }
+]

@@ -1,7 +1,7 @@
 [
   {
     "key": "keravnos",
-    "group": "electricity",
+    "group": "lightning",
     "effects": {
       "keravnos": 1
     }

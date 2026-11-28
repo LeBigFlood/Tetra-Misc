@@ -1,12 +1,12 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "lvl",
-    "blb",
-    "lvl"
+    "fvf",
+    "bfb",
+    "fvf"
   ],
   "key": {
-    "l": {
+    "f": {
       "item": "tetramisc:forged_fragments"
     },
     "b": {

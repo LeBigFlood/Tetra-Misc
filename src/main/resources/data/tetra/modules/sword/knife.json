@@ -9,7 +9,7 @@
       "modid": "tetracelium"
     }
   ],
-    "replace": true,
+    "replace": false,
     "slots": [
         "sword/blade"
     ],
@@ -22,7 +22,7 @@
     ],
     "variants": [
         {
-            "materials": [ "tetra:stone/flint", "tetra:metal/", "tetra:gem/", "tetra:bone/", "tetra:tooth/" ],
+            "materials": [ "tetra:tooth/" ],
             "key": "knife/",
             "aspects": {
                 "edged_weapon": 2,

@@ -49,7 +49,7 @@
         "outcome": {
           "type": "tetra:damage_entity",
           "entity": "target",
-          "amount": 2,
+          "amount": 3,
           "damageType": "irons_spellbooks:lightning_magic"
         }
       },
@@ -60,9 +60,9 @@
           "type": "tetra:apply_effect",
           "effect": "tetra:stun",
           "entity": "target",
-          "duration": 40,
+          "duration": 60,
           "amplifier": 0,
-          "stackDurationCap": 40
+          "stackDurationCap": 60
         }
       }
     ]

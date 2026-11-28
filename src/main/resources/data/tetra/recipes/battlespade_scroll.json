@@ -1,26 +1,26 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    " # ",
+    " s ",
     "bgb",
     " b "
   ],
   "key": {
-    "#": {
-      "tag": "forge:tools/shovels"
+    "s": {
+      "tag": "forge:shovels"
     },
     "b": {
       "item": "minecraft:gilded_blackstone"
     },
     "g": {
       "type": "tetra:scroll",
-      "key": "hone/gild_1",
+      "key": "hone/gild_2",
       "schematics": [""],
       "intricate": true,
       "material": 2,
       "ribbon": "d4b057"
-        }
-      },
+    }
+  },
   "result": {
     "item": "tetra:scroll_rolled",
     "count": 1,
@@ -30,6 +30,7 @@
           {
             "key": "single/battlespade",
             "schematics": [ "tetra:single/battlespade" ],
+            "details": "ancient_warfare",
             "intricate": false,
             "material": 2,
             "ribbon": "F0DC27",

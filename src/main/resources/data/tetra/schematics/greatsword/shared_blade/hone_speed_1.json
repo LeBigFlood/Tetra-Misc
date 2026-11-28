@@ -1,0 +1,43 @@
+{
+    "replace": true,
+    "slots": [
+        "greatsword/blade"
+    ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureX": 16,
+        "textureY": 240
+    },
+    "requirement": {
+      "type": "tetra:and",
+      "requirements": [
+        {
+          "type": "tetra:not",
+          "requirement": {
+            "type": "tetra:improvement",
+            "improvement": "blade_hone/speed"
+          }
+        },
+        {
+          "type": "tetra:not",
+          "requirement": {
+            "type": "tetra:module",
+            "module": "greatsword/estoc_blade"
+          }
+        }
+      ]
+    },
+    "outcomes": [
+        {
+            "requiredTools": {
+                "hammer_dig": "minecraft:gold"
+            },
+            "improvements": {
+                "blade_hone/speed": 1
+            }
+        }
+    ]
+}

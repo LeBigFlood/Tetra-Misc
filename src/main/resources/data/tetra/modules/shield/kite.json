@@ -5,9 +5,9 @@
       "modid": "art_of_forging"
     }
   ],
-    "replace": true,
+    "replace": false,
     "type": "tetra:basic_major_module",
-    "slots": [ 
+    "slots": [
         "shield/plate"
     ],
     "improvements": [
@@ -17,7 +17,7 @@
     ],
     "variants": [
         {
-            "materials": [ "tetra:wood/", "tetra:metal/", "tetra:bone/", "tetra:plating/", "tetra:misc/vent_plate" ],
+            "materials": [ "tetra:plating/" ],
             "key": "kite/",
             "attributes": {
                 "tetra:ability_damage": 5,
@@ -49,7 +49,7 @@
                     "textureLocation": "tetra:textures/gui/aof_glyph.png",
                     "textureX": 224
                 },
-                "availableTextures": [ "griefer", "sanguine", "darkplate", "wooden", "metal", "bone", "vent" ],
+                "availableTextures": [ "wooden", "metal", "shiny", "bone", "vent" ],
                 "models": [
                     {
                         "type": "tetra:shield",
@@ -59,11 +59,5 @@
                 ]
             }
         }
-    ],
-    "conditions": [
-      {
-        "type": "forge:mod_loaded",
-        "modid": "art_of_forging"
-      }
     ]
 }

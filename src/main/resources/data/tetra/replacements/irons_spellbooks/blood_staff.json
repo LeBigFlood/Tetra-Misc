@@ -1,0 +1,25 @@
+[
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "irons_spellbooks"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "irons_spellbooks:blood_staff"
+      ]
+    },
+    "item": "tetra:modular_single",
+    "modules": {
+      "single/head": [ "single/hematic_core", "hematic_core" ],
+      "single/handle": [ "single/basic_handle", "basic_handle/bone" ]
+    },
+    "improvements": {
+      "single/head:lakkouva_aimatos": 0,
+      "single/handle:basic_handle/soot": 0,
+      "single/handle:hone/gild": 1
+    }
+  }
+]

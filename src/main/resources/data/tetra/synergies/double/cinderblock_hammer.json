@@ -9,12 +9,23 @@
     }
   },
   {
-    "moduleVariants": [ "basic_hammer/cinderblock", "basic_hammer/cinderblock" ],
+    "modules": [ "double/basic_hammer_left" ],
+    "matchSuffixed": true,
+    "moduleVariants": [ "basic_hammer/cinderblock" ],
     "improvements": [ "double/warforged" ],
     "effects": {
       "crushing": -8,
       "slam": [ -50, -1.4 ],
       "armorPenetration": 33,
+      "throwable": [ 0, 0.25 ]
+    }
+  },
+  {
+    "modules": [ "double/basic_hammer_right", "double/basic_hammer_left" ],
+    "matchSuffixed": true,
+    "moduleVariants": [ "basic_hammer/cinderblock", "basic_hammer/cinderblock" ],
+    "improvements": [ "double/warforged", "double/warforged" ],
+    "effects": {
       "throwable": [ 0, 0.25 ]
     }
   }

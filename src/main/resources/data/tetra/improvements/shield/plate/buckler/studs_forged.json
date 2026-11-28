@@ -1,0 +1,20 @@
+[
+    {
+        "key": "shield/studs_forged",
+        "group": "face",
+        "integrity": -1,
+        "durability": 120,
+        "models": [
+            {
+                "type": "tetra:shield",
+                "model": "tetra:plate/buckler",
+                "texture": "tetra:item/module/shield/plate/buckler/improvements/studs_forged"
+            },
+            {
+                "type": "tetra:shield",
+                "model": "tetra:plate/buckler",
+                "texture": "tetra:item/module/shield/plate/buckler/improvements/studs_forged_shadow"
+            }
+        ]
+    }
+]

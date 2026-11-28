@@ -1,0 +1,71 @@
+{
+    "type": "minecraft:empty",
+    "pools": [
+        {
+            "name": "tetramisc_bastion_extended_plus",
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "tetra:scroll_rolled",
+                    "functions": [
+                        {
+                            "function": "tetra:scroll",
+                            "key": "greatsword/falchion",
+                            "schematics": [ "tetra:greatsword/falchion" ],
+                            "intricate": false,
+                            "material": 2,
+                            "ribbon": "F9651C",
+                            "glyphs": [ 9, 2, 6, 1 ]
+                        }
+                    ]
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "tetra:scroll_rolled",
+                    "functions": [
+                        {
+                            "function": "tetra:scroll",
+                            "key": "greatsword/estoc",
+                            "schematics": [ "tetra:greatsword/estoc" ],
+                            "intricate": false,
+                            "material": 2,
+                            "ribbon": "1DEFCC",
+                            "glyphs": [ 3, 10, 4, 8 ]
+                        }
+                    ]
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "tetra:scroll_rolled",
+                    "functions": [
+                        {
+                            "function": "tetra:scroll",
+                            "key": "polearm/battlehammer",
+                            "schematics": [ "tetra:polearm/battlehammer" ],
+                            "intricate": false,
+                            "material": 2,
+                            "ribbon": "27BBF0",
+                            "glyphs": [ 4, 9, 1, 7 ]
+                        }
+                    ]
+                },
+                {
+                    "type": "minecraft:item",
+                    "name": "tetra:scroll_rolled",
+                    "functions": [
+                        {
+                            "function": "tetra:scroll",
+                            "key": "single/battlespade",
+                            "schematics": [ "tetra:single/battlespade" ],
+                            "intricate": false,
+                            "material": 2,
+                            "ribbon": "F0DC27",
+                            "glyphs": [ 1, 10, 5, 8 ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

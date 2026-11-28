@@ -1,0 +1,48 @@
+{
+  "replace": true,
+  "slots": [ "single/head" ],
+  "materialSlotCount": 1,
+  "rarity": "temporary",
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 128,
+    "textureY": 240
+  },
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:locked",
+        "key": "tetra:frigid_core/cryogenize"
+      },
+      {
+        "type": "tetra:module",
+        "module": "single/frigid_core"
+      },
+      {
+        "type": "tetra:improvement",
+        "improvement": "frigid_core/warforged"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:improvement",
+          "improvement": "pagos"
+        }
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "material": {
+        "items": [ "irons_spellbooks:ice_upgrade_orb" ]
+      },
+      "requiredTools": {
+        "cut": "minecraft:iron"
+      },
+      "improvements": {
+        "pagos": 0
+      }
+    }
+  ]
+}

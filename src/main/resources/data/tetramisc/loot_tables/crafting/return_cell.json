@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "name": "return_cell",
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "tetra:thermal_cell",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{Damage:128}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

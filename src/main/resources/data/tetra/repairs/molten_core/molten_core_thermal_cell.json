@@ -1,0 +1,9 @@
+{
+  "material": {
+    "items": [ "tetra:thermal_cell" ],
+    "nbt": "{\"Damage\": 0}",
+    "count": 1
+  },
+  "moduleKey": "single/molten_core",
+  "moduleVariant": "molten_core"
+}

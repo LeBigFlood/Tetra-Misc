@@ -1,0 +1,45 @@
+{
+  "replace": true,
+  "slots": [ "single/head" ],
+  "materialSlotCount": 1,
+  "rarity": "temporary",
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 128,
+    "textureY": 240
+  },
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:locked",
+        "key": "tetra:molten_core/enkindle"
+      },
+      {
+        "type": "tetra:module",
+        "module": "single/molten_core"
+      },
+      {
+        "type": "tetra:improvement",
+        "improvement": "molten_core/warforged"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:improvement",
+          "improvement": "kolasi"
+        }
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "material": {
+        "items": [ "irons_spellbooks:fire_upgrade_orb" ]
+      },
+      "improvements": {
+        "kolasi": 0
+      }
+    }
+  ]
+}

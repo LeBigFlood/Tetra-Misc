@@ -1,0 +1,41 @@
+{
+  "replace": true,
+  "localizationKey": "sword/shared_blade/hone_damage_1",
+  "slots": [
+    "single/head"
+  ],
+  "materialSlotCount": 0,
+  "hone": true,
+  "rarity": "hone",
+  "displayType": "major",
+  "glyph": {
+    "textureX": 32,
+    "textureY": 240
+  },
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "module": "single/frigid_core"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:improvement",
+          "improvement": "frigid_core_hone/damage"
+        }
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "requiredTools": {
+        "hammer_dig": "minecraft:gold"
+      },
+      "improvements": {
+        "frigid_core_hone/damage": 1
+      }
+    }
+  ]
+}

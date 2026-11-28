@@ -1,0 +1,33 @@
+{
+    "replace": true,
+    "slots": [ "shield/plate" ],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "glyph": {
+        "textureX": 64,
+        "textureY": 240
+    },
+    "translation": {
+        "durability": 1
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:metal/" ],
+            "improvements": {
+                "shield/studs/": 0
+            }
+        },
+        {
+            "material": {
+              "items": ["tetramisc:forged_fragments"],
+              "count": 3
+            },
+            "requiredTools": {
+                "hammer_dig": "minecraft:iron"
+            },
+            "improvements": {
+                "shield/studs_forged": 0
+            }
+        }
+    ]
+}

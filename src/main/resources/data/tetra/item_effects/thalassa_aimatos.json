@@ -1,0 +1,168 @@
+{
+  "trigger": "tetra:apply_hit_effects",
+  "effect": "thalassa_aimatos",
+  "condition": {
+    "type": "tetra:random",
+    "chance": 0.5
+  },
+  "outcome": {
+    "type": "tetra:multiple",
+    "outcomes": [
+      {
+        "type": "tetra:particle",
+        "particle": {
+          "type": "irons_spellbooks:blood"
+        },
+        "position": {
+          "type": "tetra:entity_position",
+          "entity": "target",
+          "origin": "center"
+        },
+        "count": 20,
+        "speed": 0.5,
+        "spread": [
+          0.75,
+          0.75,
+          0.75
+        ]
+      },
+      {
+        "type": "tetra:particle",
+        "particle": {
+          "type": "minecraft:enchanted_hit"
+        },
+        "position": {
+          "type": "tetra:entity_position",
+          "entity": "target",
+          "origin": "center"
+        },
+        "count": 10,
+        "speed": 0.25,
+        "spread": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "type": "tetra:sound",
+        "sound": "minecraft:entity.warden.heartbeat",
+        "position": {
+          "type": "tetra:entity_position",
+          "entity": "target"
+        },
+        "volume": 1.1
+      },
+      {
+        "type": "tetra:conditioned",
+        "condition": {
+          "type": "tetra:random",
+          "chance": 0.75
+        },
+        "outcome": {
+          "type": "tetra:multiple",
+          "outcomes": [
+            {
+              "type": "tetra:multiple",
+              "outcomes": [
+                {
+                  "type": "tetra:apply_effect",
+                  "effect": "minecraft:wither",
+                  "entity": "target",
+                  "duration": 200,
+                  "amplifier": 0,
+                  "visible": true,
+                  "showIcon": true
+                },
+                {
+                  "type": "tetra:apply_effect",
+                  "effect": "minecraft:regeneration",
+                  "entity": "attacker",
+                  "duration": 140,
+                  "amplifier": 1,
+                  "stackDurationCap": 200,
+                  "stackAmplifierCap": 1,
+                  "visible": false,
+                  "showIcon": false
+                }
+              ]
+            },
+            {
+              "type": "tetra:multiple",
+              "outcomes": [
+                {
+                  "type": "tetra:damage_entity",
+                  "entity": "target",
+                  "amount": 4,
+                  "damageType": "minecraft:magic"
+                },
+                {
+                  "type": "tetra:apply_effect",
+                  "effect": "minecraft:instant_health",
+                  "entity": "attacker",
+                  "duration": 10,
+                  "amplifier": 0,
+                  "visible": false,
+                  "showIcon": false
+                }
+              ]
+            },
+            {
+              "type": "tetra:multiple",
+              "outcomes": [
+                {
+                  "type": "tetra:apply_effect",
+                  "effect": "tetra:exhausted",
+                  "entity": "target",
+                  "duration": 100,
+                  "amplifier": 0,
+                  "stackDurationCap": 200,
+                  "stackAmplifierCap": 2,
+                  "visible": true,
+                  "showIcon": true
+                },
+                {
+                  "type": "tetra:apply_effect",
+                  "effect": "minecraft:absorption",
+                  "entity": "attacker",
+                  "duration": 200,
+                  "amplifier": 0,
+                  "stackDurationCap": 200,
+                  "stackAmplifierCap": 2,
+                  "visible": false,
+                  "showIcon": false
+                }
+              ]
+            }
+          ],
+          "count": 1,
+          "random": true
+        }
+      },
+      {
+        "type": "tetra:multiple",
+        "outcomes": [
+          {
+            "type": "tetra:apply_effect",
+            "effect": "minecraft:weakness",
+            "entity": "target",
+            "duration": 140,
+            "amplifier": 0,
+            "visible": true,
+            "showIcon": true
+          },
+          {
+            "type": "tetra:apply_effect",
+            "effect": "tetra:bleeding",
+            "entity": "target",
+            "duration": 80,
+            "amplifier": 0,
+            "stackDurationCap": 100,
+            "visible": false,
+            "showIcon": false
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,4 +1,10 @@
 {
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ],
   "variants": [
     {
       "materials": [ "tetra:stone/alexscaves_cinder_brick" ],

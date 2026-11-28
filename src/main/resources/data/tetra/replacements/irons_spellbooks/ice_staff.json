@@ -1,0 +1,23 @@
+[
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "irons_spellbooks"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "irons_spellbooks:ice_staff"
+      ]
+    },
+    "item": "tetra:modular_single",
+    "modules": {
+      "single/head": [ "single/frigid_core", "frigid_core" ],
+      "single/handle": [ "single/basic_handle", "basic_handle/frosted_helve" ]
+    },
+    "improvements": {
+      "single/head:pachni": 0
+    }
+  }
+]

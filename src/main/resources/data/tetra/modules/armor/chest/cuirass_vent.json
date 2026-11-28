@@ -3,6 +3,10 @@
     {
       "type": "forge:mod_loaded",
       "modid": "tetrawear"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tetrawear"
     }
   ],
     "replace": true,

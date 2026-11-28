@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [ "single/head" ],
+  "renderLayer": "high",
+  "improvements": [
+    "tetra:single/hematic_core/",
+    "tetra:single/shared_head/",
+    "tetra:single/head/shared/",
+    "tetra:single/shared/",
+    "tetra:shared/"
+  ],
+  "variants": [
+    {
+      "key": "hematic_core",
+      "attributes": {
+        "generic.attack_damage": 6,
+        "generic.attack_speed": -1.5,
+        "**irons_spellbooks:blood_spell_power": 0.05,
+        "**irons_spellbooks:summon_damage": 0.05
+      },
+      "aspects": {
+        "breakable": 2,
+        "blunt_weapon": 1
+      },
+      "durability": 676,
+      "integrity": -1,
+      "magicCapacity": 106,
+      "rarity": "UNCOMMON",
+      "glyph": {
+        "textureLocation": "tetra:textures/gui/misc_glyph.png",
+        "textureX": 32,
+        "textureY": 16
+      },
+      "models": [{ "location": "tetra:item/module/single/head/hematic_core/sfaira_aimatos" }]
+    }
+  ]
+}

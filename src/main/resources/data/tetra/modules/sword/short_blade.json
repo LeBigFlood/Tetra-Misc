@@ -1,5 +1,5 @@
 {
-    "replace": true,
+    "replace": false,
     "slots": [ "sword/blade" ],
     "type": "tetra:basic_major_module",
     "improvements": [
@@ -10,7 +10,7 @@
     ],
     "variants": [
         {
-            "materials": [ "tetra:wood/", "tetra:stone/", "tetra:metal/", "tetra:gem/", "tetra:bone/", "tetra:tooth/" ],
+            "materials": [ "tetra:tooth/" ],
             "key": "short_blade/",
             "attributes": {
                 "generic.attack_speed": -1,
@@ -46,29 +46,6 @@
                 "availableTextures": [ "metal", "shiny", "grainy", "crude" ],
                 "models": [ { "location": "tetra:item/module/sword/blade/short/" } ]
             }
-        },
-        {
-            "key": "short_blade/prismarine",
-            "durability": 140,
-            "integrity": -3,
-            "magicCapacity": 102,
-            "attributes": {
-                "generic.attack_damage": 5,
-                "generic.attack_speed": 1.5
-            },
-            "glyph": {
-                "tint": "prismarine_glyph",
-                "textureX": 32
-            },
-            "tools": {
-                "cut": [ 2, 0.7 ]
-            },
-            "models": [
-                {
-                    "location": "tetra:item/module/sword/blade/short/grainy",
-                    "tint": "prismarine"
-                }
-            ]
         }
     ]
 }

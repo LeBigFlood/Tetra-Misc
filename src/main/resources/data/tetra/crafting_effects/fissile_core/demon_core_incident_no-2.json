@@ -87,20 +87,6 @@
           "outcome": {
             "type": "tetra:per_slot",
             "outcome": {
-              "type": "tetra:remove_improvements",
-              "improvements": [
-                "irradiation"
-              ]
-            },
-            "slots": [
-              "double/head_left"
-            ]
-          }
-        },
-        {
-          "outcome": {
-            "type": "tetra:per_slot",
-            "outcome": {
               "type": "tetra:apply_improvements",
               "improvements": {
                 "heavy_irradiation": 0

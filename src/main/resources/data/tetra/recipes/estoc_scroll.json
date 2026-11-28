@@ -1,0 +1,49 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tetra_re_enlarged"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  d",
+    " g ",
+    "s  "
+  ],
+  "key": {
+    "s": {
+      "tag": "tetra:swords"
+    },
+    "d": {
+      "item": "minecraft:diamond"
+    },
+    "g": {
+      "type": "tetra:scroll",
+      "key": "hone/gild_3",
+      "schematics": [""],
+      "intricate": true,
+      "material": 2,
+      "ribbon": "d4b057"
+        }
+      },
+  "result": {
+    "item": "tetra:scroll_rolled",
+    "count": 1,
+    "nbt": {
+      "BlockEntityTag": {
+        "data": [
+          {
+            "key": "greatsword/estoc",
+            "schematics": [ "tetra:greatsword/estoc" ],
+            "details": "ancient_warfare",
+            "intricate": false,
+            "material": 2,
+            "ribbon": "1DEFCC",
+            "glyphs": [ 3, 10, 4, 8 ]
+          }
+        ]
+      }
+    }
+  }
+}

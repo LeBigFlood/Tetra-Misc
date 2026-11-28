@@ -1,0 +1,16 @@
+[
+  {
+    "key": "molten_core/warforged",
+    "group": "warforge",
+    "integrity": -1,
+    "attributes": {
+      "generic.attack_speed": 0.25
+    },
+    "effects": {
+      "fierySelf": [ -1, -0.2 ]
+    },
+    "aspects": {
+      "blunt_weapon": 1
+    }
+  }
+]

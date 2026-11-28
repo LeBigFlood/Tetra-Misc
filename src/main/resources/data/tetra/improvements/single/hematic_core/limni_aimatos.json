@@ -1,0 +1,14 @@
+[
+  {
+    "key": "limni_aimatos",
+    "group": "blood",
+    "effects": {
+      "limni_aimatos": 1
+    },
+    "models": [
+      {
+        "location": "tetra:item/module/single/head/hematic_core/improvements/limni_aimatos"
+      }
+    ]
+  }
+]

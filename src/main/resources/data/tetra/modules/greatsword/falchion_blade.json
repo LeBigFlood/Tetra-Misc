@@ -1,4 +1,10 @@
 {
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tetra_re_enlarged"
+    }
+  ],
     "replace": true,
     "slots": [ "greatsword/blade" ],
     "type": "tetra:basic_major_module",
@@ -13,12 +19,11 @@
             "materials": [ "tetra:wood/", "tetra:stone/", "tetra:metal/", "tetra:gem/", "tetra:bone/" ],
             "key": "falchion_blade/",
             "attributes": {
-                "generic.attack_speed": -1.8
+                "generic.attack_speed": -2
             },
             "aspects": {
                 "edged_weapon": 2,
-                "breakable": 2,
-                "shieldbreaker": 1
+                "breakable": 2
             },
             "effects": {
                 "sweeping": [ 2.5, 2 ],

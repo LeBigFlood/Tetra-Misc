@@ -1,0 +1,9 @@
+[
+  {
+    "key": "tower/plated",
+    "durability": 200,
+    "attributes": {
+      "tetra:ability_damage": 3.5
+    }
+  }
+]

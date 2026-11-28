@@ -21,7 +21,8 @@
       },
       "effects": {
         "stun": [ 7.5, 1 ],
-        "sweeping": 5
+        "sweeping": 4,
+        "throwable": [ 1, 0.5 ]
       },
       "tools": {
         "shovel_flatten": 1,
@@ -31,6 +32,7 @@
         "edged_weapon": 2,
         "blunt_weapon": 2,
         "pointy_weapon": 1,
+        "throwable": 1,
         "block_breaker": 2,
         "breakable": 2
       },
@@ -43,7 +45,7 @@
           "generic.attack_damage": 0.15
         },
         "secondaryEffects": {
-          "stun": [ 4, 1 ]
+          "stun": [ 3.6, 0.8 ]
         },
         "tools": {
           "shovel_dig": [ 0.75, 0.75 ]

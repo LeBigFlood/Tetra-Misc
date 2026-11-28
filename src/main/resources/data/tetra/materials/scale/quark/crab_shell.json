@@ -11,6 +11,10 @@
     {
       "type": "forge:mod_loaded",
       "modid": "tetraextras"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "tetrawear"
     }
   ]
 }

@@ -1,0 +1,46 @@
+{
+  "replace": true,
+  "slots": [ "single/head" ],
+  "materialSlotCount": 1,
+  "rarity": "temporary",
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 128,
+    "textureY": 240
+  },
+  "requirement": {
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:locked",
+        "key": "tetra:hematic_core/transfuse"
+      },
+      {
+        "type": "tetra:module",
+        "module": "single/hematic_core"
+      },
+      {
+        "type": "tetra:improvement",
+        "improvement": "hematic_core/warforged"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:improvement",
+          "improvement": "thalassa_aimatos"
+        }
+      }
+    ]
+  },
+  "outcomes": [
+    {
+      "material": {
+        "items": [ "irons_spellbooks:blood_upgrade_orb" ]
+      },
+      "experienceCost": 10,
+      "improvements": {
+        "thalassa_aimatos": 0
+      }
+    }
+  ]
+}

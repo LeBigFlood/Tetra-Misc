@@ -1,0 +1,14 @@
+[
+  {
+    "key": "pagos",
+    "group": "ice",
+    "attributes": {
+      "**irons_spellbooks:ice_spell_power": 0.05,
+      "**irons_spellbooks:spell_power": 0.05,
+      "**irons_spellbooks:mana_regen": 0.25
+    },
+    "effects": {
+      "pagos": 1
+    }
+  }
+]

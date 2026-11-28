@@ -1,0 +1,94 @@
+[
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "alexscaves"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "alexscaves:hazmat_mask"
+      ]
+    },
+    "item": "tetrawear:modular_helmet",
+    "modules": {
+      "helmet/lining": ["armor/helmet/standard_lining", "helmet/standard_lining/makeshift"],
+      "helmet/cover": ["armor/helmet/sallet", "sallet/polymer_plate"]
+    },
+    "improvements": {
+      "helmet/cover:lightweight": 2,
+      "helmet/cover:flexible": 1
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "alexscaves"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "alexscaves:hazmat_chestplate"
+      ]
+    },
+    "item": "tetrawear:modular_chest",
+    "modules": {
+      "chest/inner": ["armor/chest/harness", "harness/makeshift"],
+      "chest/outer": ["armor/chest/cuirass", "cuirass/polymer_plate"],
+      "chest/arms": ["armor/chest/shoulderguards", "shoulderguards/polymer_plate"]
+    },
+    "improvements": {
+      "chest/outer:lightweight": 2,
+      "chest/outer:flexible": 1,
+      "chest/arms:lightweight": 2,
+      "chest/arms:flexible": 1
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "alexscaves"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "alexscaves:hazmat_leggings"
+      ]
+    },
+    "item": "tetrawear:modular_leggings",
+    "modules": {
+      "leggings/cover": ["armor/leggings/legplates", "legplates/polymer_plate"],
+      "leggings/lining": ["armor/leggings/underpants", "underpants/makeshift"]
+    },
+    "improvements": {
+      "leggings/cover:lightweight": 2,
+      "leggings/cover:flexible": 1
+    }
+  },
+  {
+    "conditions": [
+      {
+        "type": "forge:mod_loaded",
+        "modid": "alexscaves"
+      }
+    ],
+    "predicate": {
+      "items": [
+        "alexscaves:hazmat_boots"
+      ]
+    },
+    "item": "tetrawear:modular_boots",
+    "modules": {
+      "boots/body": ["armor/boots/plate_body", "plate_body/polymer_plate"],
+      "boots/lining": ["armor/boots/standard_lining", "standard_lining/makeshift"],
+      "boots/sole": ["armor/boots/makeshift_sole", "makeshift_sole/polymer_plate"]
+    },
+    "improvements": {
+      "boots/body:lightweight": 2,
+      "boots/body:flexible": 1
+    }
+  }
+]

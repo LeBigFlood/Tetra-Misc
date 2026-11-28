@@ -14,7 +14,7 @@
       },
       {
         "hitbox": "VERTICAL_PLANE",
-        "damage_multiplier": 1.1,
+        "damage_multiplier": 1,
         "angle": 80,
         "upswing": 0.5,
         "animation": "bettercombat:one_handed_slam",
@@ -39,7 +39,7 @@
         "upswing": 0.5,
         "animation": "bettercombat:one_handed_slam",
         "swing_sound": {
-          "id": "bettercombat:hammer_slam"
+          "id": "bettercombat:anchor_slam"
         }
       }
     ]

@@ -1,0 +1,11 @@
+{
+  "material": {
+    "items": [ "irons_spellbooks:permafrost_shard" ],
+    "count": 1
+  },
+  "requiredTools": {
+    "hammer_dig": "minecraft:stone"
+  },
+  "moduleKey": "single/frigid_core",
+  "moduleVariant": "frigid_core"
+}
