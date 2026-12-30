@@ -1,69 +1,140 @@
 {
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "tetrawear"
-    }
-  ],
-    "replace": false,
-    "variants": [
-        {
-            "materials": [ "tetra:plating/" ],
-            "key": "sallet/",
-            "attributes": {
-                "generic.armor": 0.8,
-                "tetrawear:agility": -4,
-                "generic.armor_toughness": -1.5
-            },
-            "aspects": {
-                "armor": 2,
-                "armor_head": 2,
-                "wearable": 2,
-                "vanishable": 2,
-                "breakable": 2
-            },
-            "durability": 100,
-            "extract": {
-                "primaryAttributes": {
-                    "generic.armor": 0.5,
-                    "generic.armor_toughness": 0.6
-                },
-                "secondaryAttributes": {
-                    "generic.armor": -0.3
-                },
-                "tertiaryAttributes": {
-                    "generic.armor": -0.1
-                },
-                "durability": 0.15,
-                "integrity": -1,
-                "magicCapacity": 1,
-                "glyph": {
-                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
-                    "textureX": 224
-                },
-              "availableTextures": [
-                "darkplate",
-                "griefer",
-                "necromium",
-                "palladium",
-                "sanguine",
-                "spiny",
-                "heavy",
-                "shiny",
-                "metal"
-              ],
-                "models": [
-                    {
-                        "location": "tetrawear:item/module/helmet/cover/sallet/"
-                    },
-                    {
-                        "type": "tetrawear:humanoid",
-                        "layer": "outer",
-                        "parts": [ "head" ],
-                        "texture": "tetrawear:model/module/helmet/cover/sallet/"
-                    }
-                ]
-            }
-        }
-    ]
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "tetrawear"
+		}
+	],
+	"replace": false,
+	"variants": [
+		{
+			"materials": [
+				"tetra:plating/"
+			],
+			"key": "sallet/",
+			"attributes": {
+				"generic.armor": 0.8,
+				"tetrawear:agility": -4,
+				"generic.armor_toughness": -1.5
+			},
+			"aspects": {
+				"armor": 2,
+				"armor_head": 2,
+				"wearable": 2,
+				"vanishable": 2,
+				"breakable": 2
+			},
+			"durability": 100,
+			"extract": {
+				"primaryAttributes": {
+					"generic.armor": 0.5,
+					"generic.armor_toughness": 0.6
+				},
+				"secondaryAttributes": {
+					"generic.armor": -0.3
+				},
+				"tertiaryAttributes": {
+					"generic.armor": -0.1
+				},
+				"durability": 0.15,
+				"integrity": -1,
+				"magicCapacity": 1,
+				"glyph": {
+					"textureLocation": "tetrawear:textures/gui/glyphs.png",
+					"textureX": 224
+				},
+				"availableTextures": [
+					"heavy",
+					"shiny",
+					"metal"
+				],
+				"models": [
+					{
+						"location": "tetrawear:item/module/helmet/cover/sallet/"
+					},
+					{
+						"type": "tetrawear:humanoid",
+						"layer": "outer",
+						"parts": [
+							"head"
+						],
+						"texture": "tetrawear:model/module/helmet/cover/sallet/"
+					}
+				]
+			}
+		},
+		{
+			"key": "sallet/royal_knight",
+			"attributes": {
+				"generic.armor": 4,
+				"generic.armor_toughness": 2.5,
+				"tetrawear:agility": -4
+			},
+			"aspects": {
+				"armor": 2,
+				"armor_head": 2,
+				"wearable": 2,
+				"vanishable": 2,
+				"breakable": 2
+			},
+			"durability": 211,
+			"integrity": -1,
+			"magicCapacity": 90,
+			"glyph": {
+				"textureLocation": "tetrawear:textures/gui/glyphs.png",
+				"textureX": 224,
+				"tint": "A3ACB1"
+			},
+			"models": [
+				{
+					"location": "tetrawear:item/module/helmet/cover/sallet/royal"
+				},
+				{
+					"type": "tetrawear:humanoid",
+					"layer": "outer",
+					"parts": [
+						"head"
+					],
+					"texture": "tetrawear:model/module/helmet/cover/sallet/royal"
+				}
+			]
+		},
+		{
+			"key": "sallet/dark_metal_plate",
+			"attributes": {
+				"generic.armor": 4,
+				"generic.armor_toughness": 5,
+				"tetrawear:agility": -4,
+				"generic.knockback_resistance": 1
+			},
+			"aspects": {
+				"armor": 2,
+				"armor_head": 2,
+				"wearable": 2,
+				"vanishable": 2,
+				"breakable": 2
+			},
+			"durability": 547,
+			"integrity": -1,
+			"magicCapacity": 108,
+			"glyph": {
+				"textureLocation": "tetrawear:textures/gui/glyphs.png",
+				"textureX": 224,
+				"tint": "95959C"
+			},
+			"models": [
+				{
+					"location": "tetrawear:item/module/helmet/cover/sallet/darkplate"
+				},
+				{
+					"type": "tetrawear:humanoid",
+					"layer": "outer",
+					"parts": [
+						"head"
+					],
+					"texture": "tetrawear:model/module/helmet/cover/sallet/darkplate"
+				}
+			]
+		}
+	]
 }

@@ -1,45 +1,50 @@
 {
-  "key": "bloody_vellum",
-  "category": "skin",
-  "primary": 1.8,
-  "secondary": 0.8,
-  "tertiary": 6.2,
-  "durability": 156,
-  "integrityCost": 1,
-  "integrityGain": 5,
-  "magicCapacity": 112,
-  "toolLevel": 0,
-  "toolEfficiency": 0,
-  "tints": {
-    "glyph": "A84747",
-    "texture": "A84747"
-  },
-  "attributes": {
-    "irons_spellbooks:max_mana": 50,
-    "**irons_spellbooks:blood_spell_power": 0.05
-  },
-  "effects": {
-    "irons_spellbooks:mana_siphon": 125
-  },
-  "textures": [
-    "crude",
-    "default"
-  ],
-  "material": {
-    "items": [
-      "irons_spellbooks:bloody_vellum"
-    ]
-  },
-  "improvements": {
-    "flexible": 1
-  },
-  "requiredTools": {
-    "cut": "minecraft:stone"
-  },
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "irons_spellbooks"
-    }
-  ]
+	"replace": true,
+	"key": "bloody_vellum",
+	"category": "skin",
+	"primary": 1.8,
+	"secondary": 0.8,
+	"tertiary": 6.2,
+	"durability": 156,
+	"integrityCost": 1,
+	"integrityGain": 5,
+	"magicCapacity": 112,
+	"toolLevel": 0,
+	"toolEfficiency": 0,
+	"tints": {
+		"glyph": "A84747",
+		"texture": "A84747"
+	},
+	"attributes": {
+		"irons_spellbooks:max_mana": 50,
+		"**irons_spellbooks:blood_spell_power": 0.05
+	},
+	"effects": {
+		"irons_spellbooks:mana_siphon": 125
+	},
+	"textures": [
+		"crude",
+		"default"
+	],
+	"material": {
+		"items": [
+			"irons_spellbooks:bloody_vellum"
+		]
+	},
+	"requiredTools": {
+		"cut": "minecraft:stone"
+	},
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "irons_spellbooks"
+		},
+		{
+			"type": "forge:not",
+			"value": {
+				"type": "forge:mod_loaded",
+				"modid": "tetra_irons_arcanics"
+			}
+		}
+	]
 }

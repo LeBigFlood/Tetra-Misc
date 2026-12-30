@@ -1,0 +1,80 @@
+{
+	"replace": true,
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "warriorsofpastepoch"
+		}
+	],
+	"requirement": {
+		"type": "tetra:and",
+		"requirements": [
+			{
+				"type": "tetra:craft_type",
+				"craft": "module"
+			},
+			{
+				"type": "tetra:material",
+				"material": {
+					"items": [
+						"warriorsofpastepoch:forgotten_steel_ingot"
+					]
+				}
+			}
+		]
+	},
+	"outcomes": [
+		{
+			"type": "tetra:apply_list",
+			"effects": [
+				{
+					"requirement": {
+						"type": "tetra:or",
+						"requirements": [
+							{
+								"type": "tetra:aspect",
+								"aspect": "edged_weapon",
+								"level": 2
+							},
+							{
+								"type": "tetra:aspect",
+								"aspect": "pointy_weapon"
+							}
+						]
+					},
+					"outcome": {
+						"type": "tetra:apply_improvements",
+						"improvements": {
+							"wootz_sharp": 0
+						}
+					}
+				},
+				{
+					"requirement": {
+						"type": "tetra:aspect",
+						"aspect": "blunt_weapon"
+					},
+					"outcome": {
+						"type": "tetra:apply_improvements",
+						"improvements": {
+							"wootz_blunt": 0
+						}
+					}
+				},
+				{
+					"requirement": {
+						"type": "tetra:aspect",
+						"aspect": "block_breaker",
+						"level": 2
+					},
+					"outcome": {
+						"type": "tetra:apply_improvements",
+						"improvements": {
+							"wootz_tool": 0
+						}
+					}
+				}
+			]
+		}
+	]
+}

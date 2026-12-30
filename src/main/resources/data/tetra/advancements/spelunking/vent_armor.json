@@ -1,42 +1,46 @@
 {
-  "display": {
-    "icon": {
-      "item": "tetra:vent_plate"
-    },
-    "title": {
-      "translate": "tetramisc.advancements.spelunking.vent_armor.title"
-    },
-    "description": {
-      "translate": "tetramisc.advancements.spelunking.vent_armor.description"
-    },
-    "frame": "task",
-    "hidden": true
-  },
-  "parent": "tetra:spelunking/containers",
-  "criteria": {
-    "vent_armor_shoulderguards": {
-      "trigger": "tetra:craft_module",
-      "conditions": {
-        "slot": "chest/arms",
-        "variant": "heavy_shoulderguards/vent_plate"
-      }
-    },
-    "vent_armor_legplates": {
-      "trigger": "tetra:craft_module",
-      "conditions": {
-        "slot": "leggings/cover",
-        "variant": "heavy_legplates/vent_plate"
-      }
-    },
-    "vent_armor_sole": {
-      "trigger": "tetra:craft_module",
-      "conditions": {
-        "slot": "boots/sole",
-        "variant": "hiking_sole/vent_plate"
-      }
-    }
-  },
-  "requirements": [
-    [ "vent_armor_shoulderguards", "vent_armor_legplates", "vent_armor_sole" ]
-  ]
+	"display": {
+		"icon": {
+			"item": "tetra:vent_plate"
+		},
+		"title": {
+			"translate": "tetramisc.advancements.spelunking.vent_armor.title"
+		},
+		"description": {
+			"translate": "tetramisc.advancements.spelunking.vent_armor.description"
+		},
+		"frame": "task",
+		"hidden": true
+	},
+	"parent": "tetra:spelunking/containers",
+	"criteria": {
+		"vent_armor_shoulderguards": {
+			"trigger": "tetra:craft_module",
+			"conditions": {
+				"slot": "chest/arms",
+				"variant": "heavy_shoulderguards/vent_plate"
+			}
+		},
+		"vent_armor_legplates": {
+			"trigger": "tetra:craft_module",
+			"conditions": {
+				"slot": "leggings/cover",
+				"variant": "heavy_legplates/vent_plate"
+			}
+		},
+		"vent_armor_sole": {
+			"trigger": "tetra:craft_module",
+			"conditions": {
+				"slot": "boots/sole",
+				"variant": "hiking_sole/vent_plate"
+			}
+		}
+	},
+	"requirements": [
+		[
+			"vent_armor_shoulderguards",
+			"vent_armor_legplates",
+			"vent_armor_sole"
+		]
+	]
 }

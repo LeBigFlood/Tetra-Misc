@@ -1,11 +1,13 @@
 {
-    "replace": false,
-    "outcomes": [
-        {
-            "materials": [ "tetra:plating/" ],
-            "countFactor": 2,
-            "moduleKey": "armor/chest/shoulderguards",
-            "moduleVariant": "shoulderguards/"
-        }
-    ]
+	"replace": false,
+	"outcomes": [
+		{
+			"materials": [
+				"tetra:plating/"
+			],
+			"countFactor": 2,
+			"moduleKey": "armor/chest/shoulderguards",
+			"moduleVariant": "shoulderguards/"
+		}
+	]
 }

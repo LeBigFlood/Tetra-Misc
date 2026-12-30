@@ -1,23 +1,25 @@
 {
-    "replace": false,
-    "slots": [
-        "double/head_left",
-        "double/head_right"
-    ],
-    "keySuffixes": [
-        "_left",
-        "_right"
-    ],
-    "materialSlotCount": 1,
-    "glyph": {
-        "textureY": 32
-    },
-    "displayType": "major",
-    "outcomes": [
-        {
-            "materials": [ "tetra:tooth/" ],
-            "moduleKey": "double/adze",
-            "moduleVariant": "adze/"
-        }
-    ]
+	"replace": false,
+	"slots": [
+		"double/head_left",
+		"double/head_right"
+	],
+	"keySuffixes": [
+		"_left",
+		"_right"
+	],
+	"materialSlotCount": 1,
+	"glyph": {
+		"textureY": 32
+	},
+	"displayType": "major",
+	"outcomes": [
+		{
+			"materials": [
+				"tetra:tooth/"
+			],
+			"moduleKey": "double/adze",
+			"moduleVariant": "adze/"
+		}
+	]
 }

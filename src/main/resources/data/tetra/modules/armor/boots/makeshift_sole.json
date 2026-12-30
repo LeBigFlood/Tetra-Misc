@@ -1,33 +1,41 @@
 {
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "tetrawear"
-    }
-  ],
-    "replace": false,
-    "variants": [
-        {
-            "materials": [ "tetra:plating/" ],
-            "key": "makeshift_sole/",
-            "durability": 27,
-            "extract": {
-                "durability": 0.03,
-                "glyph": {
-                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
-                    "textureX": 56,
-                    "textureY": 112
-                },
-                "availableTextures": [ "default", "heavy" ],
-                "models": [
-                    {
-                        "type": "tetrawear:humanoid",
-                        "layer": "outer",
-                        "parts": [ "leftLeg", "rightLeg" ],
-                        "texture": "tetrawear:model/module/boots/sole/sole/"
-                    }
-                ]
-            }
-        }
-    ]
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "tetrawear"
+		}
+	],
+	"replace": false,
+	"variants": [
+		{
+			"materials": [
+				"tetra:plating/"
+			],
+			"key": "makeshift_sole/",
+			"durability": 27,
+			"extract": {
+				"durability": 0.03,
+				"glyph": {
+					"textureLocation": "tetrawear:textures/gui/glyphs.png",
+					"textureX": 56,
+					"textureY": 112
+				},
+				"availableTextures": [
+					"default",
+					"heavy"
+				],
+				"models": [
+					{
+						"type": "tetrawear:humanoid",
+						"layer": "outer",
+						"parts": [
+							"leftLeg",
+							"rightLeg"
+						],
+						"texture": "tetrawear:model/module/boots/sole/sole/"
+					}
+				]
+			}
+		}
+	]
 }

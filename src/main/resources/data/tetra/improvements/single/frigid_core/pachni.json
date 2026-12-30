@@ -1,9 +1,9 @@
 [
-  {
-    "key": "pachni",
-    "group": "ice",
-    "effects": {
-      "pachni": 1
-    }
-  }
+	{
+		"key": "pachni",
+		"group": "ice",
+		"effects": {
+			"tetramisc:pachni": 1
+		}
+	}
 ]

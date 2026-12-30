@@ -1,25 +1,25 @@
 {
-  "display": {
-    "icon": {
-      "item": "alexscaves:fissile_core"
-    },
-    "title": {
-      "translate": "tetramisc.advancements.upgrades.fissile_core_hammer.title"
-    },
-    "description": {
-      "translate": "tetramisc.advancements.upgrades.fissile_core_hammer.description"
-    },
-    "frame": "task",
-    "hidden": true
-  },
-  "parent": "tetra:upgrades/workbench",
-  "criteria": {
-    "head_left": {
-      "trigger": "tetra:craft_module",
-      "conditions": {
-        "slot": "double/head_left",
-        "variant": "fissile_core_housing"
-      }
-    }
-  }
+	"display": {
+		"icon": {
+			"item": "alexscaves:fissile_core"
+		},
+		"title": {
+			"translate": "tetramisc.advancements.upgrades.fissile_core_hammer.title"
+		},
+		"description": {
+			"translate": "tetramisc.advancements.upgrades.fissile_core_hammer.description"
+		},
+		"frame": "task",
+		"hidden": true
+	},
+	"parent": "tetra:upgrades/workbench",
+	"criteria": {
+		"head_left": {
+			"trigger": "tetra:craft_module",
+			"conditions": {
+				"slot": "double/head_left",
+				"variant": "fissile_core_housing"
+			}
+		}
+	}
 }

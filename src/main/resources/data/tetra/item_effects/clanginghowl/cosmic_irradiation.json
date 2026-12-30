@@ -1,0 +1,20 @@
+{
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "clanginghowl"
+		}
+	],
+	"trigger": "tetra:apply_hit_effects",
+	"effect": "cosmic_irradiation",
+	"outcome": {
+		"type": "tetra:apply_effect",
+		"effect": "clanginghowl:cosmic_irradiation",
+		"entity": "target",
+		"source": "attacker",
+		"duration": 200,
+		"amplifier": 0,
+		"stackDurationCap": 400,
+		"visible": true
+	}
+}

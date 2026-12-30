@@ -1,9 +1,9 @@
 [
-  {
-    "key": "heavy_irradiation",
-    "group": "radiation",
-    "effects": {
-      "heavy_irradiation": 1
-    }
-  }
+	{
+		"key": "heavy_irradiation",
+		"group": "radiation",
+		"effects": {
+			"heavy_irradiation": 1
+		}
+	}
 ]

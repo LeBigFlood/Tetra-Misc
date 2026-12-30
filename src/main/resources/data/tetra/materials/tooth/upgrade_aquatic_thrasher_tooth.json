@@ -1,36 +1,42 @@
 {
-  "replace": true,
-  "key": "thrasher_tooth",
-  "category": "tooth",
-  "primary": 5.8,
-  "secondary": 2.1,
-  "tertiary": 1,
-  "durability": 418,
-  "integrityCost": 2,
-  "integrityGain": 4,
-  "magicCapacity": 92,
-  "toolLevel": "minecraft:diamond",
-  "toolEfficiency": 6.5,
-  "tints": {
-    "glyph": "fcfcfc",
-    "texture": "fcfcfc"
-  },
-  "textures": [
-    "bone",
-    "crude"
-  ],
-  "material": {
-    "items": [
-      "upgrade_aquatic:thrasher_tooth"
-    ]
-  },
-  "requiredTools": {
-    "hammer_dig": "minecraft:iron"
-  },
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "upgrade_aquatic"
-    }
-  ]
+	"key": "thrasher_tooth",
+	"category": "tooth",
+	"primary": 5.8,
+	"secondary": 2.1,
+	"tertiary": 1,
+	"durability": 418,
+	"integrityCost": 2,
+	"integrityGain": 4,
+	"magicCapacity": 92,
+	"toolLevel": "minecraft:diamond",
+	"toolEfficiency": 6.5,
+	"tints": {
+		"glyph": "fcfcfc",
+		"texture": "fcfcfc"
+	},
+	"textures": [
+		"bone",
+		"crude"
+	],
+	"material": {
+		"items": [
+			"upgrade_aquatic:thrasher_tooth"
+		]
+	},
+	"requiredTools": {
+		"hammer_dig": "minecraft:iron"
+	},
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "upgrade_aquatic"
+		},
+		{
+			"type": "forge:not",
+			"value": {
+				"type": "forge:mod_loaded",
+				"modid": "tetraex"
+			}
+		}
+	]
 }

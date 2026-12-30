@@ -1,31 +1,31 @@
 [
-    {
-        "key": "battlespade/serrated",
-        "level": 1,
-        "effects": {
-            "bleeding": 1
-        }
-    },
-    {
-        "key": "battlespade/serrated",
-        "level": 2,
-        "integrity": -1,
-        "aspects": {
-            "honed": 1
-        },
-        "effects": {
-            "bleeding": 2
-        }
-    },
-    {
-        "key": "battlespade/serrated",
-        "level": 3,
-        "integrity": -2,
-        "aspects": {
-            "honed": 2
-        },
-        "effects": {
-            "bleeding": 4
-        }
-    }
+	{
+		"key": "battlespade/serrated",
+		"level": 1,
+		"effects": {
+			"bleeding": 1
+		}
+	},
+	{
+		"key": "battlespade/serrated",
+		"level": 2,
+		"integrity": -1,
+		"aspects": {
+			"honed": 1
+		},
+		"effects": {
+			"bleeding": 2
+		}
+	},
+	{
+		"key": "battlespade/serrated",
+		"level": 3,
+		"integrity": -2,
+		"aspects": {
+			"honed": 2
+		},
+		"effects": {
+			"bleeding": 4
+		}
+	}
 ]

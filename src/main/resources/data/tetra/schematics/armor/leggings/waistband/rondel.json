@@ -1,0 +1,36 @@
+{
+	"replace": true,
+	"slots": [ "leggings/attachment" ],
+	"materialSlotCount": 1,
+	"displayType": "improvement",
+	"glyph": {
+		"textureLocation": "tetrawear:textures/gui/misc_glyph.png",
+		"textureY": 16
+	},
+	"requirement": {
+		"type": "tetra:module",
+		"module": "armor/leggings/waistband"
+	},
+	"translation": {
+		"primaryAttributes": {
+			"tetrawear:energy_armor": 6,
+			"tetrawear:energy_toughness": 3
+		},
+		"secondaryAttributes": {
+			"tetrawear:energy_armor": 4,
+			"tetrawear:energy_toughness": 2
+		},
+		"durability": 2,
+		"integrity": -3,
+		"magicCapacity": 3
+	},
+	"outcomes": [
+		{
+			"materials": [ "tetra:metal/", "tetra:scale/", "tetra:plating/", "tetra:misc/vent_plate" ],
+			"countFactor": 2,
+			"improvements": {
+				"waistband/rondel/": 0
+			}
+		}
+	]
+}

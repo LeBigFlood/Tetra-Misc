@@ -1,36 +1,35 @@
 {
-  "key": "dark_metal",
-  "category": "metal",
-  "primary": 6.7,
-  "secondary": 4.8,
-  "tertiary": 2.2,
-  "durability": 900,
-  "integrityCost": 2,
-  "integrityGain": 8,
-  "magicCapacity": 108,
-  "toolLevel": "minecraft:netherite",
-  "toolEfficiency": 8,
-  "tints": {
-    "glyph": "777888",
-    "texture": "777888"
-  },
-  "textures": [
-    "metal",
-    "shiny"
-  ],
-  "material": {
-    "items": [ "born_in_chaos_v1:dark_metal_ingot" ]
-  },
-  "improvements": {
-    "tough": 1
-  },
-  "requiredTools": {
-    "hammer_dig": "minecraft:iron"
-  },
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "born_in_chaos_v1"
-    }
-  ]
+	"key": "dark_metal",
+	"category": "metal",
+	"primary": 6.3,
+	"secondary": 4.8,
+	"tertiary": 2.2,
+	"durability": 900,
+	"integrityCost": 2,
+	"integrityGain": 7,
+	"magicCapacity": 108,
+	"toolLevel": "minecraft:netherite",
+	"toolEfficiency": 8,
+	"tints": {
+		"glyph": "777888",
+		"texture": "777888"
+	},
+	"textures": [
+		"metal",
+		"shiny"
+	],
+	"material": {
+		"items": [
+			"born_in_chaos_v1:dark_metal_ingot"
+		]
+	},
+	"requiredTools": {
+		"hammer_dig": "minecraft:iron"
+	},
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "born_in_chaos_v1"
+		}
+	]
 }

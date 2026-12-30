@@ -1,11 +1,13 @@
 {
-    "material": {
-        "items": [ "tetramisc:forged_fragments" ],
-        "count": 4
-    },
-    "requiredTools": {
-        "hammer_dig": "minecraft:iron"
-    },
-    "moduleKey": "armor/helmet/sallet",
-    "moduleVariant": "sallet_vent"
+	"material": {
+		"items": [
+			"tetramisc:forged_fragments"
+		],
+		"count": 4
+	},
+	"requiredTools": {
+		"hammer_dig": "minecraft:iron"
+	},
+	"moduleKey": "armor/helmet/sallet",
+	"moduleVariant": "sallet_vent"
 }

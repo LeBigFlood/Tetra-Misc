@@ -1,12 +1,20 @@
 [
-  {
-    "moduleVariants": [ "molten_core" ],
-    "improvements": [ "floga" ],
-    "name": "molten_core/firestorm"
-  },
-  {
-    "moduleVariants": [ "molten_core" ],
-    "improvements": [ "kolasi" ],
-    "name": "molten_core/inferno"
-  }
+	{
+		"moduleVariants": [
+			"molten_core"
+		],
+		"improvements": [
+			"floga"
+		],
+		"name": "molten_core/firestorm"
+	},
+	{
+		"moduleVariants": [
+			"molten_core"
+		],
+		"improvements": [
+			"kolasi"
+		],
+		"name": "molten_core/inferno"
+	}
 ]

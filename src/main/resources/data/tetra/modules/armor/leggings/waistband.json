@@ -1,142 +1,115 @@
 {
-    "conditions": [
-      {
-        "type": "forge:mod_loaded",
-        "modid": "tetrawear"
-      }
-    ],
-    "replace": true,
-    "slots": [ "leggings/attachment" ],
-    "type": "tetra:basic_major_module",
-    "namePriority": "LOW",
-    "improvements": [
-        "tetra:armor/leggings/shared/",
-        "tetra:armor/shared/",
-        "tetra:shared/"
-    ],
-    "variants": [
-        {
-            "materials": [ "tetra:skin/" ],
-            "key": "waistband/",
-            "attributes": {
-              "tetrawear:energy_armor": 0.5,
-              "tetrawear:energy_toughness": 0.3
-            },
-            "aspects": {
-                "wearable": 1,
-                "vanishable": 1,
-                "breakable": 1
-            },
-            "durability": 20,
-            "extract": {
-                "primaryAttributes": {
-                  "tetrawear:energy_armor": 0.8,
-                  "tetrawear:energy_toughness": 0.3
-                },
-                "secondaryAttributes": {
-                  "tetrawear:energy_armor": 0.5,
-                  "tetrawear:energy_toughness": 0.3
-                },
-                "durability": 0.15,
-                "integrity": -1,
-                "glyph": {
-                    "textureLocation": "tetrawear:textures/gui/misc_glyph.png",
-                    "textureX": 0,
-                    "textureY": 0
-                },
-                "availableTextures": [ "default" ],
-                "models": [
-                    {
-                      "type": "tetrawear:humanoid",
-                      "layer": "outer",
-                      "renderLayer": "HIGHEST",
-                      "parts": [ "body" ],
-                      "texture": "tetrawear:model/module/leggings/attachment/waistband/"
-                    }
-                ]
-            }
-        },
-                {
-            "materials": [ "tetra:scale/" ],
-            "key": "waistband/",
-            "attributes": {
-              "tetrawear:energy_armor": 0.7,
-              "tetrawear:energy_toughness": 0.4
-            },
-            "aspects": {
-                "wearable": 1,
-                "vanishable": 1,
-                "breakable": 1
-            },
-            "durability": 20,
-            "extract": {
-                "primaryAttributes": {
-                  "tetrawear:energy_armor": 0.8,
-                  "tetrawear:energy_toughness": 0.4
-                },
-                "secondaryAttributes": {
-                  "tetrawear:energy_armor": 0.5,
-                  "tetrawear:energy_toughness": 0.3
-                },
-                "durability": 0.15,
-                "integrity": -1,
-                "glyph": {
-                    "textureLocation": "tetra:textures/gui/misc_glyph.png",
-                    "textureX": 0,
-                    "textureY": 32
-                },
-                "availableTextures": [ "crude" ],
-                "models": [
-                    {
-                      "type": "tetrawear:humanoid",
-                      "layer": "outer",
-                      "renderLayer": "HIGHEST",
-                      "parts": [ "body" ],
-                      "texture": "tetrawear:model/module/leggings/attachment/waistband/"
-                    }
-                ]
-            }
-        },
-                {
-            "materials": [ "tetra:misc/forged_mesh" ],
-            "key": "waistband/",
-            "attributes": {
-              "tetrawear:energy_armor": 0.7,
-              "tetrawear:energy_toughness": 0.4
-            },
-            "aspects": {
-                "wearable": 1,
-                "vanishable": 1,
-                "breakable": 1
-            },
-            "durability": 20,
-            "extract": {
-                "primaryAttributes": {
-                  "tetrawear:energy_armor": 0.8,
-                  "tetrawear:energy_toughness": 0.4
-                },
-                "secondaryAttributes": {
-                  "tetrawear:energy_armor": 0.5,
-                  "tetrawear:energy_toughness": 0.3
-                },
-                "durability": 0.15,
-                "integrity": -1,
-                "glyph": {
-                    "textureLocation": "tetra:textures/gui/misc_glyph.png",
-                    "textureX": 0,
-                    "textureY": 32
-                },
-                "availableTextures": [ "forged_mesh" ],
-                "models": [
-                    {
-                      "type": "tetrawear:humanoid",
-                      "layer": "outer",
-                      "renderLayer": "HIGHEST",
-                      "parts": [ "body" ],
-                      "texture": "tetrawear:model/module/leggings/attachment/waistband/"
-                    }
-                ]
-            }
-        }
-    ]
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "tetrawear"
+		}
+	],
+	"replace": true,
+	"slots": [
+		"leggings/attachment"
+	],
+	"type": "tetra:basic_major_module",
+	"namePriority": "LOW",
+	"improvements": [
+		"tetra:armor/leggings/waistband/",
+		"tetra:armor/leggings/shared/",
+		"tetra:armor/shared/",
+		"tetra:shared/"
+	],
+	"variants": [
+		{
+			"materials": [
+				"tetra:skin/"
+			],
+			"key": "waistband/",
+			"attributes": {
+				"tetrawear:energy_armor": 0.3,
+				"tetrawear:energy_toughness": 0.15
+			},
+			"aspects": {
+				"wearable": 1,
+				"vanishable": 1,
+				"breakable": 1
+			},
+			"durability": 20,
+			"extract": {
+				"primaryAttributes": {
+					"tetrawear:energy_armor": 0.5,
+					"tetrawear:energy_toughness": 0.3
+				},
+				"secondaryAttributes": {
+					"tetrawear:energy_armor": 0.4,
+					"tetrawear:energy_toughness": 0.2
+				},
+				"durability": 0.15,
+				"integrity": -1,
+				"glyph": {
+					"textureLocation": "tetrawear:textures/gui/misc_glyph.png",
+					"textureX": 0,
+					"textureY": 0
+				},
+				"availableTextures": [
+					"crude",
+					"default"
+				],
+				"models": [
+					{
+						"location": "tetrawear:item/module/leggings/attachment/waistband/"
+					},
+					{
+						"type": "tetrawear:skin",
+						"parts": [ "body" ],
+						"texture": "tetrawear:model/module/leggings/attachment/waistband/"
+					}
+				]
+			}
+		},
+		{
+			"materials": [
+				"tetra:misc/forged_mesh"
+			],
+			"key": "waistband/",
+			"attributes": {
+				"tetrawear:energy_armor": 0.5,
+				"tetrawear:energy_toughness": 0.25
+			},
+			"aspects": {
+				"wearable": 1,
+				"vanishable": 1,
+				"breakable": 1
+			},
+			"durability": 20,
+			"extract": {
+				"primaryAttributes": {
+					"tetrawear:energy_armor": 0.65,
+					"tetrawear:energy_toughness": 0.35
+				},
+				"secondaryAttributes": {
+					"tetrawear:energy_armor": 0.5,
+					"tetrawear:energy_toughness": 0.25
+				},
+				"durability": 0.25,
+				"integrity": -1,
+				"glyph": {
+					"textureLocation": "tetra:textures/gui/misc_glyph.png",
+					"textureX": 0,
+					"textureY": 0
+				},
+				"availableTextures": [
+					"forged_mesh"
+				],
+				"models": [
+					{
+						"location": "tetrawear:item/module/leggings/attachment/waistband/"
+					},
+					{
+						"type": "tetrawear:skin",
+						"parts": [ "body" ],
+						"texture": "tetrawear:model/module/leggings/attachment/waistband/"
+					}
+				]
+			}
+		}
+	]
 }

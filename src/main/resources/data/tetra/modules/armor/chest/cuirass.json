@@ -1,69 +1,140 @@
 {
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "tetrawear"
-    }
-  ],
-    "replace": false,
-    "variants": [
-        {
-            "materials": [ "tetra:plating/" ],
-            "key": "cuirass/",
-            "attributes": {
-                "generic.armor": 4.2,
-                "tetrawear:agility": -4,
-                "generic.armor_toughness": -2
-            },
-            "aspects": {
-                "armor": 2,
-                "armor_chest": 2,
-                "wearable": 2,
-                "vanishable": 2,
-                "breakable": 2
-            },
-            "durability": -20,
-            "extract": {
-                "primaryAttributes": {
-                    "generic.armor": 0.6,
-                    "generic.armor_toughness": 0.7
-                },
-                "secondaryAttributes": {
-                    "generic.armor": -0.4
-                },
-                "tertiaryAttributes": {
-                    "generic.armor": -0.3
-                },
-                "durability": 0.8,
-                "integrity": -1,
-                "magicCapacity": 1,
-                "glyph": {
-                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
-                    "textureX": 0
-                },
-              "availableTextures": [
-                "darkplate",
-                "griefer",
-                "necromium",
-                "palladium",
-                "sanguine",
-                "spiny",
-                "heavy",
-                "shiny",
-                "metal"
-              ],
-                "models": [
-                    {
-                        "location": "tetrawear:item/module/chest/outer/cuirass/"
-                    },
-                    {
-                        "type": "tetrawear:humanoid",
-                        "layer": "outer",
-                        "parts": [ "body" ],
-                        "texture": "tetrawear:model/module/chest/outer/cuirass/"
-                    }
-                ]
-            }
-        }
-    ]
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "tetrawear"
+		}
+	],
+	"replace": false,
+	"variants": [
+		{
+			"materials": [
+				"tetra:plating/"
+			],
+			"key": "cuirass/",
+			"attributes": {
+				"generic.armor": 4.2,
+				"tetrawear:agility": -4,
+				"generic.armor_toughness": -2
+			},
+			"aspects": {
+				"armor": 2,
+				"armor_chest": 2,
+				"wearable": 2,
+				"vanishable": 2,
+				"breakable": 2
+			},
+			"durability": -20,
+			"extract": {
+				"primaryAttributes": {
+					"generic.armor": 0.6,
+					"generic.armor_toughness": 0.7
+				},
+				"secondaryAttributes": {
+					"generic.armor": -0.4
+				},
+				"tertiaryAttributes": {
+					"generic.armor": -0.3
+				},
+				"durability": 0.8,
+				"integrity": -1,
+				"magicCapacity": 1,
+				"glyph": {
+					"textureLocation": "tetrawear:textures/gui/glyphs.png",
+					"textureX": 0
+				},
+				"availableTextures": [
+					"heavy",
+					"shiny",
+					"metal"
+				],
+				"models": [
+					{
+						"location": "tetrawear:item/module/chest/outer/cuirass/"
+					},
+					{
+						"type": "tetrawear:humanoid",
+						"layer": "outer",
+						"parts": [
+							"body"
+						],
+						"texture": "tetrawear:model/module/chest/outer/cuirass/"
+					}
+				]
+			}
+		},
+		{
+			"key": "cuirass/royal_knight",
+			"attributes": {
+				"generic.armor": 7,
+				"generic.armor_toughness": 1.5,
+				"tetrawear:agility": -4
+			},
+			"aspects": {
+				"armor": 2,
+				"armor_chest": 2,
+				"wearable": 2,
+				"vanishable": 2,
+				"breakable": 2
+			},
+			"durability": 270,
+			"integrity": -1,
+			"magicCapacity": 90,
+			"glyph": {
+				"textureLocation": "tetrawear:textures/gui/glyphs.png",
+				"textureX": 0,
+				"tint": "A3ACB1"
+			},
+			"models": [
+				{
+					"location": "tetrawear:item/module/chest/outer/cuirass/royal"
+				},
+				{
+					"type": "tetrawear:humanoid",
+					"layer": "outer",
+					"parts": [
+						"body"
+					],
+					"texture": "tetrawear:model/module/chest/outer/cuirass/royal"
+				}
+			]
+		},
+		{
+			"key": "cuirass/dark_metal_plate",
+			"attributes": {
+				"generic.armor": 7.5,
+				"generic.armor_toughness": 4,
+				"tetrawear:agility": -4,
+				"generic.knockback_resistance": 1
+			},
+			"aspects": {
+				"armor": 2,
+				"armor_chest": 2,
+				"wearable": 2,
+				"vanishable": 2,
+				"breakable": 2
+			},
+			"durability": 2000,
+			"integrity": -1,
+			"magicCapacity": 108,
+			"glyph": {
+				"textureLocation": "tetrawear:textures/gui/glyphs.png",
+				"textureX": 0,
+				"tint": "95959C"
+			},
+			"models": [
+				{
+					"location": "tetrawear:item/module/chest/outer/cuirass/darkplate"
+				},
+				{
+					"type": "tetrawear:humanoid",
+					"layer": "outer",
+					"parts": [
+						"body"
+					],
+					"texture": "tetrawear:model/module/chest/outer/cuirass/darkplate"
+				}
+			]
+		}
+	]
 }

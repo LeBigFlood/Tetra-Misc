@@ -1,43 +1,52 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "pattern": [
-    " s ",
-    "bgb",
-    " b "
-  ],
-  "key": {
-    "s": {
-      "tag": "forge:shovels"
-    },
-    "b": {
-      "item": "minecraft:gilded_blackstone"
-    },
-    "g": {
-      "type": "tetra:scroll",
-      "key": "hone/gild_2",
-      "schematics": [""],
-      "intricate": true,
-      "material": 2,
-      "ribbon": "d4b057"
-    }
-  },
-  "result": {
-    "item": "tetra:scroll_rolled",
-    "count": 1,
-    "nbt": {
-      "BlockEntityTag": {
-        "data": [
-          {
-            "key": "single/battlespade",
-            "schematics": [ "tetra:single/battlespade" ],
-            "details": "ancient_warfare",
-            "intricate": false,
-            "material": 2,
-            "ribbon": "F0DC27",
-            "glyphs": [ 1, 10, 5, 8 ]
-          }
-        ]
-      }
-    }
-  }
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		" s ",
+		"bgb",
+		" b "
+	],
+	"key": {
+		"s": {
+			"tag": "forge:shovels"
+		},
+		"b": {
+			"item": "minecraft:gilded_blackstone"
+		},
+		"g": {
+			"type": "tetra:scroll",
+			"key": "hone/gild_2",
+			"schematics": [
+				""
+			],
+			"intricate": true,
+			"material": 2,
+			"ribbon": "d4b057"
+		}
+	},
+	"result": {
+		"item": "tetra:scroll_rolled",
+		"count": 1,
+		"nbt": {
+			"BlockEntityTag": {
+				"data": [
+					{
+						"key": "single/battlespade",
+						"schematics": [
+							"tetra:single/battlespade"
+						],
+						"details": "ancient_warfare",
+						"intricate": false,
+						"material": 2,
+						"ribbon": "F0DC27",
+						"glyphs": [
+							1,
+							10,
+							5,
+							8
+						]
+					}
+				]
+			}
+		}
+	}
 }

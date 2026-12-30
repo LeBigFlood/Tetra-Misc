@@ -1,18 +1,22 @@
 {
-    "replace": false,
-    "outcomes": [
-        {
-            "materials": [ "tetra:gem/diamond" ],
-            "countFactor": 6,
-            "moduleKey": "armor/chest/heavy_shoulderguards_curved",
-            "moduleVariant": "heavy_shoulderguards/"
-        },
-        {
-            "materials": [ "tetra:plating/" ],
-            "countFactor": 6,
-            "moduleKey": "armor/chest/heavy_shoulderguards_flat",
-            "moduleVariant": "heavy_shoulderguards/"
-        }
-    ]
+	"replace": false,
+	"outcomes": [
+		{
+			"materials": [
+				"tetra:gem/diamond"
+			],
+			"countFactor": 6,
+			"moduleKey": "armor/chest/heavy_shoulderguards_curved",
+			"moduleVariant": "heavy_shoulderguards/"
+		},
+		{
+			"materials": [
+				"tetra:plating/"
+			],
+			"countFactor": 6,
+			"moduleKey": "armor/chest/heavy_shoulderguards_flat",
+			"moduleVariant": "heavy_shoulderguards/"
+		}
+	]
 }
 

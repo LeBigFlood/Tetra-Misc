@@ -1,12 +1,20 @@
 [
-  {
-    "moduleVariants": [ "energized_core" ],
-    "improvements": [ "keravnos" ],
-    "name": "energized_core/lightning_strike"
-  },
-  {
-    "moduleVariants": [ "energized_core" ],
-    "improvements": [ "kataigida" ],
-    "name": "energized_core/thunderstorm"
-  }
+	{
+		"moduleVariants": [
+			"energized_core"
+		],
+		"improvements": [
+			"keravnos"
+		],
+		"name": "energized_core/lightning_strike"
+	},
+	{
+		"moduleVariants": [
+			"energized_core"
+		],
+		"improvements": [
+			"kataigida"
+		],
+		"name": "energized_core/thunderstorm"
+	}
 ]

@@ -1,54 +1,60 @@
 {
-  "key": "spiny_shell",
-  "category": "scale",
-  "primary": 4.6,
-  "secondary": 3,
-  "tertiary": 1.5,
-  "durability": 324,
-  "integrityCost": 1,
-  "integrityGain": 4,
-  "magicCapacity": 90,
-  "toolLevel": 0,
-  "toolEfficiency": 0,
-  "tints": {
-    "glyph": "A1E1EE",
-    "texture": "A1E1EE"
-  },
-  "textures": [
-    "spiny",
-    "scale",
-    "heavy",
-    "crude",
-    "default"
-  ],
-  "textureOverrides": [
-    "model/module/boots/body/plate/",
-    "model/module/chest/arms/heavy_shoulderguards/base_curved_",
-    "model/module/chest/arms/heavy_shoulderguards/spaulders_curved_",
-    "model/module/chest/arms/shoulderguards/",
-    "model/module/chest/outer/cuirass/",
-    "model/module/helmet/cover/sallet/",
-    "model/module/leggings/cover/heavy_legplates/skirt_",
-    "model/module/leggings/cover/legplates/"
-  ],
-  "material": {
-    "items": [
-      "born_in_chaos_v1:spiny_shell"
-    ]
-  },
-  "improvements": {
-    "tough": 1
-  },
-  "features": [
-    "spiny_shell_thorns"
-  ],
-  "requiredTools": {
-    "cut": "minecraft:iron"
-  },
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "born_in_chaos_v1"
-    }
-  ]
+	"key": "spiny_shell",
+	"category": "scale",
+	"primary": 4.6,
+	"secondary": 3,
+	"tertiary": 1.5,
+	"durability": 324,
+	"integrityCost": 1,
+	"integrityGain": 4,
+	"magicCapacity": 90,
+	"toolLevel": 0,
+	"toolEfficiency": 0,
+	"tints": {
+		"glyph": "A1E1EE",
+		"texture": "A1E1EE"
+	},
+	"textures": [
+		"spiny",
+		"scale",
+		"heavy",
+		"crude",
+		"default"
+	],
+	"textureOverrides": [
+		"item/module/boots/body/plate/",
+		"item/module/chest/arms/heavy_shoulderguards/",
+		"item/module/chest/arms/shoulderguards/",
+		"item/module/chest/outer/cuirass/",
+		"item/module/helmet/cover/sallet/",
+		"item/module/leggings/cover/heavy_legplates/skirt_",
+		"item/module/leggings/cover/legplates/",
+		"model/module/boots/body/plate/",
+		"model/module/boots/body/plate/",
+		"model/module/chest/arms/heavy_shoulderguards/base_curved_",
+		"model/module/chest/arms/heavy_shoulderguards/spaulders_curved_",
+		"model/module/chest/arms/shoulderguards/",
+		"model/module/chest/outer/cuirass/",
+		"model/module/helmet/cover/sallet/",
+		"model/module/leggings/cover/heavy_legplates/skirt_",
+		"model/module/leggings/cover/legplates/",
+		"model/module/leggings/attachment/waistband/improvements/rondel/"
+	],
+	"material": {
+		"items": [
+			"born_in_chaos_v1:spiny_shell"
+		]
+	},
+	"features": [
+		"spiny_shell_thorns"
+	],
+	"requiredTools": {
+		"cut": "minecraft:iron"
+	},
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "born_in_chaos_v1"
+		}
+	]
 }

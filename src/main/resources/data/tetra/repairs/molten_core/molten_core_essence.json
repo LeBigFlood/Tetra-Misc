@@ -1,8 +1,0 @@
-{
-  "material": {
-    "items": [ "irons_spellbooks:cinder_essence" ],
-    "count": 1
-  },
-  "moduleKey": "single/molten_core",
-  "moduleVariant": "molten_core"
-}

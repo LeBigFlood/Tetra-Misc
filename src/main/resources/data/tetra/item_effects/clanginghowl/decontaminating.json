@@ -1,0 +1,27 @@
+{
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "clanginghowl"
+		}
+	],
+	"trigger": "tetra:apply_hit_effects",
+	"effect": "decontamination",
+	"condition": {
+		"type": "tetra:entity",
+		"entity": "target",
+		"condition": {
+			"type": "#clanginghowl:techno_flesh"
+		}
+	},
+	"outcome": {
+		"type":"tetra:delay",
+		"delay": 8,
+		"outcome": {
+			"type": "tetra:damage_entity",
+			"entity": "target",
+			"amount": 3,
+			"damageType": "minecraft:generic"
+		}
+	}
+}

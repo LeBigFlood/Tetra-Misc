@@ -1,0 +1,52 @@
+[
+    {
+		"conditions": [
+			{
+				"type": "forge:mod_loaded",
+				"modid": "tetrawear"
+			}
+		],
+        "materials": [ "tetra:fibre/" ],
+        "key": "waistband/weave/",
+        "group": "waistband_improvement",
+        "level": 0,
+        "extract": {
+            "durability": 0.1,
+            "integrity": 0.45,
+            "availableTextures": [ "crude", "default", "metal" ],
+            "models": [
+                {
+                    "type": "tetrawear:skin",
+                    "parts": [ "body" ],
+					"priority": "HIGH",
+                    "texture": "tetrawear:model/module/leggings/attachment/waistband/improvements/weave/"
+                }
+            ]
+        }
+    },
+	{
+		"conditions": [
+			{
+				"type": "forge:mod_loaded",
+				"modid": "tetrawear"
+			}
+		],
+		"materials": [ "tetra:fibre/" ],
+		"key": "waistband/weave/",
+		"group": "waistband_improvement",
+		"level": 1,
+		"extract": {
+			"durability": 0.25,
+			"integrity": 1,
+			"availableTextures": [ "crude", "default", "metal" ],
+			"models": [
+				{
+					"type": "tetrawear:skin",
+					"parts": [ "body" ],
+					"priority": "HIGH",
+					"texture": "tetrawear:model/module/leggings/attachment/waistband/improvements/weave/"
+				}
+			]
+		}
+	}
+]

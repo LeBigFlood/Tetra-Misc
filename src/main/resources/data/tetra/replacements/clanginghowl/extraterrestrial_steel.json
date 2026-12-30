@@ -1,0 +1,207 @@
+[
+	{
+		"conditions": [
+			{
+				"type": "forge:mod_loaded",
+				"modid": "clanginghowl"
+			}
+		],
+		"predicate": {
+			"items": [
+				"clanginghowl:extraterrestrial_sword"
+			]
+		},
+		"item": "tetra:modular_sword",
+		"modules": {
+			"sword/blade": [
+				"sword/basic_blade",
+				"basic_blade/extraterrestrial_steel"
+			],
+			"sword/hilt": [
+				"sword/basic_hilt",
+				"basic_hilt/stick"
+			],
+			"sword/pommel": [
+				"sword/decorative_pommel",
+				"decorative_pommel/extraterrestrial_steel"
+			],
+			"sword/guard": [
+				"sword/makeshift_guard",
+				"makeshift_guard/extraterrestrial_steel"
+			]
+		},
+		"improvements": {
+			"sword/blade:cosmic": 0,
+			"sword/blade:decontaminating": 0
+		}
+	},
+	{
+		"conditions": [
+			{
+				"type": "forge:mod_loaded",
+				"modid": "clanginghowl"
+			}
+		],
+		"predicate": {
+			"items": [
+				"clanginghowl:extraterrestrial_shovel"
+			]
+		},
+		"item": "tetra:modular_single",
+		"modules": {
+			"single/head": [
+				"single/basic_shovel",
+				"basic_shovel/extraterrestrial_steel"
+			],
+			"single/handle": [
+				"single/basic_handle",
+				"basic_handle/extraterrestrial_steel_rod"
+			]
+		},
+		"improvements": {
+			"single/head:cosmic": 0,
+			"single/head:decontaminating": 0,
+			"single/handle:basic_handle/wood_facade": 0
+		}
+	},
+	{
+		"conditions": [
+			{
+				"type": "forge:mod_loaded",
+				"modid": "clanginghowl"
+			}
+		],
+		"predicate": {
+			"items": [
+				"clanginghowl:extraterrestrial_hoe"
+			]
+		},
+		"item": "tetra:modular_double",
+		"modules": {
+			"double/head_left": [
+				"double/hoe_left",
+				"hoe/extraterrestrial_steel"
+			],
+			"double/head_right": [
+				"double/butt_right",
+				"butt/extraterrestrial_steel"
+			],
+			"double/handle": [
+				"double/basic_handle",
+				"basic_handle/extraterrestrial_steel_rod"
+			]
+		},
+		"improvements": {
+			"double/head_left:cosmic": 0,
+			"double/head_left:decontaminating": 0,
+			"double/head_right:cosmic": 0,
+			"double/head_right:decontaminating": 0,
+			"double/handle:basic_handle/wood_facade": 0
+		}
+	},
+	{
+		"conditions": [
+			{
+				"type": "forge:mod_loaded",
+				"modid": "clanginghowl"
+			}
+		],
+		"predicate": {
+			"items": [
+				"clanginghowl:extraterrestrial_pickaxe"
+			]
+		},
+		"item": "tetra:modular_double",
+		"modules": {
+			"double/head_left": [
+				"double/basic_pickaxe_left",
+				"basic_pickaxe/extraterrestrial_steel"
+			],
+			"double/head_right": [
+				"double/basic_pickaxe_right",
+				"basic_pickaxe/extraterrestrial_steel"
+			],
+			"double/handle": [
+				"double/basic_handle",
+				"basic_handle/extraterrestrial_steel_rod"
+			]
+		},
+		"improvements": {
+			"double/left:cosmic": 0,
+			"double/head_right:cosmic": 0,
+			"double/left:decontaminating": 0,
+			"double/head_right:decontaminating": 0,
+			"double/handle:basic_handle/wood_facade": 0
+		}
+	},
+	{
+		"conditions": [
+			{
+				"type": "forge:mod_loaded",
+				"modid": "clanginghowl"
+			}
+		],
+		"predicate": {
+			"items": [
+				"clanginghowl:extraterrestrial_axe"
+			]
+		},
+		"item": "tetra:modular_double",
+		"modules": {
+			"double/head_left": [
+				"double/basic_axe_left",
+				"basic_axe/extraterrestrial_steel"
+			],
+			"double/head_right": [
+				"double/butt_right",
+				"butt/extraterrestrial_steel"
+			],
+			"double/handle": [
+				"double/basic_handle",
+				"basic_handle/extraterrestrial_steel_rod"
+			]
+		},
+		"improvements": {
+			"double/head_left:cosmic": 0,
+			"double/head_left:decontaminating": 0,
+			"double/head_right:cosmic": 0,
+			"double/head_right:decontaminating": 0,
+			"double/handle:basic_handle/wood_facade": 0
+		}
+	},
+	{
+		"conditions": [
+			{
+				"type": "forge:mod_loaded",
+				"modid": "clanginghowl"
+			}
+		],
+		"predicate": {
+			"items": [
+				"clanginghowl:extraterrestrial_hammer"
+			]
+		},
+		"item": "tetra:modular_double",
+		"modules": {
+			"double/head_left": [
+				"double/basic_hammer_left",
+				"basic_hammer/extraterrestrial_steel"
+			],
+			"double/head_right": [
+				"double/basic_hammer_right",
+				"basic_hammer/extraterrestrial_steel"
+			],
+			"double/handle": [
+				"double/basic_handle",
+				"basic_handle/extraterrestrial_steel_rod"
+			]
+		},
+		"improvements": {
+			"double/head_left:cosmic": 0,
+			"double/head_left:decontaminating": 0,
+			"double/head_right:cosmic": 0,
+			"double/head_right:decontaminating": 0,
+			"double/handle:basic_handle/wood_facade": 0
+		}
+	}
+]

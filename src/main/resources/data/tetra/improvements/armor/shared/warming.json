@@ -1,11 +1,11 @@
 [
-    {
-        "key": "warming",
-        "effects": {
-            "insulating": 1
-        },
-        "attributes": {
-            "tetrawear:cold_res": 1
-        }
-    }
+	{
+		"key": "warming",
+		"effects": {
+			"insulating": 1
+		},
+		"attributes": {
+			"tetrawear:cold_res": 1
+		}
+	}
 ]

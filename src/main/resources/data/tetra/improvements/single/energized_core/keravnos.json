@@ -1,9 +1,9 @@
 [
-  {
-    "key": "keravnos",
-    "group": "lightning",
-    "effects": {
-      "keravnos": 1
-    }
-  }
+	{
+		"key": "keravnos",
+		"group": "lightning",
+		"effects": {
+			"tetramisc:keravnos": 1
+		}
+	}
 ]

@@ -1,0 +1,13 @@
+{
+	"material": {
+		"items": [
+			"royalvariations:royal_armor_fragments"
+		],
+		"count": 2
+	},
+	"requiredTools": {
+		"hammer_dig": "minecraft:iron"
+	},
+	"moduleKey": "armor/boots/plate_body",
+	"moduleVariant": "plate_body/royal_knight"
+}

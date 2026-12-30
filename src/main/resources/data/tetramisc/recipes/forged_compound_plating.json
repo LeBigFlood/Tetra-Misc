@@ -1,22 +1,22 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "pattern": [
-    "fvf",
-    "bfb",
-    "fvf"
-  ],
-  "key": {
-    "f": {
-      "item": "tetramisc:forged_fragments"
-    },
-    "b": {
-      "item": "tetra:forged_bolt"
-    },
-    "v": {
-      "item": "tetra:vent_plate"
-    }
-  },
-  "result": {
-    "item": "tetramisc:forged_compound_plating"
-  }
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"fvf",
+		"bfb",
+		"fvf"
+	],
+	"key": {
+		"f": {
+			"item": "tetramisc:forged_fragments"
+		},
+		"b": {
+			"item": "tetra:forged_bolt"
+		},
+		"v": {
+			"item": "tetra:vent_plate"
+		}
+	},
+	"result": {
+		"item": "tetramisc:forged_compound_plating"
+	}
 }

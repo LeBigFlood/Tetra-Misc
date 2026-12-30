@@ -1,16 +1,19 @@
 [
-  {
-    "key": "frigid_core/warforged",
-    "group": "warforge",
-    "integrity": -1,
-    "attributes": {
-      "generic.attack_speed": 0.3
-    },
-    "effects": {
-      "criticalStrike": [ 15, 1.5 ]
-    },
-    "aspects": {
-      "blunt_weapon": 1
-    }
-  }
+	{
+		"key": "frigid_core/warforged",
+		"group": "warforge",
+		"integrity": -1,
+		"attributes": {
+			"generic.attack_speed": 0.3
+		},
+		"effects": {
+			"criticalStrike": [
+				15,
+				1.5
+			]
+		},
+		"aspects": {
+			"blunt_weapon": 1
+		}
+	}
 ]

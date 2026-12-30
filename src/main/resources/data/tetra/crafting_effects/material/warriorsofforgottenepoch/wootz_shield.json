@@ -1,0 +1,58 @@
+{
+	"replace": true,
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "warriorsofpastepoch"
+		}
+	],
+	"requirement": {
+		"type": "tetra:and",
+		"requirements": [
+			{
+				"type": "tetra:craft_type",
+				"craft": "module"
+			},
+			{
+				"type": "tetra:material",
+				"material": {
+					"items": [
+						"warriorsofpastepoch:forgotten_steel_ingot"
+					]
+				}
+			}
+		]
+	},
+	"outcomes": [
+		{
+			"type": "tetra:apply_list",
+			"effects": [
+				{
+					"requirement": {
+						"type": "tetra:or",
+						"requirements": [
+							{
+								"type": "tetra:module",
+								"module": "shield/heater"
+							},
+							{
+								"type": "tetra:module",
+								"module": "shield/kite"
+							},
+							{
+								"type": "tetra:module",
+								"module": "shield/tower"
+							}
+						]
+					},
+					"outcome": {
+						"type": "tetra:apply_improvements",
+						"improvements": {
+							"wootz_shield": 0
+						}
+					}
+				}
+			]
+		}
+	]
+}

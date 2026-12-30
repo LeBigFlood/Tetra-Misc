@@ -1,0 +1,35 @@
+{
+	"key": "thickened_skin",
+	"category": "skin",
+	"primary": 4.4,
+	"secondary": 4.3,
+	"tertiary": 2.9,
+	"durability": 480,
+	"integrityCost": 1,
+	"integrityGain": 5,
+	"magicCapacity": 98,
+	"toolLevel": 0,
+	"toolEfficiency": 0,
+	"tints": {
+		"glyph": "5A4141",
+		"texture": "5A4141"
+	},
+	"textures": [
+		"crude",
+		"default"
+	],
+	"material": {
+		"items": [
+			"warriorsofpastepoch:thickened_skin"
+		]
+	},
+	"requiredTools": {
+		"cut": "minecraft:iron"
+	},
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "warriorsofpastepoch"
+		}
+	]
+}

@@ -1,16 +1,20 @@
 {
-    "improvements": {
-      "flexible": 2,
-      "tough": 1
-    },
-    "conditions": [
-      {
-        "type": "forge:mod_loaded",
-        "modid": "art_of_forging"
-      },
-      {
-        "type": "forge:mod_loaded",
-        "modid": "tetrawear"
-      }
-    ]
+	"improvements": {
+		"flexible": 2,
+		"tough": 1
+	},
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "tetrawear"
+		},
+		{
+			"type": "forge:mod_loaded",
+			"modid": "alexsmobs"
+		},
+		{
+			"type": "forge:mod_loaded",
+			"modid": "art_of_forging"
+		}
+	]
 }

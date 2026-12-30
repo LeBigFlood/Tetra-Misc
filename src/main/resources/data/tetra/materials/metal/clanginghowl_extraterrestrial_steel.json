@@ -1,0 +1,43 @@
+{
+	"key": "extraterrestrial_steel",
+	"category": "metal",
+	"primary": 6.7,
+	"secondary": 3.3,
+	"tertiary": 2.6,
+	"durability": 1251,
+	"integrityCost": 2,
+	"integrityGain": 8,
+	"magicCapacity": 108,
+	"toolLevel": "minecraft:diamond",
+	"toolEfficiency": 8.3,
+	"tints": {
+		"glyph": "C3C3CC",
+		"texture": "C3C3CC"
+	},
+	"textures": [
+		"heavy",
+		"metal",
+		"shiny"
+	],
+	"material": {
+		"items": [
+			"clanginghowl:extraterrestrial_steel_ingot"
+		]
+	},
+	"improvements": {
+		"cosmic": 0,
+		"decontaminating": 0
+	},
+	"features": [
+		"weird"
+	],
+	"requiredTools": {
+		"hammer_dig": "minecraft:iron"
+	},
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "clanginghowl"
+		}
+	]
+}

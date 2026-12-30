@@ -1,11 +1,12 @@
 {
-  "improvements": {
-    "tough": 1
-  },
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "tetrawear"
-    }
-  ]
+	"textureOverrides": [
+		"model/module/leggings/attachment/waistband/improvements/rondel/"
+	],
+	"tintOverride": false,
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "tetrawear"
+		}
+	]
 }

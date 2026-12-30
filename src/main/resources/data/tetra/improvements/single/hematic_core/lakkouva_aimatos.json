@@ -1,9 +1,9 @@
 [
-  {
-    "key": "lakkouva_aimatos",
-    "group": "blood",
-    "effects": {
-      "lakkouva_aimatos": 1
-    }
-  }
+	{
+		"key": "lakkouva_aimatos",
+		"group": "blood",
+		"effects": {
+			"tetramisc:lakkouva_aimatos": 1
+		}
+	}
 ]

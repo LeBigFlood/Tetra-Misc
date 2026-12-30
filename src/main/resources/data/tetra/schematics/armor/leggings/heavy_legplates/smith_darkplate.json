@@ -1,0 +1,35 @@
+{
+	"replace": true,
+	"slots": [
+		"leggings/cover"
+	],
+	"materialSlotCount": 1,
+	"repair": true,
+	"hone": true,
+	"displayType": "improvement",
+	"rarity": "temporary",
+	"glyph": {
+		"textureLocation": "tetrawear:textures/gui/glyphs.png",
+		"textureX": 224
+	},
+	"requirement": {
+		"type": "tetra:module",
+		"module": "armor/leggings/heavy_legplates_plate",
+		"variant": "heavy_legplates/netherite"
+	},
+	"outcomes": [
+		{
+			"material": {
+				"items": [
+					"born_in_chaos_v1:armor_plate_from_dark_metal"
+				],
+				"count": 2
+			},
+			"requiredTools": {
+				"hammer_dig": "minecraft:diamond"
+			},
+			"moduleKey": "armor/leggings/heavy_legplates_plate",
+			"moduleVariant": "heavy_legplates/dark_metal_plate"
+		}
+	]
+}

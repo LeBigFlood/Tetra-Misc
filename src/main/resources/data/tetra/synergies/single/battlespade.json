@@ -1,25 +1,42 @@
 [
-  {
-    "modules": ["single/battlespade", "single/basic_handle"],
-    "name": "single/battlespade"
-  },
-  {
-    "modules": ["single/battlespade", "single/long_handle"],
-    "name": "single/shavlberd",
-    "effects": {
-      "stun": [ 5, 0.3 ]
-    },
-    "attributes": {
-      "generic.attack_damage": 0.5,
-      "generic.attack_speed": -0.15
-    }
-  },
-  {
-    "modules": ["single/battlespade", "single/light_handle"],
-    "name": "single/shavelin",
-    "effects": {
-      "throwable": [ 0, 0.2 ],
-      "stun": [ -5 ]
-    }
-  }
+	{
+		"modules": [
+			"single/battlespade",
+			"single/basic_handle"
+		],
+		"name": "single/battlespade"
+	},
+	{
+		"modules": [
+			"single/battlespade",
+			"single/long_handle"
+		],
+		"name": "single/shavlberd",
+		"effects": {
+			"stun": [
+				5,
+				0.3
+			]
+		},
+		"attributes": {
+			"generic.attack_damage": 0.5,
+			"generic.attack_speed": -0.15
+		}
+	},
+	{
+		"modules": [
+			"single/battlespade",
+			"single/light_handle"
+		],
+		"name": "single/shavelin",
+		"effects": {
+			"throwable": [
+				0,
+				0.2
+			],
+			"stun": [
+				-5
+			]
+		}
+	}
 ]

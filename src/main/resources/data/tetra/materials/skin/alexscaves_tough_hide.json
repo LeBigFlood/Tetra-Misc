@@ -1,19 +1,24 @@
 {
-    "improvements": {
-      "tough": 2
-    },
-    "conditions": [
-        {
-          "type": "forge:mod_loaded",
-          "modid": "alexscaves"
-        },
-        {
-          "type": "forge:mod_loaded",
-          "modid": "tetranomicon"
-        },
-        {
-          "type": "forge:mod_loaded",
-          "modid": "tetrawear"
-        }
-    ]
+	"improvements": {
+		"tough": 2
+	},
+	"conditions": [
+		{
+			"type": "forge:and",
+			"values": [
+				{
+					"type": "forge:mod_loaded",
+					"modid": "alexsmobs"
+				},
+				{
+					"type": "forge:mod_loaded",
+					"modid": "tetranomicon"
+				},
+				{
+					"type": "forge:mod_loaded",
+					"modid": "tetrawear"
+				}
+			]
+		}
+	]
 }

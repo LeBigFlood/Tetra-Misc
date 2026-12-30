@@ -1,9 +1,9 @@
 [
-  {
-    "key": "chioni",
-    "group": "ice",
-    "effects": {
-      "chioni": 1
-    }
-  }
+	{
+		"key": "chioni",
+		"group": "ice",
+		"effects": {
+			"tetramisc:chioni": 1
+		}
+	}
 ]

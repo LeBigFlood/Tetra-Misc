@@ -1,11 +1,23 @@
 {
-  "features": [
-    "magical_cooldown"
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "irons_spellbooks"
-    }
-  ]
+	"features": [
+		"magical_cooldown"
+	],
+	"conditions": [
+		{
+			"type": "forge:and",
+			"values": [
+				{
+					"type": "forge:mod_loaded",
+					"modid": "irons_spellbooks"
+				},
+				{
+					"type": "forge:not",
+					"value": {
+						"type": "forge:mod_loaded",
+						"modid": "tetra_irons_arcanics"
+					}
+				}
+			]
+		}
+	]
 }

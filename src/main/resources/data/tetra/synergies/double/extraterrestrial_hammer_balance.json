@@ -1,0 +1,12 @@
+[
+	{
+		"moduleVariants": [
+			"basic_hammer/extraterrestrial_steel",
+			"basic_hammer/extraterrestrial_steel"
+		],
+		"matchSuffixed": true,
+		"tools": {
+			"hammer_dig": -1
+		}
+	}
+]

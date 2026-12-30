@@ -1,37 +1,44 @@
 {
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "tetrawear"
-    }
-  ],
-    "replace": false,
-    "variants": [
-        {
-            "materials": [ "tetra:misc/vent_plate" ],
-            "key": "hiking_sole/",
-            "attributes": {
-                "forge:step_height_addition": 0.75,
-                "**generic.movement_speed": -0.07
-            },
-            "extract": {
-                "durability": 0.1,
-                "integrity": -1,
-                "glyph": {
-                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
-                    "textureX": 64,
-                    "textureY": 112
-                },
-                "availableTextures": [ "vent" ],
-                "models": [
-                    {
-                        "type": "tetrawear:humanoid",
-                        "layer": "inner",
-                        "parts": [ "leftLeg", "rightLeg" ],
-                        "texture": "tetrawear:model/module/boots/sole/sole/"
-                    }
-                ]
-            }
-        }
-   ]
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "tetrawear"
+		}
+	],
+	"replace": false,
+	"variants": [
+		{
+			"materials": [
+				"tetra:misc/vent_plate"
+			],
+			"key": "hiking_sole/",
+			"attributes": {
+				"forge:step_height_addition": 0.75,
+				"**generic.movement_speed": -0.07
+			},
+			"extract": {
+				"durability": 0.1,
+				"integrity": -1,
+				"glyph": {
+					"textureLocation": "tetrawear:textures/gui/glyphs.png",
+					"textureX": 64,
+					"textureY": 112
+				},
+				"availableTextures": [
+					"vent"
+				],
+				"models": [
+					{
+						"type": "tetrawear:humanoid",
+						"layer": "inner",
+						"parts": [
+							"leftLeg",
+							"rightLeg"
+						],
+						"texture": "tetrawear:model/module/boots/sole/sole/"
+					}
+				]
+			}
+		}
+	]
 }

@@ -1,9 +1,9 @@
 [
-  {
-    "key": "irradiation",
-    "group": "radiation",
-    "effects": {
-      "irradiation": 1
-    }
-  }
+	{
+		"key": "irradiation",
+		"group": "radiation",
+		"effects": {
+			"irradiation": 1
+		}
+	}
 ]

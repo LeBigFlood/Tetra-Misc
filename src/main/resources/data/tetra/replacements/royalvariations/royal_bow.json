@@ -1,0 +1,26 @@
+[
+	{
+		"conditions": [
+			{
+				"type": "forge:mod_loaded",
+				"modid": "royalvariations"
+			}
+		],
+		"predicate": {
+			"items": [
+				"royalvariations:royal_bow"
+			]
+		},
+		"item": "tetra:modular_bow",
+		"modules": {
+			"bow/stave": [
+				"bow/straight_stave",
+				"straight_stave/royal_bone"
+			],
+			"bow/string": [
+				"bow/basic_string",
+				"basic_string/string"
+			]
+		}
+	}
+]

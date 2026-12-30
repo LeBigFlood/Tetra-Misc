@@ -1,12 +1,15 @@
 {
-    "replace": false,
-    "outcomes": [
-        {
-            "materials": [ "tetra:plating/", "tetra:gem/diamond" ],
-            "countFactor": 8,
-            "moduleKey": "armor/leggings/heavy_legplates_plate",
-            "moduleVariant": "heavy_legplates/"
-        }
-    ]
+	"replace": false,
+	"outcomes": [
+		{
+			"materials": [
+				"tetra:gem/diamond",
+				"tetra:plating/"
+			],
+			"countFactor": 8,
+			"moduleKey": "armor/leggings/heavy_legplates_plate",
+			"moduleVariant": "heavy_legplates/"
+		}
+	]
 }
 

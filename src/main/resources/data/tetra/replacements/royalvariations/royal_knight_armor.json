@@ -1,0 +1,106 @@
+[
+	{
+		"conditions": [
+			{
+				"type": "forge:mod_loaded",
+				"modid": "royalvariations"
+			}
+		],
+		"predicate": {
+			"items": [
+				"royalvariations:royal_knight_helmet"
+			]
+		},
+		"item": "tetrawear:modular_helmet",
+		"modules": {
+			"helmet/lining": [
+				"armor/helmet/standard_lining",
+				"helmet/standard_lining/makeshift"
+			],
+			"helmet/cover": [
+				"armor/helmet/sallet",
+				"sallet/royal_knight"
+			]
+		}
+	},
+	{
+		"conditions": [
+			{
+				"type": "forge:mod_loaded",
+				"modid": "royalvariations"
+			}
+		],
+		"predicate": {
+			"items": [
+				"royalvariations:royal_knight_cuirass"
+			]
+		},
+		"item": "tetrawear:modular_chest",
+		"modules": {
+			"chest/inner": [
+				"armor/chest/harness",
+				"harness/makeshift"
+			],
+			"chest/outer": [
+				"armor/chest/cuirass",
+				"cuirass/royal_knight"
+			],
+			"chest/arms": [
+				"armor/chest/shoulderguards",
+				"shoulderguards/royal_knight"
+			]
+		}
+	},
+	{
+		"conditions": [
+			{
+				"type": "forge:mod_loaded",
+				"modid": "royalvariations"
+			}
+		],
+		"predicate": {
+			"items": [
+				"royalvariations:royal_knight_leggings"
+			]
+		},
+		"item": "tetrawear:modular_leggings",
+		"modules": {
+			"leggings/cover": [
+				"armor/leggings/legplates",
+				"legplates/royal_knight"
+			],
+			"leggings/lining": [
+				"armor/leggings/underpants",
+				"underpants/makeshift"
+			]
+		}
+	},
+	{
+		"conditions": [
+			{
+				"type": "forge:mod_loaded",
+				"modid": "royalvariations"
+			}
+		],
+		"predicate": {
+			"items": [
+				"royalvariations:royal_knight_boots"
+			]
+		},
+		"item": "tetrawear:modular_boots",
+		"modules": {
+			"boots/body": [
+				"armor/boots/plate_body",
+				"plate_body/royal_knight"
+			],
+			"boots/lining": [
+				"armor/boots/standard_lining",
+				"standard_lining/makeshift"
+			],
+			"boots/sole": [
+				"armor/boots/makeshift_sole",
+				"makeshift_sole/iron"
+			]
+		}
+	}
+]

@@ -1,154 +1,210 @@
 {
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "tetrawear"
-    }
-  ],
-    "replace": false,
-    "variants": [
-        {
-            "materials": [ "tetra:plating/" ],
-            "key": "heavy_legplates/",
-            "attributes": {
-                "generic.armor": 4,
-                "tetrawear:agility": -7
-            },
-            "aspects": {
-                "armor": 2,
-                "armor_heavy": 2,
-                "armor_legs": 2,
-                "wearable": 2,
-                "vanishable": 2,
-                "breakable": 2
-            },
-            "effects": {
-                "dampenFall": 1
-            },
-            "durability": -20,
-            "extract": {
-                "primaryAttributes": {
-                    "generic.armor": 0.4,
-                    "generic.armor_toughness": 0.6
-                },
-                "secondaryAttributes": {
-                    "generic.armor": 0.05,
-                    "generic.armor_toughness": 0.1,
-                    "tetrawear:agility": -0.05
-                },
-                "tertiaryAttributes": {
-                    "generic.armor": 0.05,
-                    "generic.armor_toughness": 0.2,
-                    "tetrawear:agility": 0.2
-                },
-                "durability": 0.8,
-                "integrity": -1,
-                "magicCapacity": 1,
-                "glyph": {
-                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
-                    "textureX": 208,
-                    "textureY": 16
-                },
-              "availableTextures": [
-                "darkplate",
-                "griefer",
-                "necromium",
-                "palladium",
-                "sanguine",
-                "spiny",
-                "heavy",
-                "shiny",
-                "metal"
-              ],
-                "models": [
-                    {
-                        "location": "tetrawear:item/module/leggings/cover/heavy_legplates/plate_"
-                    },
-                    {
-                        "type": "tetrawear:custom",
-                        "model": "tetrawear:heavy_legplates/plate_body",
-                        "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_"
-                    },
-                    {
-                        "type": "tetrawear:custom",
-                        "model": "tetrawear:heavy_legplates/plate_left",
-                        "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_"
-                    },
-                    {
-                        "type": "tetrawear:custom",
-                        "model": "tetrawear:heavy_legplates/plate_right",
-                        "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_"
-                    },
-                    {
-                        "type": "tetrawear:humanoid",
-                        "layer": "inner",
-                        "parts": [ "leftLeg", "rightLeg" ],
-                        "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/inner_"
-                    }
-                ]
-            }
-        },
-        {
-            "materials": [ "tetra:gem/diamond" ],
-            "key": "heavy_legplates/",
-            "attributes": {
-                "generic.armor": 4,
-                "tetrawear:agility": -7
-            },
-            "aspects": {
-                "armor": 2,
-                "armor_heavy": 2,
-                "armor_legs": 2,
-                "wearable": 2,
-                "vanishable": 2,
-                "breakable": 2
-            },
-            "durability": -40,
-            "extract": {
-                "primaryAttributes": {
-                    "generic.armor": 0.2,
-                    "generic.armor_toughness": 0.3
-                },
-                "secondaryAttributes": {
-                    "generic.armor": 0.05,
-                    "generic.armor_toughness": 0.1,
-                    "tetrawear:agility": -0.05
-                },
-                "tertiaryAttributes": {
-                    "generic.armor": 0.05,
-                    "generic.armor_toughness": 0.1,
-                    "tetrawear:agility": 0.2
-                },
-                "durability": 0.4,
-                "integrity": -1,
-                "magicCapacity": 1,
-                "glyph": {
-                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
-                    "textureX": 208,
-                    "textureY": 16
-                },
-                "availableTextures": [ "shiny" ],
-                "models": [
-                    {
-                        "location": "tetrawear:item/module/leggings/cover/heavy_legplates/plate_"
-                    },
-                    {
-                        "type": "tetrawear:custom",
-                        "model": "tetrawear:heavy_legplates/plate_body",
-                        "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_"
-                    },
-                    {
-                        "type": "tetrawear:custom",
-                        "model": "tetrawear:heavy_legplates/plate_left",
-                        "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_"
-                    },
-                    {
-                        "type": "tetrawear:custom",
-                        "model": "tetrawear:heavy_legplates/plate_right",
-                        "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_"
-                    }
-                ]
-            }
-        }
-    ]
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "tetrawear"
+		}
+	],
+	"replace": false,
+	"variants": [
+		{
+			"materials": [
+				"tetra:plating/"
+			],
+			"key": "heavy_legplates/",
+			"attributes": {
+				"generic.armor": 4,
+				"tetrawear:agility": -7
+			},
+			"aspects": {
+				"armor": 2,
+				"armor_heavy": 2,
+				"armor_legs": 2,
+				"wearable": 2,
+				"vanishable": 2,
+				"breakable": 2
+			},
+			"effects": {
+				"dampenFall": 1
+			},
+			"durability": -20,
+			"extract": {
+				"primaryAttributes": {
+					"generic.armor": 0.4,
+					"generic.armor_toughness": 0.6
+				},
+				"secondaryAttributes": {
+					"generic.armor": 0.05,
+					"generic.armor_toughness": 0.1,
+					"tetrawear:agility": -0.05
+				},
+				"tertiaryAttributes": {
+					"generic.armor": 0.05,
+					"generic.armor_toughness": 0.2,
+					"tetrawear:agility": 0.2
+				},
+				"durability": 0.8,
+				"integrity": -1,
+				"magicCapacity": 1,
+				"glyph": {
+					"textureLocation": "tetrawear:textures/gui/glyphs.png",
+					"textureX": 208,
+					"textureY": 16
+				},
+				"availableTextures": [
+					"metal",
+					"heavy"
+				],
+				"models": [
+					{
+						"location": "tetrawear:item/module/leggings/cover/heavy_legplates/plate_"
+					},
+					{
+						"type": "tetrawear:custom",
+						"model": "tetrawear:heavy_legplates/plate_body",
+						"texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_"
+					},
+					{
+						"type": "tetrawear:custom",
+						"model": "tetrawear:heavy_legplates/plate_left",
+						"texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_"
+					},
+					{
+						"type": "tetrawear:custom",
+						"model": "tetrawear:heavy_legplates/plate_right",
+						"texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_"
+					},
+					{
+						"type": "tetrawear:humanoid",
+						"layer": "inner",
+						"parts": [
+							"leftLeg",
+							"rightLeg"
+						],
+						"texture": "tetrawear:model/module/leggings/cover/heavy_legplates/inner_"
+					}
+				]
+			}
+		},
+		{
+			"materials": ["tetra:gem/diamond"],
+			"key": "heavy_legplates/",
+			"attributes": {
+				"generic.armor": 4,
+				"tetrawear:agility": -7
+			},
+			"aspects": {
+				"armor": 2,
+				"armor_heavy": 2,
+				"armor_legs": 2,
+				"wearable": 2,
+				"vanishable": 2,
+				"breakable": 2
+			},
+			"durability": -40,
+			"extract": {
+				"primaryAttributes": {
+					"generic.armor": 0.2,
+					"generic.armor_toughness": 0.3
+				},
+				"secondaryAttributes": {
+					"generic.armor": 0.05,
+					"generic.armor_toughness": 0.1,
+					"tetrawear:agility": -0.05
+				},
+				"tertiaryAttributes": {
+					"generic.armor": 0.05,
+					"generic.armor_toughness": 0.1,
+					"tetrawear:agility": 0.2
+				},
+				"durability": 0.4,
+				"integrity": -1,
+				"magicCapacity": 1,
+				"glyph": {
+					"textureLocation": "tetrawear:textures/gui/glyphs.png",
+					"textureX": 208,
+					"textureY": 16
+				},
+				"availableTextures": ["shiny"],
+				"models": [
+					{
+						"location": "tetrawear:item/module/leggings/cover/heavy_legplates/plate_"
+					},
+					{
+						"type": "tetrawear:custom",
+						"model": "tetrawear:heavy_legplates/plate_body",
+						"texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_"
+					},
+					{
+						"type": "tetrawear:custom",
+						"model": "tetrawear:heavy_legplates/plate_left",
+						"texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_"
+					},
+					{
+						"type": "tetrawear:custom",
+						"model": "tetrawear:heavy_legplates/plate_right",
+						"texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_"
+					}
+				]
+			}
+		},
+		{
+			"key": "heavy_legplates/dark_metal_plate",
+			"attributes": {
+				"generic.armor": 8,
+				"generic.armor_toughness": 6.5,
+				"tetrawear:agility": -6.5,
+				"generic.knockback_resistance": 1
+			},
+			"aspects": {
+				"armor": 2,
+				"armor_heavy": 2,
+				"armor_legs": 2,
+				"wearable": 2,
+				"vanishable": 2,
+				"breakable": 2
+			},
+			"effects": {
+				"dampenFall": 1
+			},
+			"durability": 2000,
+			"integrity": -1,
+			"magicCapacity": 108,
+			"glyph": {
+				"textureLocation": "tetrawear:textures/gui/glyphs.png",
+				"textureX": 208,
+				"textureY": 16,
+				"tint": "95959C"
+			},
+			"models": [
+				{
+					"location": "tetrawear:item/module/leggings/cover/heavy_legplates/plate_darkplate"
+				},
+				{
+					"type": "tetrawear:custom",
+					"model": "tetrawear:heavy_legplates/plate_body",
+					"texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_darkplate"
+				},
+				{
+					"type": "tetrawear:custom",
+					"model": "tetrawear:heavy_legplates/plate_left",
+					"texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_darkplate"
+				},
+				{
+					"type": "tetrawear:custom",
+					"model": "tetrawear:heavy_legplates/plate_right",
+					"texture": "tetrawear:model/module/leggings/cover/heavy_legplates/plate_darkplate"
+				},
+				{
+					"type": "tetrawear:humanoid",
+					"layer": "inner",
+					"parts": [
+						"leftLeg",
+						"rightLeg"
+					],
+					"texture": "tetrawear:model/module/leggings/cover/heavy_legplates/inner_darkplate"
+				}
+			]
+		}
+	]
 }

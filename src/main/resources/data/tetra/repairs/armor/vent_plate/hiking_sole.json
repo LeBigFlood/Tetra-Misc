@@ -1,11 +1,13 @@
 {
-  "material": {
-    "items": [ "tetramisc:forged_fragments" ],
-    "count": 3
-  },
-  "requiredTools": {
-    "hammer_dig": "minecraft:iron"
-  },
-  "moduleKey": "armor/chest/hiking_sole",
-  "moduleVariant": "hiking_sole/vent_plate"
+	"material": {
+		"items": [
+			"tetramisc:forged_fragments"
+		],
+		"count": 3
+	},
+	"requiredTools": {
+		"hammer_dig": "minecraft:iron"
+	},
+	"moduleKey": "armor/chest/hiking_sole",
+	"moduleVariant": "hiking_sole/vent_plate"
 }

@@ -1,22 +1,37 @@
 {
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "alexscaves"
-    }
-  ],
-  "replace": false,
-  "applicableMaterials": [
-    "!cinderblock"
-  ],
-  "outcomes": [
-    {
-      "materials": [
-        "tetra:stone/alexscaves_cinder_brick"
-      ],
-      "countFactor": 2,
-      "moduleKey": "double/basic_hammer",
-      "moduleVariant": "basic_hammer/"
-    }
-  ]
+	"replace": false,
+	"applicableMaterials": [
+		"!cinderblock",
+		"!extraterrestrial_steel"
+	],
+	"outcomes": [
+		{
+			"conditions": [
+				{
+					"type": "forge:mod_loaded",
+					"modid": "alexscaves"
+				}
+			],
+			"materials": [
+				"tetra:stone/alexscaves_cinder_brick"
+			],
+			"countFactor": 2,
+			"moduleKey": "double/basic_hammer",
+			"moduleVariant": "basic_hammer/"
+		},
+		{
+			"conditions": [
+				{
+					"type": "forge:mod_loaded",
+					"modid": "clanginghowl"
+				}
+			],
+			"materials": [
+				"tetra:metal/clanginghowl_extraterrestrial_steel"
+			],
+			"countFactor": 2,
+			"moduleKey": "double/basic_hammer",
+			"moduleVariant": "basic_hammer/"
+		}
+	]
 }

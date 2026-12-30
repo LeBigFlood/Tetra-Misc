@@ -1,9 +1,9 @@
 [
-  {
-    "key": "spitha",
-    "group": "fire",
-    "effects": {
-      "spitha": 1
-    }
-  }
+	{
+		"key": "spitha",
+		"group": "fire",
+		"effects": {
+			"tetramisc:spitha": 1
+		}
+	}
 ]

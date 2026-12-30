@@ -1,12 +1,14 @@
 {
 	"replace": true,
-	"slots": [ "sword/guard" ],
+	"slots": [
+		"sword/guard"
+	],
 	"materialSlotCount": 1,
 	"displayType": "minor",
 	"glyph": {
-        "textureLocation": "tetra:textures/gui/misc_glyph.png",
+		"textureLocation": "tetra:textures/gui/misc_glyph.png",
 		"textureX": 0,
-        "textureY": 112
+		"textureY": 112
 	},
 	"translation": {
 		"tertiaryAttributes": {
@@ -17,7 +19,11 @@
 	},
 	"outcomes": [
 		{
-			"materials": [ "tetra:metal/", "tetra:scale/", "tetra:bone/" ],
+			"materials": [
+				"tetra:metal/",
+				"tetra:scale/",
+				"tetra:bone/"
+			],
 			"moduleKey": "sword/curved_guard",
 			"moduleVariant": "curved_guard/"
 		}

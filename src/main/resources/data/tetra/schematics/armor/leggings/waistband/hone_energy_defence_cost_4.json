@@ -1,0 +1,28 @@
+{
+    "replace": true,
+    "slots": [
+        "leggings/attachment"
+    ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+		"textureLocation": "tetrawear:textures/gui/misc_glyph.png",
+		"textureX": 0
+    },
+    "requirement": {
+        "type": "tetra:improvement",
+        "improvement": "waistband_hone/energy_defence_cost",
+        "level": 3
+    },
+    "outcomes": [
+        {
+            "experienceCost": 2,
+            "improvements": {
+                "waistband_hone/energy_defence_cost": 4
+            }
+        }
+    ]
+}
+

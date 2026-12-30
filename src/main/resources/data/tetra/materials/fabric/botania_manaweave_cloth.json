@@ -1,40 +1,42 @@
 {
-  "key": "manaweave_cloth",
-  "category": "fabric",
-  "primary": 0.5,
-  "secondary": 4,
-  "tertiary": 5,
-  "durability": 250,
-  "integrityCost": 1,
-  "integrityGain": 6,
-  "magicCapacity": 135,
-  "toolLevel": 0,
-  "toolEfficiency": 0,
-  "tints": {
-    "glyph": "66FFFF",
-    "texture": "66FFFF"
-  },
-  "textures": [
-    "crude",
-    "default"
-  ],
-  "material": {
-    "items": ["botania:manaweave_cloth"]
-  },
-  "improvements": {
-    "mana_repair": 2
-  },
-  "requiredTools": {
-    "cut": "minecraft:wood"
-  },
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "botania"
-    },
-    {
-      "type": "forge:mod_loaded",
-      "modid": "tetracelium"
-    }
-  ]
+	"key": "manaweave_cloth",
+	"category": "fabric",
+	"primary": 0.5,
+	"secondary": 4,
+	"tertiary": 5,
+	"durability": 250,
+	"integrityCost": 1,
+	"integrityGain": 6,
+	"magicCapacity": 135,
+	"toolLevel": 0,
+	"toolEfficiency": 0,
+	"tints": {
+		"glyph": "66FFFF",
+		"texture": "66FFFF"
+	},
+	"textures": [
+		"crude",
+		"default"
+	],
+	"material": {
+		"items": [
+			"botania:manaweave_cloth"
+		]
+	},
+	"improvements": {
+		"mana_repair": 2
+	},
+	"requiredTools": {
+		"cut": "minecraft:wood"
+	},
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "botania"
+		},
+		{
+			"type": "forge:mod_loaded",
+			"modid": "tetracelium"
+		}
+	]
 }

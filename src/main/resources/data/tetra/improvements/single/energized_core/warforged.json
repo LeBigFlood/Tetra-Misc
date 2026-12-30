@@ -1,16 +1,16 @@
 [
-  {
-    "key": "energized_core/warforged",
-    "group": "warforge",
-    "integrity": -1,
-    "attributes": {
-      "generic.attack_speed": -0.2
-    },
-    "effects": {
-      "armorPenetration": 20
-    },
-    "aspects": {
-      "blunt_weapon": 1
-    }
-  }
+	{
+		"key": "energized_core/warforged",
+		"group": "warforge",
+		"integrity": -1,
+		"attributes": {
+			"generic.attack_speed": -0.2
+		},
+		"effects": {
+			"armorPenetration": 20
+		},
+		"aspects": {
+			"blunt_weapon": 1
+		}
+	}
 ]

@@ -1,6 +1,6 @@
 {
-  "replace": false,
-  "values": [
-    "minecraft:thorns"
-  ]
+	"replace": false,
+	"values": [
+		"minecraft:thorns"
+	]
 }

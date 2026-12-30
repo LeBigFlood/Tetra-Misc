@@ -1,0 +1,29 @@
+{
+	"replace": true,
+	"slots": [ "leggings/attachment" ],
+	"materialSlotCount": 1,
+	"displayType": "improvement",
+	"glyph": {
+		"textureLocation": "tetrawear:textures/gui/misc_glyph.png",
+		"textureX": 16,
+		"textureY": 16
+	},
+	"requirement": {
+		"type": "tetra:module",
+		"module": "armor/leggings/waistband"
+	},
+	"translation": {
+		"durability": 1,
+		"integrity": 3,
+		"magicCapacity": 3
+	},
+	"outcomes": [
+		{
+			"materials": [ "tetra:fibre/" ],
+			"countFactor": 4,
+			"improvements": {
+				"waistband/weave/": 0
+			}
+		}
+	]
+}

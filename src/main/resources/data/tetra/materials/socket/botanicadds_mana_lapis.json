@@ -1,35 +1,36 @@
 {
-    "key": "socket_mana_lapis",
-    "hidden": true,
-    "category": "socket",
-    "primary": 0,
-    "secondary": 0,
-    "tertiary": 0,
-    "durability": 60,
-    "integrityCost": 1,
-    "integrityGain": 0,
-    "magicCapacity": 0,
-    "toolLevel": 0,
-    "toolEfficiency": 0,
-    "effects": {
-        "intuit": 1,
-        "stabilizing": 7
-    },
-    "tints": {
-        "glyph": "00FFFF",
-        "texture": "00FFFF"
-    },
-    "textures": [
-      "default"
-    ],
-    "experienceCost": 2,
-    "material": {
-        "items": ["botanicadds:mana_lapis"]
-    },
-    "conditions":[
-    {
-      "type": "forge:mod_loaded",
-      "modid": "botanicadds"
-    }
-  ]
+	"key": "socket_mana_lapis",
+	"hidden": true,
+	"category": "socket",
+	"primary": 0,
+	"secondary": 0,
+	"tertiary": 0,
+	"durability": 60,
+	"integrityCost": 1,
+	"integrityGain": 0,
+	"magicCapacity": 0,
+	"toolLevel": 0,
+	"toolEfficiency": 1,
+	"effects": {
+		"stabilizing": 7
+	},
+	"tints": {
+		"glyph": "00FFFF",
+		"texture": "00FFFF"
+	},
+	"textures": [
+		"default"
+	],
+	"experienceCost": 1,
+	"material": {
+		"items": [
+			"botanicadds:mana_lapis"
+		]
+	},
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "botanicadds"
+		}
+	]
 }

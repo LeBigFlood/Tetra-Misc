@@ -1,0 +1,13 @@
+{
+	"material": {
+		"items": [
+			"royalvariations:royal_armor_fragments"
+		],
+		"count": 3
+	},
+	"requiredTools": {
+		"hammer_dig": "minecraft:iron"
+	},
+	"moduleKey": "armor/leggings/legplates",
+	"moduleVariant": "legplates/royal_knight"
+}

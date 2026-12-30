@@ -1,17 +1,20 @@
 [
-  {
-    "modules": [ "double/fissile_core_housing", "double/fissile_core_cover" ],
-    "name": "double/demon_core",
-    "attributes": {
-      "generic.attack_damage": 2,
-      "generic.max_health": -2
-    },
-    "tools": {
-      "hammer_dig": 1
-    },
-    "effects": {
-      "unstable": 25,
-      "crushing": 2
-    }
-  }
+	{
+		"modules": [
+			"double/fissile_core_housing",
+			"double/fissile_core_cover"
+		],
+		"name": "double/demon_core",
+		"attributes": {
+			"generic.attack_damage": 2,
+			"generic.max_health": -2
+		},
+		"tools": {
+			"hammer_dig": 1
+		},
+		"effects": {
+			"unstable": 25,
+			"crushing": 2
+		}
+	}
 ]

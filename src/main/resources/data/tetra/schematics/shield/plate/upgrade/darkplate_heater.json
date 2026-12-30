@@ -1,0 +1,37 @@
+{
+	"replace": true,
+	"slots": [
+		"shield/plate"
+	],
+	"materialSlotCount": 1,
+	"displayType": "improvement",
+	"rarity": "temporary",
+	"requirement": {
+		"type": "tetra:and",
+		"requirements": [
+			{
+				"type": "tetra:module",
+				"variant": "heater/netherite"
+			}
+		]
+	},
+	"glyph": {
+		"textureX": 32,
+		"textureY": 48
+	},
+	"outcomes": [
+		{
+			"material": {
+				"items": [
+					"born_in_chaos_v1:armor_plate_from_dark_metal"
+				],
+				"count": 1
+			},
+			"requiredTools": {
+				"hammer_dig": "minecraft:diamond"
+			},
+			"moduleKey": "shield/heater",
+			"moduleVariant": "heater/dark_metal_plate"
+		}
+	]
+}

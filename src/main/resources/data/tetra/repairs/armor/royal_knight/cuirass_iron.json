@@ -1,0 +1,13 @@
+{
+	"material": {
+		"items": [
+			"minecraft:iron_ingot"
+		],
+		"count": 6
+	},
+	"requiredTools": {
+		"hammer_dig": "minecraft:iron"
+	},
+	"moduleKey": "armor/chest/cuirass",
+	"moduleVariant": "cuirass/royal_knight"
+}

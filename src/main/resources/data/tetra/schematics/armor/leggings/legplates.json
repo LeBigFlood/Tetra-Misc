@@ -1,11 +1,13 @@
 {
-    "replace": false,
-    "outcomes": [
-        {
-            "materials": ["tetra:plating/"],
-            "countFactor": 6,
-            "moduleKey": "armor/leggings/legplates",
-            "moduleVariant": "legplates/"
-        }
-    ]
+	"replace": false,
+	"outcomes": [
+		{
+			"materials": [
+				"tetra:plating/"
+			],
+			"countFactor": 6,
+			"moduleKey": "armor/leggings/legplates",
+			"moduleVariant": "legplates/"
+		}
+	]
 }

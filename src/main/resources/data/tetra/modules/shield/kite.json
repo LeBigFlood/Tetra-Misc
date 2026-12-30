@@ -1,63 +1,91 @@
 {
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "art_of_forging"
-    }
-  ],
-    "replace": false,
-    "type": "tetra:basic_major_module",
-    "slots": [
-        "shield/plate"
-    ],
-    "improvements": [
-        "tetra:shield/plate/kite/",
-        "tetra:shield/plate/shared/",
-        "tetra:shared/"
-    ],
-    "variants": [
-        {
-            "materials": [ "tetra:plating/" ],
-            "key": "kite/",
-            "attributes": {
-                "tetra:ability_damage": 5,
-                "tetra:ability_cooldown": 3.5
-            },
-            "aspects": {
-                "bluntWeapon": 1,
-                "breakable": 2
-            },
-            "effects": {
-                "blocking": 16
-            },
-            "durability": 98,
-            "extract": {
-                "primaryAttributes": {
-                    "tetra:ability_damage": 0.6
-                },
-                "secondaryAttributes": {
-                    "tetra:ability_damage": 0.3,
-                    "tetra:ability_cooldown": 0.36
-                },
-                "tertiaryAttributes": {
-                    "tetra:ability_cooldown": -0.21
-                },
-                "durability": 0.8,
-                "integrity": -1,
-                "magicCapacity": 1,
-                "glyph": {
-                    "textureLocation": "tetra:textures/gui/aof_glyph.png",
-                    "textureX": 224
-                },
-                "availableTextures": [ "wooden", "metal", "shiny", "bone", "vent" ],
-                "models": [
-                    {
-                        "type": "tetra:shield",
-                        "model": "tetra:plate/kite",
-                        "texture": "tetra:item/module/shield/plate/kite/"
-                    }
-                ]
-            }
-        }
-    ]
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "art_of_forging"
+		}
+	],
+	"replace": false,
+	"variants": [
+		{
+			"materials": [
+				"tetra:plating/"
+			],
+			"key": "kite/",
+			"attributes": {
+				"tetra:ability_damage": 5,
+				"tetra:ability_cooldown": 3.5
+			},
+			"aspects": {
+				"bluntWeapon": 1,
+				"breakable": 2
+			},
+			"effects": {
+				"blocking": 16
+			},
+			"durability": 98,
+			"extract": {
+				"primaryAttributes": {
+					"tetra:ability_damage": 0.6
+				},
+				"secondaryAttributes": {
+					"tetra:ability_damage": 0.3,
+					"tetra:ability_cooldown": 0.36
+				},
+				"tertiaryAttributes": {
+					"tetra:ability_cooldown": -0.21
+				},
+				"durability": 0.8,
+				"integrity": -1,
+				"magicCapacity": 1,
+				"glyph": {
+					"textureLocation": "tetra:textures/gui/aof_glyph.png",
+					"textureX": 224
+				},
+				"availableTextures": [
+					"wooden",
+					"metal",
+					"shiny",
+					"bone",
+					"vent"
+				],
+				"models": [
+					{
+						"type": "tetra:shield",
+						"model": "tetra:plate/kite",
+						"texture": "tetra:item/module/shield/plate/kite/"
+					}
+				]
+			}
+		},
+		{
+			"key": "kite/dark_metal_plate",
+			"attributes": {
+				"tetra:ability_damage": 11.5,
+				"tetra:ability_cooldown": 3.5
+			},
+			"effects": {
+				"blocking": 16
+			},
+			"aspects": {
+				"blunt_weapon": 1,
+				"breakable": 2
+			},
+			"durability": 2276,
+			"integrity": -1,
+			"magicCapacity": 108,
+			"glyph": {
+				"textureLocation": "tetra:textures/gui/aof_glyph.png",
+				"textureX": 224,
+				"tint": "95959C"
+			},
+			"models": [
+				{
+					"type": "tetra:shield",
+					"model": "tetra:plate/kite",
+					"texture": "tetra:item/module/shield/plate/kite/darkplate"
+				}
+			]
+		}
+	]
 }

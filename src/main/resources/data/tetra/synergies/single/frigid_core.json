@@ -1,12 +1,20 @@
 [
-  {
-    "moduleVariants": [ "frigid_core" ],
-    "improvements": [ "chioni" ],
-    "name": "frigid_core/freezing_gust"
-  },
-  {
-    "moduleVariants": [ "frigid_core" ],
-    "improvements": [ "pagos" ],
-    "name": "frigid_core/blizzard"
-  }
+	{
+		"moduleVariants": [
+			"frigid_core"
+		],
+		"improvements": [
+			"chioni"
+		],
+		"name": "frigid_core/freezing_gust"
+	},
+	{
+		"moduleVariants": [
+			"frigid_core"
+		],
+		"improvements": [
+			"pagos"
+		],
+		"name": "frigid_core/blizzard"
+	}
 ]

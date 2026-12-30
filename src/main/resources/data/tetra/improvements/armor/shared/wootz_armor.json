@@ -1,0 +1,9 @@
+[
+	{
+		"key": "wootz_armor",
+		"attributes": {
+			"generic.armor": 1,
+			"generic.armor_toughness": 1
+		}
+	}
+]

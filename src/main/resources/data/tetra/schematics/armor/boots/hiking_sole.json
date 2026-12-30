@@ -1,10 +1,15 @@
 {
-    "replace": false,
-    "outcomes": [
-        {
-            "materials": [ "tetra:misc/vent_plate" ],
-            "moduleKey": "armor/boots/hiking_sole",
-            "moduleVariant": "hiking_sole/"
-        }
-    ]
+	"replace": false,
+	"outcomes": [
+		{
+			"materials": [
+				"tetra:misc/vent_plate"
+			],
+			"requiredTools": {
+				"hammer_dig": "minecraft:diamond"
+			},
+			"moduleKey": "armor/boots/hiking_sole",
+			"moduleVariant": "hiking_sole/"
+		}
+	]
 }

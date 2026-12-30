@@ -1,0 +1,44 @@
+[
+    {
+		"conditions": [
+			{
+				"type": "forge:mod_loaded",
+				"modid": "tetrawear"
+			}
+		],
+        "materials": [ "tetra:metal/", "tetra:scale/", "tetra:plating/", "tetra:misc/vent_plate" ],
+        "key": "waistband/rondel/",
+        "group": "waistband_improvement",
+        "level": 0,
+        "attributes": {
+            "tetrawear:energy_armor": 0.3,
+            "tetrawear:energy_toughness": 0.15
+        },
+        "aspects": {
+            "active_armor": 1,
+			"armor": 1
+        },
+        "extract": {
+            "durability": 0.2,
+            "integrity": -1,
+            "primaryAttributes": {
+                "tetrawear:energy_armor": 0.6,
+                "tetrawear:energy_toughness": 0.3
+            },
+            "secondaryAttributes": {
+                "tetrawear:energy_armor": 0.4,
+                "tetrawear:energy_toughness": 0.2
+            },
+            "availableTextures": [ "heavy", "metal", "shiny", "crude", "vent" ],
+            "models": [
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+					"priority": "HIGHEST",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/leggings/attachment/waistband/improvements/rondel/"
+                }
+            ]
+        }
+    }
+]

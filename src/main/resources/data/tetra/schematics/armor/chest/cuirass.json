@@ -1,22 +1,26 @@
 {
-    "replace": false,
-    "outcomes": [
-        {
-            "materials": ["tetra:plating/"],
-            "countFactor": 6,
-            "moduleKey": "armor/chest/cuirass",
-            "moduleVariant": "cuirass/"
-        },
-        {
-            "material": {
-                "items": ["tetramisc:forged_compound_plating"],
-                "count": 3
-            },
-            "requiredTools": {
-                "hammer_dig": "minecraft:diamond"
-            },
-            "moduleKey": "armor/chest/cuirass_vent",
-            "moduleVariant": "cuirass_vent"
-        }
-    ]
+	"replace": false,
+	"outcomes": [
+		{
+			"materials": [
+				"tetra:plating/"
+			],
+			"countFactor": 6,
+			"moduleKey": "armor/chest/cuirass",
+			"moduleVariant": "cuirass/"
+		},
+		{
+			"material": {
+				"items": [
+					"tetramisc:forged_compound_plating"
+				],
+				"count": 3
+			},
+			"requiredTools": {
+				"hammer_dig": "minecraft:diamond"
+			},
+			"moduleKey": "armor/chest/cuirass_vent",
+			"moduleVariant": "cuirass_vent"
+		}
+	]
 }

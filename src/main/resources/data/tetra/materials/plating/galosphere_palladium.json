@@ -1,49 +1,59 @@
 {
-  "key": "palladium",
-  "category": "plating",
-  "primary": 4.5,
-  "secondary": 3.1,
-  "tertiary": 3.5,
-  "durability": 225,
-  "integrityCost": 1,
-  "integrityGain": 5,
-  "magicCapacity": 108,
-  "toolLevel": 0,
-  "toolEfficiency": 0,
-  "tints": {
-    "glyph": "CCE9E7",
-    "texture": "CCE9E7"
-  },
-  "textures": [
-    "palladium",
-    "shiny",
-    "metal"
-  ],
-  "textureOverrides": [
-    "model/module/boots/body/plate/",
-    "model/module/chest/arms/heavy_shoulderguards/spaulders_plate_",
-    "model/module/chest/arms/shoulderguards/",
-    "model/module/chest/outer/cuirass/",
-    "model/module/helmet/cover/sallet/",
-    "model/module/leggings/cover/heavy_legplates/plate_",
-    "model/module/leggings/cover/legplates/"
-  ],
-  "attributes": {
-    "galosphere:illager_resistance": 2
-  },
-  "features": [
-    "illager_resistance"
-  ],
-  "material": {
-    "items": [ "galosphere:palladium_ingot" ]
-  },
-  "requiredTools": {
-    "hammer_dig": "minecraft:iron"
-  },
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "galosphere"
-    }
-  ]
+	"key": "palladium",
+	"category": "plating",
+	"primary": 4.5,
+	"secondary": 3.1,
+	"tertiary": 3.5,
+	"durability": 225,
+	"integrityCost": 1,
+	"integrityGain": 5,
+	"magicCapacity": 108,
+	"toolLevel": 0,
+	"toolEfficiency": 0,
+	"tints": {
+		"glyph": "CCE9E7",
+		"texture": "CCE9E7"
+	},
+	"textures": [
+		"palladium",
+		"shiny",
+		"metal"
+	],
+	"textureOverrides": [
+		"item/module/boots/body/plate/",
+		"item/module/chest/arms/heavy_shoulderguards/",
+		"item/module/chest/arms/shoulderguards/",
+		"item/module/chest/outer/cuirass/",
+		"item/module/helmet/cover/sallet/",
+		"item/module/leggings/cover/heavy_legplates/plate_",
+		"item/module/leggings/cover/legplates/",
+		"model/module/boots/body/plate/",
+		"model/module/chest/arms/heavy_shoulderguards/spaulders_plate_",
+		"model/module/chest/arms/shoulderguards/",
+		"model/module/chest/outer/cuirass/",
+		"model/module/helmet/cover/sallet/",
+		"model/module/leggings/cover/heavy_legplates/plate_",
+		"model/module/leggings/cover/legplates/",
+		"model/module/leggings/attachment/waistband/improvements/rondel/"
+	],
+	"attributes": {
+		"galosphere:illager_resistance": 2
+	},
+	"features": [
+		"illager_resistance"
+	],
+	"material": {
+		"items": [
+			"galosphere:palladium_ingot"
+		]
+	},
+	"requiredTools": {
+		"hammer_dig": "minecraft:iron"
+	},
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "galosphere"
+		}
+	]
 }

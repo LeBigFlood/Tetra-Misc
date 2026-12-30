@@ -1,9 +1,9 @@
 [
-  {
-    "key": "astrapi",
-    "group": "lightning",
-    "effects": {
-      "astrapi": 1
-    }
-  }
+	{
+		"key": "astrapi",
+		"group": "lightning",
+		"effects": {
+			"tetramisc:astrapi": 1
+		}
+	}
 ]

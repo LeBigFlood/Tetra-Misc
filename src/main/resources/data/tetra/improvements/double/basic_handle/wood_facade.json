@@ -1,0 +1,13 @@
+[
+	{
+		"key": "basic_handle/wood_facade",
+		"attributes": {
+			"generic.attack_speed": 0.05
+		},
+		"models": [
+			{
+				"location": "tetra:item/module/double/handle/basic/improvements/wood_facade"
+			}
+		]
+	}
+]

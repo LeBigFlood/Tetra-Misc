@@ -1,75 +1,97 @@
 {
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "secrets_of_forging_revelations"
-    }
-  ],
-  "replace": true,
-  "type": "tetra:basic_major_module",
-  "slots": [
-    "polearm/head"
-  ],
-  "improvements": [
-    "tetra:polearm/head/shavlberd/",
-    "tetra:polearm/shared_head/",
-    "tetra:polearm/head/shared/",
-    "tetra:shared/"
-  ],
-  "variants": [
-    {
-      "materials": [ "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:gem/", "tetra:bone/" ],
-      "key": "shavlberd/",
-      "attributes": {
-        "generic.attack_speed": -1.5,
-        "generic.attack_damage": 1,
-        "generic.attack_knockback": 1
-      },
-      "effects": {
-        "stun": [ 7.5, 1 ],
-        "sweeping": 5,
-        "throwable": [ 1, 0.5 ]
-      },
-      "tools": {
-        "shovel_flatten": 1,
-        "dowse": 1
-      },
-      "aspects": {
-        "edged_weapon": 2,
-        "blunt_weapon": 2,
-        "pointy_weapon": 1,
-        "throwable": 1,
-        "block_breaker": 2,
-        "breakable": 2
-      },
-      "durability": -20,
-      "extract": {
-        "primaryAttributes": {
-          "generic.attack_damage": 1.4
-        },
-        "secondaryAttribute": {
-          "generic.attack_damage": 0.15
-        },
-        "secondaryEffects": {
-          "stun": [ 4, 1 ]
-        },
-        "tools": {
-          "shovel_dig": [ 0.75, 0.75 ]
-        },
-        "durability": 0.9,
-        "integrity": -1,
-        "magicCapacity": 1,
-        "glyph": {
-          "textureLocation": "tetra:textures/gui/misc_glyph.png",
-          "textureX": 0
-        },
-        "availableTextures": [ "crude", "metal", "shiny" ],
-        "models": [
-          {
-            "location": "tetra:item/module/polearm/head/shavlberd/"
-          }
-        ]
-      }
-    }
-  ]
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "secrets_of_forging_revelations"
+		}
+	],
+	"replace": true,
+	"type": "tetra:basic_major_module",
+	"slots": [
+		"polearm/head"
+	],
+	"improvements": [
+		"tetra:polearm/head/shavlberd/",
+		"tetra:polearm/shared_head/",
+		"tetra:polearm/head/shared/",
+		"tetra:shared/"
+	],
+	"variants": [
+		{
+			"materials": [
+				"tetra:wood/",
+				"tetra:stone/",
+				"tetra:metal/",
+				"tetra:gem/",
+				"tetra:bone/"
+			],
+			"key": "shavlberd/",
+			"attributes": {
+				"generic.attack_speed": -1.5,
+				"generic.attack_damage": 1,
+				"generic.attack_knockback": 1
+			},
+			"effects": {
+				"stun": [
+					7.5,
+					1
+				],
+				"sweeping": 5,
+				"throwable": [
+					1,
+					0.5
+				]
+			},
+			"tools": {
+				"shovel_flatten": 1,
+				"dowse": 1
+			},
+			"aspects": {
+				"edged_weapon": 2,
+				"blunt_weapon": 2,
+				"pointy_weapon": 1,
+				"throwable": 1,
+				"block_breaker": 2,
+				"breakable": 2
+			},
+			"durability": -20,
+			"extract": {
+				"primaryAttributes": {
+					"generic.attack_damage": 1.4
+				},
+				"secondaryAttribute": {
+					"generic.attack_damage": 0.15
+				},
+				"secondaryEffects": {
+					"stun": [
+						4,
+						1
+					]
+				},
+				"tools": {
+					"shovel_dig": [
+						0.75,
+						0.75
+					]
+				},
+				"durability": 0.9,
+				"integrity": -1,
+				"magicCapacity": 1,
+				"glyph": {
+					"textureLocation": "tetra:textures/gui/misc_glyph.png",
+					"textureX": 0
+				},
+				"availableTextures": [
+					"crude",
+					"metal",
+					"shiny"
+				],
+				"models": [
+					{
+						"location": "tetra:item/module/polearm/head/shavlberd/"
+					}
+				]
+			}
+		}
+	]
 }

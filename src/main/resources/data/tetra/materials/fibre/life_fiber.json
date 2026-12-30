@@ -1,17 +1,17 @@
 {
-  "improvements": {
-    "lightweight": 1,
-    "flexible": 2,
-    "tough": 2
-  },
-  "conditions": [
-      {
-        "type": "forge:mod_loaded",
-        "modid": "art_of_forging"
-      },
-      {
-        "type": "forge:mod_loaded",
-        "modid": "tetrawear"
-      }
-    ]
+	"improvements": {
+		"lightweight": 1,
+		"flexible": 2,
+		"tough": 2
+	},
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "tetrawear"
+		},
+		{
+			"type": "forge:mod_loaded",
+			"modid": "art_of_forging"
+		}
+	]
 }

@@ -1,52 +1,62 @@
 {
-  "key": "necromium",
-  "category": "metal",
-  "primary": 7.2,
-  "secondary": 2.9,
-  "tertiary": 3.5,
-  "durability": 2031,
-  "integrityCost": 2,
-  "integrityGain": 8,
-  "magicCapacity": 128,
-  "toolLevel": "minecraft:netherite",
-  "toolEfficiency": 9,
-  "tints": {
-    "glyph": "79948e",
-    "texture": "79948e"
-  },
-  "textureOverrides": [
-    "model/module/boots/body/plate/",
-    "model/module/chest/arms/heavy_shoulderguards/spaulders_plate_",
-    "model/module/chest/arms/heavy_shoulderguards/inner_",
-    "model/module/chest/arms/shoulderguards/",
-    "model/module/chest/outer/cuirass/",
-    "model/module/helmet/cover/sallet/",
-    "model/module/leggings/cover/heavy_legplates/inner_",
-    "model/module/leggings/cover/heavy_legplates/plate_",
-    "model/module/leggings/cover/legplates/"
-  ],
-  "textures": [
-    "necromium",
-    "heavy",
-    "metal",
-    "shiny"
-  ],
-  "attributes": {
-    "caverns_and_chasms:slowness_infliction": 1
-  },
-  "features": [
-    "slowness_affliction"
-  ],
-  "material": {
-    "items": [ "caverns_and_chasms:necromium_ingot" ]
-  },
-  "requiredTools": {
-    "hammer_dig": "minecraft:iron"
-  },
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "caverns_and_chasms"
-    }
-  ]
+	"key": "necromium",
+	"category": "metal",
+	"primary": 7.2,
+	"secondary": 2.9,
+	"tertiary": 3.5,
+	"durability": 2031,
+	"integrityCost": 2,
+	"integrityGain": 8,
+	"magicCapacity": 128,
+	"toolLevel": "minecraft:netherite",
+	"toolEfficiency": 9,
+	"tints": {
+		"glyph": "79948e",
+		"texture": "79948e"
+	},
+	"textureOverrides": [
+		"item/module/boots/body/plate/",
+		"item/module/chest/arms/heavy_shoulderguards/",
+		"item/module/chest/arms/shoulderguards/",
+		"item/module/chest/outer/cuirass/",
+		"item/module/helmet/cover/sallet/",
+		"item/module/leggings/cover/heavy_legplates/plate_",
+		"item/module/leggings/cover/legplates/",
+		"model/module/boots/body/plate/",
+		"model/module/chest/arms/heavy_shoulderguards/spaulders_plate_",
+		"model/module/chest/arms/heavy_shoulderguards/inner_",
+		"model/module/chest/arms/shoulderguards/",
+		"model/module/chest/outer/cuirass/",
+		"model/module/helmet/cover/sallet/",
+		"model/module/leggings/cover/heavy_legplates/inner_",
+		"model/module/leggings/cover/heavy_legplates/plate_",
+		"model/module/leggings/cover/legplates/",
+		"model/module/leggings/attachment/waistband/improvements/rondel/"
+	],
+	"textures": [
+		"necromium",
+		"heavy",
+		"metal",
+		"shiny"
+	],
+	"attributes": {
+		"caverns_and_chasms:slowness_infliction": 1
+	},
+	"features": [
+		"slowness_affliction"
+	],
+	"material": {
+		"items": [
+			"caverns_and_chasms:necromium_ingot"
+		]
+	},
+	"requiredTools": {
+		"hammer_dig": "minecraft:iron"
+	},
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "caverns_and_chasms"
+		}
+	]
 }

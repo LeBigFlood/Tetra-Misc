@@ -1,66 +1,168 @@
 {
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "tetrawear"
-    }
-  ],
-    "replace": false,
-    "variants": [
-        {
-            "materials": [ "tetra:plating/" ],
-            "key": "shoulderguards/",
-            "attributes": {
-                "generic.armor": 0.3,
-                "tetrawear:agility": -1
-            },
-            "integrity": -1,
-            "aspects": {
-                "armor": 1,
-                "armor_chest": 1,
-                "wearable": 1,
-                "vanishable": 1,
-                "breakable": 1
-            },
-            "extract": {
-                "primaryAttributes": {
-                    "generic.armor": 0.18
-                },
-                "durability": 0.1,
-                "integrity": -0.2,
-                "glyph": {
-                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
-                    "textureX": 112,
-                    "textureY": 16
-                },
-              "availableTextures": [
-                "darkplate",
-                "griefer",
-                "necromium",
-                "palladium",
-                "sanguine",
-                "spiny",
-                "heavy",
-                "shiny",
-                "metal"
-              ],
-                "models": [
-                    {
-                        "location": "tetrawear:item/module/chest/arms/shoulderguards/"
-                    },
-                    {
-                        "type": "tetrawear:humanoid",
-                        "layer": "outer",
-                        "parts": [ "leftArm", "rightArm" ],
-                        "texture": "tetrawear:model/module/chest/arms/shoulderguards/"
-                    },
-                    {
-                        "type": "tetrawear:trim_model",
-                        "layer": "outer",
-                        "parts": [ "leftArm", "rightArm" ]
-                    }
-                ]
-            }
-        }
-    ]
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "tetrawear"
+		}
+	],
+	"replace": false,
+	"variants": [
+		{
+			"materials": [
+				"tetra:plating/"
+			],
+			"key": "shoulderguards/",
+			"attributes": {
+				"generic.armor": 0.3,
+				"tetrawear:agility": -1
+			},
+			"integrity": -1,
+			"aspects": {
+				"armor": 1,
+				"armor_chest": 1,
+				"wearable": 1,
+				"vanishable": 1,
+				"breakable": 1
+			},
+			"extract": {
+				"primaryAttributes": {
+					"generic.armor": 0.18
+				},
+				"durability": 0.1,
+				"integrity": -0.2,
+				"glyph": {
+					"textureLocation": "tetrawear:textures/gui/glyphs.png",
+					"textureX": 112,
+					"textureY": 16
+				},
+				"availableTextures": [
+					"default",
+					"heavy",
+					"shiny",
+					"metal"
+				],
+				"models": [
+					{
+						"location": "tetrawear:item/module/chest/arms/shoulderguards/"
+					},
+					{
+						"type": "tetrawear:humanoid",
+						"layer": "outer",
+						"parts": [
+							"leftArm",
+							"rightArm"
+						],
+						"texture": "tetrawear:model/module/chest/arms/shoulderguards/"
+					},
+					{
+						"type": "tetrawear:trim_model",
+						"layer": "outer",
+						"parts": [
+							"leftArm",
+							"rightArm"
+						]
+					}
+				]
+			}
+		},
+		{
+			"key": "shoulderguards/royal_knight",
+			"attributes": {
+				"generic.armor": 2,
+				"generic.armor_toughness": 1,
+				"tetrawear:agility": -1
+			},
+			"aspects": {
+				"armor": 1,
+				"armor_chest": 1,
+				"wearable": 1,
+				"vanishable": 1,
+				"breakable": 1
+			},
+			"durability": 46,
+			"integrity": -1,
+			"magicCapacity": 90,
+			"glyph": {
+				"textureLocation": "tetrawear:textures/gui/glyphs.png",
+				"textureX": 0,
+				"tint": "A3ACB1"
+			},
+			"models": [
+				{
+					"location": "tetrawear:item/module/chest/arms/shoulderguards/royal"
+				},
+				{
+					"type": "tetrawear:humanoid",
+					"layer": "outer",
+					"parts": [
+						"leftArm",
+						"rightArm"
+					],
+					"texture": "tetrawear:model/module/chest/arms/shoulderguards/royal"
+				},
+				{
+					"type": "tetrawear:trim_model",
+					"layer": "outer",
+					"parts": [
+						"leftArm",
+						"rightArm"
+					]
+				}
+			]
+		},
+		{
+			"key": "shoulderguards/dark_metal_plate",
+			"attributes": {
+				"generic.armor": 2.5,
+				"generic.armor_toughness": 1,
+				"tetrawear:agility": -1
+			},
+			"aspects": {
+				"armor": 1,
+				"armor_chest": 1,
+				"wearable": 1,
+				"vanishable": 1,
+				"breakable": 1
+			},
+			"durability": 46,
+			"integrity": -1,
+			"magicCapacity": 275,
+			"glyph": {
+				"textureLocation": "tetrawear:textures/gui/glyphs.png",
+				"textureX": 0,
+				"tint": "95959C"
+			},
+			"models": [
+				{
+					"location": "tetrawear:item/module/chest/arms/shoulderguards/darkplate"
+				},
+				{
+					"type": "tetrawear:humanoid",
+					"layer": "outer",
+					"parts": [
+						"leftArm",
+						"rightArm"
+					],
+					"texture": "tetrawear:model/module/chest/arms/shoulderguards/darkplate"
+				},
+				{
+					"type": "tetrawear:humanoid",
+					"layer": "inner",
+					"parts": [
+						"leftArm",
+						"rightArm"
+					],
+					"texture": "tetrawear:model/module/chest/arms/shoulderguards/inner_darkplate"
+				},
+				{
+					"type": "tetrawear:trim_model",
+					"layer": "outer",
+					"parts": [
+						"leftArm",
+						"rightArm"
+					]
+				}
+			]
+		}
+	]
 }

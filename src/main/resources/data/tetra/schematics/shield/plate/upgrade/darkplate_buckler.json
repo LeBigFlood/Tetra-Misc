@@ -1,0 +1,37 @@
+{
+	"replace": true,
+	"slots": [
+		"shield/plate"
+	],
+	"materialSlotCount": 1,
+	"displayType": "improvement",
+	"rarity": "temporary",
+	"requirement": {
+		"type": "tetra:and",
+		"requirements": [
+			{
+				"type": "tetra:module",
+				"variant": "buckler/netherite"
+			}
+		]
+	},
+	"glyph": {
+		"textureX": 48,
+		"textureY": 48
+	},
+	"outcomes": [
+		{
+			"material": {
+				"items": [
+					"born_in_chaos_v1:armor_plate_from_dark_metal"
+				],
+				"count": 1
+			},
+			"requiredTools": {
+				"hammer_dig": "minecraft:diamond"
+			},
+			"moduleKey": "shield/buckler",
+			"moduleVariant": "buckler/dark_metal_plate"
+		}
+	]
+}

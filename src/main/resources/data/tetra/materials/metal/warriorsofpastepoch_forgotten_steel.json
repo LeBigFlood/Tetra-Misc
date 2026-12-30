@@ -1,0 +1,41 @@
+{
+	"key": "forgotten_steel",
+	"category": "metal",
+	"primary": 5.3,
+	"secondary": 4.2,
+	"tertiary": 3.2,
+	"durability": 621,
+	"integrityCost": 2,
+	"integrityGain": 8,
+	"magicCapacity": 108,
+	"toolLevel": "minecraft:iron",
+	"toolEfficiency": 7.7,
+	"tints": {
+		"glyph": "CBD3D5",
+		"texture": "CBD3D5"
+	},
+	"textures": [
+		"metal",
+		"shiny"
+	],
+	"material": {
+		"items": [
+			"warriorsofpastepoch:forgotten_steel_ingot"
+		]
+	},
+	"effects": {
+		"unbreaking": 0.5
+	},
+	"features": [
+		"wootz"
+	],
+	"requiredTools": {
+		"hammer_dig": "minecraft:iron"
+	},
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "warriorsofpastepoch"
+		}
+	]
+}

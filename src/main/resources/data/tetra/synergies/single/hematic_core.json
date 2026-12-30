@@ -1,12 +1,20 @@
 [
-  {
-    "moduleVariants": [ "hematic_core" ],
-    "improvements": [ "limni_aimatos" ],
-    "name": "hematic_core/haemorrhage"
-  },
-  {
-    "moduleVariants": [ "hematic_core" ],
-    "improvements": [ "thalassa_aimatos" ],
-    "name": "hematic_core/bloodboil"
-  }
+	{
+		"moduleVariants": [
+			"hematic_core"
+		],
+		"improvements": [
+			"limni_aimatos"
+		],
+		"name": "hematic_core/haemorrhage"
+	},
+	{
+		"moduleVariants": [
+			"hematic_core"
+		],
+		"improvements": [
+			"thalassa_aimatos"
+		],
+		"name": "hematic_core/bloodboil"
+	}
 ]

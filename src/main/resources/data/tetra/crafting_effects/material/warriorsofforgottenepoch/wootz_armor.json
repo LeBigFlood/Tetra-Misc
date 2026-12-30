@@ -1,0 +1,45 @@
+{
+	"replace": true,
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "warriorsofpastepoch"
+		}
+	],
+	"requirement": {
+		"type": "tetra:and",
+		"requirements": [
+			{
+				"type": "tetra:craft_type",
+				"craft": "module"
+			},
+			{
+				"type": "tetra:material",
+				"material": {
+					"items": [
+						"warriorsofpastepoch:forgotten_steel_ingot"
+					]
+				}
+			}
+		]
+	},
+	"outcomes": [
+		{
+			"type": "tetra:apply_list",
+			"effects": [
+				{
+					"requirement": {
+						"type": "tetra:aspect",
+						"aspect": "armor"
+					},
+					"outcome": {
+						"type": "tetra:apply_improvements",
+						"improvements": {
+							"wootz_armor": 0
+						}
+					}
+				}
+			]
+		}
+	]
+}

@@ -1,20 +1,20 @@
 {
-    "textures": [
-      "heavy",
-      "scale"
-    ],
-    "conditions": [
-        {
-            "type": "forge:mod_loaded",
-            "modid": "unusualprehistory"
-        },
-        {
-            "type": "forge:mod_loaded",
-            "modid": "tetranomicon"
-        },
-        {
-          "type": "forge:mod_loaded",
-          "modid": "tetrawear"
-        }
-    ]
+	"textures": [
+		"heavy",
+		"scale"
+	],
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "unusualprehistory"
+		},
+		{
+			"type": "forge:mod_loaded",
+			"modid": "tetranomicon"
+		},
+		{
+			"type": "forge:mod_loaded",
+			"modid": "tetrawear"
+		}
+	]
 }
